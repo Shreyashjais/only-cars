@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/buyCar/buyingCarPage.tsx"],"sourcesContent":["\"use client\"\nimport CustomInput from \"../customInput\";\nimport GeneralButton from \"../generalButton\";\n\nconst handleSearch= ()=>{\n    console.log(\"search button clicked\")\n}\n\nfunction BuyingCarPage() {\n    \n  return (\n    <div> </div>\n    \n  \n  );\n}\n\nexport default BuyingCarPage;\n"],"names":[],"mappings":";;;;;AAAA;;AAIA,MAAM,eAAc;IAChB,QAAQ,GAAG,CAAC;AAChB;AAEA,SAAS;IAEP,qBACE,6LAAC;kBAAI;;;;;;AAIT;KAPS;uCASM"}}]
+}
