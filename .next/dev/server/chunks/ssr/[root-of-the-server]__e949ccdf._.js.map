@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/buyCar/buyingCarPage.tsx"],"sourcesContent":["import React from 'react'\n\nfunction BuyingCarPage() {\n  return (\n    <div>\n        <div className='flex'>\n\n        </div>\n    </div>\n  )\n}\n\nexport default BuyingCarPage"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBACG,cAAA,8OAAC;YAAI,WAAU;;;;;;;;;;;AAKvB;uCAEe"}},
+    {"offset": {"line": 44, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/app/buyCars/page.tsx"],"sourcesContent":["import BuyingCarPage from \"@/components/buyCar/buyingCarPage\"\n\n\nfunction Page() {\n  return (\n    <div>\n      <BuyingCarPage/>\n    </div>\n  )\n}\n\nexport default Page"],"names":[],"mappings":";;;;;AAAA;;;AAGA,SAAS;IACP,qBACE,8OAAC;kBACC,cAAA,8OAAC,wJAAa;;;;;;;;;;AAGpB;uCAEe"}}]
+}

@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 21, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/landingPage/generalInfo.tsx"],"sourcesContent":["import React from \"react\";\nimport SectionHeader from \"../sectionHeader\";\n\nfunction GeneralInfo() {\n  return (\n    <div>\n      <SectionHeader\n        title=\"How It Works\"\n        subtitle=\"Simple, transparent, and hassle-free process for buyers and sellers\"\n      />\n    </div>\n  );\n}\n\nexport default GeneralInfo;\n"],"names":[],"mappings":";;;;;AACA;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBACC,cAAA,8OAAC,8IAAa;YACZ,OAAM;YACN,UAAS;;;;;;;;;;;AAIjB;uCAEe"}},
+    {"offset": {"line": 50, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/app/page.tsx"],"sourcesContent":["import GeneralInfo from \"@/components/landingPage/generalInfo\";\n\n\nexport default function Home() {\n  return (\n    <div className=\"\">\n      <GeneralInfo/>\n\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAGe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC,2JAAW;;;;;;;;;;AAIlB"}}]
+}

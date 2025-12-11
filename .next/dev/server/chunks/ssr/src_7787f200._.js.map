@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/sellYourCar/firstForm.tsx"],"sourcesContent":["import React from 'react'\n\nfunction FirstForm() {\n  return (\n    <div>firstForm</div>\n  )\n}\n\nexport default FirstForm"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe"}},
+    {"offset": {"line": 24, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/sellYourCar/fourthForm.tsx"],"sourcesContent":["import React from 'react'\n\nfunction FourthForm() {\n  return (\n    <div>fourthForm</div>\n  )\n}\n\nexport default FourthForm"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe"}},
+    {"offset": {"line": 44, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/sellYourCar/secondForm.tsx"],"sourcesContent":["import React from 'react'\n\nfunction SecondForm() {\n  return (\n    <div>secondForm</div>\n  )\n}\n\nexport default SecondForm"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe"}},
+    {"offset": {"line": 64, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/components/sellYourCar/thirdForm.tsx"],"sourcesContent":["import React from 'react'\n\nfunction ThirdForm() {\n  return (\n    <div>thirdForm</div>\n  )\n}\n\nexport default ThirdForm"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe"}}]
+}
