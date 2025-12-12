@@ -36,10 +36,28 @@ type LayoutConfig<Route extends LayoutRoutes = LayoutRoutes> = {
 }
 
 
+// Validate ../../src/app/buyCars/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/buyCars">> = Specific
+  const handler = {} as typeof import("../../src/app/buyCars/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../src/app/page.tsx
 {
   type __IsExpected<Specific extends AppPageConfig<"/">> = Specific
   const handler = {} as typeof import("../../src/app/page.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../src/app/sellYourCar/page.tsx
+{
+  type __IsExpected<Specific extends AppPageConfig<"/sellYourCar">> = Specific
+  const handler = {} as typeof import("../../src/app/sellYourCar/page.js")
   type __Check = __IsExpected<typeof handler>
   // @ts-ignore
   type __Unused = __Check

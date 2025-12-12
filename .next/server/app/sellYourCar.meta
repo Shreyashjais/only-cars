@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/sellYourCar/layout,_N_T_/sellYourCar/page,_N_T_/sellYourCar"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/sellYourCar/__PAGE__",
+    "/sellYourCar",
+    "/_index",
+    "/_head"
+  ]
+}
