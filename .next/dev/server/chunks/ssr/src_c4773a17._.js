@@ -707,8 +707,12 @@ const __TURBOPACK__default__export__ = SectionHeader;
 "use strict";
 
 __turbopack_context__.s([
+    "carCardData",
+    ()=>carCardData,
     "carData",
     ()=>carData,
+    "carDetailData",
+    ()=>carDetailData,
     "exteriorSection",
     ()=>exteriorSection,
     "featuredTabs",
@@ -757,7 +761,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 15,
+            lineNumber: 16,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -769,7 +773,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 22,
+            lineNumber: 23,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -781,7 +785,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 29,
+            lineNumber: 30,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -793,7 +797,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 36,
+            lineNumber: 37,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -807,7 +811,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 47,
+            lineNumber: 48,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -819,7 +823,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 54,
+            lineNumber: 55,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -831,7 +835,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 61,
+            lineNumber: 62,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -843,7 +847,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 68,
+            lineNumber: 69,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -1059,7 +1063,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 270,
+        lineNumber: 271,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -1109,7 +1113,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 294,
+        lineNumber: 295,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -1155,7 +1159,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 317,
+        lineNumber: 318,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -1200,7 +1204,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 344,
+            lineNumber: 345,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -1213,7 +1217,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 350,
+            lineNumber: 351,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -1225,7 +1229,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 355,
+            lineNumber: 356,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -1236,7 +1240,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 356,
+            lineNumber: 357,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -1247,7 +1251,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 358,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -1258,7 +1262,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 358,
+            lineNumber: 359,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -1269,7 +1273,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 360,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -1280,12 +1284,274 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 360,
+            lineNumber: 361,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
     }
 ];
+const carCardData = [
+    {
+        "id": 1,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.8,
+        "title": "Hyundai Creta SX 2020",
+        "price": "14.50L",
+        "emi": "24,500/mo",
+        "kms": "28k km",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "year": 2020,
+        "location": "Mumbai, Maharashtra",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 2,
+        "certified": true,
+        "owner": "2nd Owner",
+        "rating": 4.6,
+        "title": "Kia Seltos HTX 2021",
+        "price": "13.25L",
+        "emi": "22,000/mo",
+        "kms": "19k km",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "year": 2021,
+        "location": "Bengaluru, Karnataka",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 3,
+        "certified": false,
+        "owner": "1st Owner",
+        "rating": 4.5,
+        "title": "Maruti Brezza ZDi 2019",
+        "price": "9.80L",
+        "emi": "18,200/mo",
+        "kms": "34k km",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "year": 2019,
+        "location": "Pune, Maharashtra",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 4,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.9,
+        "title": "Toyota Fortuner 4x4 2018",
+        "price": "32.50L",
+        "emi": "52,000/mo",
+        "kms": "45k km",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "year": 2018,
+        "location": "Delhi, NCR",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 5,
+        "certified": false,
+        "owner": "2nd Owner",
+        "rating": 4.3,
+        "title": "Honda City VX 2020",
+        "price": "11.25L",
+        "emi": "20,800/mo",
+        "kms": "22k km",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "year": 2020,
+        "location": "Chennai, Tamil Nadu",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 6,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.7,
+        "title": "Tata Harrier XZ 2021",
+        "price": "17.40L",
+        "emi": "27,900/mo",
+        "kms": "15k km",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "year": 2021,
+        "location": "Hyderabad, Telangana",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 7,
+        "certified": false,
+        "owner": "3rd Owner",
+        "rating": 4.2,
+        "title": "Mahindra XUV500 W9 2017",
+        "price": "12.10L",
+        "emi": "19,000/mo",
+        "kms": "59k km",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "year": 2017,
+        "location": "Ahmedabad, Gujarat",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 8,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.9,
+        "title": "BMW X1 sDrive20d 2019",
+        "price": "29.90L",
+        "emi": "48,500/mo",
+        "kms": "38k km",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "year": 2019,
+        "location": "Kolkata, West Bengal",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 9,
+        "certified": true,
+        "owner": "2nd Owner",
+        "rating": 4.4,
+        "title": "Volkswagen Polo GT TSI 2020",
+        "price": "8.90L",
+        "emi": "15,600/mo",
+        "kms": "17k km",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "year": 2020,
+        "location": "Surat, Gujarat",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 10,
+        "certified": false,
+        "owner": "1st Owner",
+        "rating": 4.1,
+        "title": "Renault Kiger RXZ Turbo 2022",
+        "price": "8.50L",
+        "emi": "14,800/mo",
+        "kms": "12k km",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "year": 2022,
+        "location": "Jaipur, Rajasthan",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    }
+];
+const carDetailData = {
+    id: "swift-2021-vxi",
+    slug: "hyundai-creta-2022-delhi",
+    title: "2021 Maruti Suzuki Swift VXI",
+    location: "Bengaluru, Karnataka",
+    price: {
+        amount: 650000,
+        display: "₹ 6.50 Lakh",
+        negotiable: true,
+        emiStartsAt: "₹12,500/month",
+        reserveAmount: 5000
+    },
+    actions: {
+        reserve: true,
+        bookTestDrive: true
+    },
+    highlights: [
+        "6 Months Warranty",
+        "7-Day Return",
+        "Assured Buyback"
+    ],
+    gallery: {
+        images: [
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg"
+        ]
+    },
+    overview: {
+        description: "This 2021 Maruti Suzuki Swift VXI is a well-maintained, single-owner vehicle perfect for city driving and weekend getaways. It boasts excellent fuel efficiency, a peppy engine, and a surprisingly spacious interior. All services have been completed at authorized centers, and the car comes with a comprehensive inspection report for your peace of mind."
+    },
+    specs: [
+        {
+            label: "1st Owner",
+            value: "Carefully driven",
+            icon: "owner"
+        },
+        {
+            label: "24,150 kms",
+            icon: "kms",
+            value: "Genuine mileage"
+        },
+        {
+            label: "Petrol",
+            value: "23.2 kmpl",
+            icon: "fuel"
+        },
+        {
+            value: "KA-05 Registration",
+            label: "Reg. Year 2021",
+            icon: "registration"
+        },
+        {
+            label: " Comprehensive Insurance",
+            value: "Valid until Aug 2025",
+            icon: "insurance"
+        },
+        {
+            value: "Transmission",
+            label: "Manual",
+            icon: "gear"
+        }
+    ],
+    inspectionReport: {
+        score: 8.5,
+        grade: "Excellent",
+        summary: "Inspected on 150+ checkpoints by our certified technicians.",
+        certifiedBy: "OnlyCars Certified",
+        sections: [
+            {
+                title: "Engine",
+                status: "No issues found",
+                statusType: "good"
+            },
+            {
+                title: "Tires",
+                status: "80% tread left",
+                statusType: "good"
+            },
+            {
+                title: "Transmission",
+                status: "Smooth shifting",
+                statusType: "good"
+            },
+            {
+                title: "Exterior",
+                status: "Minor scratches",
+                statusType: "warning"
+            }
+        ],
+        downloadableReport: true
+    }
+};
 }),
 "[project]/src/components/tabs.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
 "use strict";

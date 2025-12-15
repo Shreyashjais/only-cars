@@ -16,49 +16,51 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$ant$2d$des
 ;
 const CustomDropdown = ({ items, label, placement = "bottomLeft", trigger = [
     "click"
-], overlayClassName })=>{
+], overlayClassName, onSelect })=>{
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$dropdown$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Dropdown$3e$__["Dropdown"], {
         menu: {
-            items
+            items,
+            onClick: onSelect
         },
         placement: placement,
         trigger: trigger,
         overlayClassName: overlayClassName,
         className: "w-full",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-            className: "w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white text-sm md:text-base                               placeholder:text-xs md:placeholder:text-sm         focus:border-[#0051AD] hover:border-[#0051AD]",
+            type: "button",
+            className: "w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$space$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__$3c$export__default__as__Space$3e$__["Space"], {
                 className: "flex justify-between w-full",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: "text-sm md:text-base text-gray-600",
+                        className: "text-sm md:text-base text-gray-700",
                         children: label
                     }, void 0, false, {
                         fileName: "[project]/src/components/customDropdown.tsx",
-                        lineNumber: 39,
+                        lineNumber: 44,
                         columnNumber: 11
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$ant$2d$design$2f$icons$2f$es$2f$icons$2f$DownOutlined$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__DownOutlined$3e$__["DownOutlined"], {
                         className: "text-xs md:text-sm"
                     }, void 0, false, {
                         fileName: "[project]/src/components/customDropdown.tsx",
-                        lineNumber: 40,
+                        lineNumber: 47,
                         columnNumber: 11
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/customDropdown.tsx",
-                lineNumber: 38,
+                lineNumber: 43,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0))
         }, void 0, false, {
             fileName: "[project]/src/components/customDropdown.tsx",
-            lineNumber: 31,
+            lineNumber: 36,
             columnNumber: 7
         }, ("TURBOPACK compile-time value", void 0))
     }, void 0, false, {
         fileName: "[project]/src/components/customDropdown.tsx",
-        lineNumber: 24,
+        lineNumber: 26,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 };
@@ -138,30 +140,123 @@ __turbopack_context__.s([
     ()=>__TURBOPACK__default__export__
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customDropdown$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/customDropdown.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customInput$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/customInput.tsx [app-ssr] (ecmascript)");
+"use client";
 ;
 ;
 ;
 ;
-const menuItems = [
+;
+const menuBrand = [
     {
-        key: "1",
-        label: "Profile"
+        key: "maruti",
+        label: "Maruti Suzuki"
     },
     {
-        key: "2",
-        label: "Settings"
+        key: "hyundai",
+        label: "Hyundai"
     },
     {
-        key: "3",
-        label: "Logout"
+        key: "tata",
+        label: "Tata"
+    },
+    {
+        key: "mahindra",
+        label: "Mahindra"
+    },
+    {
+        key: "kia",
+        label: "Kia"
+    },
+    {
+        key: "toyota",
+        label: "Toyota"
+    }
+];
+const menuYear = [
+    {
+        key: "2025",
+        label: "2025"
+    },
+    {
+        key: "2024",
+        label: "2024"
+    },
+    {
+        key: "2023",
+        label: "2023"
+    },
+    {
+        key: "2022",
+        label: "2022"
+    },
+    {
+        key: "2021",
+        label: "2021"
+    },
+    {
+        key: "2020",
+        label: "2020"
+    },
+    {
+        key: "2019",
+        label: "2019"
+    }
+];
+const menuCity = [
+    {
+        key: "delhi",
+        label: "Delhi NCR"
+    },
+    {
+        key: "mumbai",
+        label: "Mumbai"
+    },
+    {
+        key: "bengaluru",
+        label: "Bengaluru"
+    },
+    {
+        key: "chennai",
+        label: "Chennai"
+    },
+    {
+        key: "hyderabad",
+        label: "Hyderabad"
+    },
+    {
+        key: "pune",
+        label: "Pune"
+    },
+    {
+        key: "kolkata",
+        label: "Kolkata"
     }
 ];
 function FirstForm() {
+    const [brand, setBrand] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("Select Brand");
+    const [year, setYear] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("Select year");
+    const [city, setCity] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("Select city");
+    const [model, setModel] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("");
+    const [variant, setVariant] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("");
+    const [km, setKm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("");
+    const handleBrandSelect = ({ key })=>{
+        const selected = menuBrand.find((i)=>i.key === key);
+        if (selected) setBrand(selected.label);
+    };
+    const handleYearSelect = ({ key })=>{
+        const selected = menuYear.find((i)=>i.key === key);
+        if (selected) setYear(selected.label);
+    };
+    const handleCitySelect = ({ key })=>{
+        const selected = menuCity.find((i)=>i.key === key);
+        if (selected) setCity(selected.label);
+    };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "flex flex-col  gap-8 w-full ",
+        className: "flex flex-col gap-8 w-full",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "flex items-center gap-4",
@@ -172,23 +267,22 @@ function FirstForm() {
                             size: 30
                         }, void 0, false, {
                             fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                            lineNumber: 17,
+                            lineNumber: 67,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 16,
+                        lineNumber: 66,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex flex-col",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "text-[#1F232E] font-semibold text-xl md:text-3xl",
                                 children: "Tell us about your car"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 20,
+                                lineNumber: 70,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -196,19 +290,19 @@ function FirstForm() {
                                 children: "Basic Information to get started"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 23,
+                                lineNumber: 73,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 19,
+                        lineNumber: 69,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                lineNumber: 15,
+                lineNumber: 65,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -222,21 +316,22 @@ function FirstForm() {
                                 children: "Brand"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 32,
+                                lineNumber: 81,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customDropdown$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                items: menuItems,
-                                label: "Select Brand"
+                                items: menuBrand,
+                                label: brand,
+                                onSelect: handleBrandSelect
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 33,
+                                lineNumber: 84,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 31,
+                        lineNumber: 80,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -247,30 +342,30 @@ function FirstForm() {
                                 children: "Model"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 37,
+                                lineNumber: 92,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customInput$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                onChange: ()=>{
-                                    console.log("ok");
+                                value: model,
+                                onChange: (e)=>{
+                                    setModel(e.target.value);
                                 },
-                                value: "",
                                 placeholder: "e.g., Swift, Creta"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 38,
+                                lineNumber: 95,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 36,
+                        lineNumber: 91,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                lineNumber: 30,
+                lineNumber: 79,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -284,21 +379,22 @@ function FirstForm() {
                                 children: "Year of Manufacture"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 46,
+                                lineNumber: 106,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customDropdown$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                items: menuItems,
-                                label: "Select year"
+                                items: menuYear,
+                                label: year,
+                                onSelect: handleYearSelect
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 47,
+                                lineNumber: 109,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 45,
+                        lineNumber: 105,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -309,30 +405,30 @@ function FirstForm() {
                                 children: "Variant"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 51,
+                                lineNumber: 117,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customInput$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                onChange: ()=>{
-                                    console.log("ok");
+                                value: variant,
+                                onChange: (e)=>{
+                                    setVariant(e.target.value);
                                 },
-                                value: "",
                                 placeholder: "e.g., VXI, SX"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 52,
+                                lineNumber: 120,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 50,
+                        lineNumber: 116,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                lineNumber: 44,
+                lineNumber: 104,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -346,24 +442,24 @@ function FirstForm() {
                                 children: "Kilometers Driven"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 60,
+                                lineNumber: 130,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customInput$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                onChange: ()=>{
-                                    console.log("ok");
+                                value: km,
+                                onChange: (e)=>{
+                                    setKm(e.target.value);
                                 },
-                                value: "",
                                 placeholder: "e.g., 35000"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 61,
+                                lineNumber: 133,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 59,
+                        lineNumber: 129,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -374,33 +470,34 @@ function FirstForm() {
                                 children: "City"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 66,
+                                lineNumber: 141,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$customDropdown$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                items: menuItems,
-                                label: "Select city"
+                                items: menuCity,
+                                label: city,
+                                onSelect: handleCitySelect
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                                lineNumber: 67,
+                                lineNumber: 144,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                        lineNumber: 65,
+                        lineNumber: 140,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-                lineNumber: 58,
+                lineNumber: 128,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/sellYourCar/firstForm.tsx",
-        lineNumber: 14,
+        lineNumber: 63,
         columnNumber: 5
     }, this);
 }
@@ -410,8 +507,12 @@ const __TURBOPACK__default__export__ = FirstForm;
 "use strict";
 
 __turbopack_context__.s([
+    "carCardData",
+    ()=>carCardData,
     "carData",
     ()=>carData,
+    "carDetailData",
+    ()=>carDetailData,
     "exteriorSection",
     ()=>exteriorSection,
     "featuredTabs",
@@ -460,7 +561,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 15,
+            lineNumber: 16,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -472,7 +573,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 22,
+            lineNumber: 23,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -484,7 +585,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 29,
+            lineNumber: 30,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -496,7 +597,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 36,
+            lineNumber: 37,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -510,7 +611,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 47,
+            lineNumber: 48,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -522,7 +623,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 54,
+            lineNumber: 55,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -534,7 +635,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 61,
+            lineNumber: 62,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -546,7 +647,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 68,
+            lineNumber: 69,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -762,7 +863,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 270,
+        lineNumber: 271,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -812,7 +913,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 294,
+        lineNumber: 295,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -858,7 +959,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 317,
+        lineNumber: 318,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -903,7 +1004,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 344,
+            lineNumber: 345,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -916,7 +1017,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 350,
+            lineNumber: 351,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -928,7 +1029,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 355,
+            lineNumber: 356,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -939,7 +1040,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 356,
+            lineNumber: 357,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -950,7 +1051,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 358,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -961,7 +1062,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 358,
+            lineNumber: 359,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -972,7 +1073,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 360,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -983,12 +1084,274 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 360,
+            lineNumber: 361,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
     }
 ];
+const carCardData = [
+    {
+        "id": 1,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.8,
+        "title": "Hyundai Creta SX 2020",
+        "price": "14.50L",
+        "emi": "24,500/mo",
+        "kms": "28k km",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "year": 2020,
+        "location": "Mumbai, Maharashtra",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 2,
+        "certified": true,
+        "owner": "2nd Owner",
+        "rating": 4.6,
+        "title": "Kia Seltos HTX 2021",
+        "price": "13.25L",
+        "emi": "22,000/mo",
+        "kms": "19k km",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "year": 2021,
+        "location": "Bengaluru, Karnataka",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 3,
+        "certified": false,
+        "owner": "1st Owner",
+        "rating": 4.5,
+        "title": "Maruti Brezza ZDi 2019",
+        "price": "9.80L",
+        "emi": "18,200/mo",
+        "kms": "34k km",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "year": 2019,
+        "location": "Pune, Maharashtra",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 4,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.9,
+        "title": "Toyota Fortuner 4x4 2018",
+        "price": "32.50L",
+        "emi": "52,000/mo",
+        "kms": "45k km",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "year": 2018,
+        "location": "Delhi, NCR",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 5,
+        "certified": false,
+        "owner": "2nd Owner",
+        "rating": 4.3,
+        "title": "Honda City VX 2020",
+        "price": "11.25L",
+        "emi": "20,800/mo",
+        "kms": "22k km",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "year": 2020,
+        "location": "Chennai, Tamil Nadu",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 6,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.7,
+        "title": "Tata Harrier XZ 2021",
+        "price": "17.40L",
+        "emi": "27,900/mo",
+        "kms": "15k km",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "year": 2021,
+        "location": "Hyderabad, Telangana",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 7,
+        "certified": false,
+        "owner": "3rd Owner",
+        "rating": 4.2,
+        "title": "Mahindra XUV500 W9 2017",
+        "price": "12.10L",
+        "emi": "19,000/mo",
+        "kms": "59k km",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "year": 2017,
+        "location": "Ahmedabad, Gujarat",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 8,
+        "certified": true,
+        "owner": "1st Owner",
+        "rating": 4.9,
+        "title": "BMW X1 sDrive20d 2019",
+        "price": "29.90L",
+        "emi": "48,500/mo",
+        "kms": "38k km",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "year": 2019,
+        "location": "Kolkata, West Bengal",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 9,
+        "certified": true,
+        "owner": "2nd Owner",
+        "rating": 4.4,
+        "title": "Volkswagen Polo GT TSI 2020",
+        "price": "8.90L",
+        "emi": "15,600/mo",
+        "kms": "17k km",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "year": 2020,
+        "location": "Surat, Gujarat",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    },
+    {
+        "id": 10,
+        "certified": false,
+        "owner": "1st Owner",
+        "rating": 4.1,
+        "title": "Renault Kiger RXZ Turbo 2022",
+        "price": "8.50L",
+        "emi": "14,800/mo",
+        "kms": "12k km",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "year": 2022,
+        "location": "Jaipur, Rajasthan",
+        "image": "/assets/car.jpeg",
+        "slug": "hyundai-creta-2022-delhi"
+    }
+];
+const carDetailData = {
+    id: "swift-2021-vxi",
+    slug: "hyundai-creta-2022-delhi",
+    title: "2021 Maruti Suzuki Swift VXI",
+    location: "Bengaluru, Karnataka",
+    price: {
+        amount: 650000,
+        display: "₹ 6.50 Lakh",
+        negotiable: true,
+        emiStartsAt: "₹12,500/month",
+        reserveAmount: 5000
+    },
+    actions: {
+        reserve: true,
+        bookTestDrive: true
+    },
+    highlights: [
+        "6 Months Warranty",
+        "7-Day Return",
+        "Assured Buyback"
+    ],
+    gallery: {
+        images: [
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg",
+            "/assets/car.jpeg"
+        ]
+    },
+    overview: {
+        description: "This 2021 Maruti Suzuki Swift VXI is a well-maintained, single-owner vehicle perfect for city driving and weekend getaways. It boasts excellent fuel efficiency, a peppy engine, and a surprisingly spacious interior. All services have been completed at authorized centers, and the car comes with a comprehensive inspection report for your peace of mind."
+    },
+    specs: [
+        {
+            label: "1st Owner",
+            value: "Carefully driven",
+            icon: "owner"
+        },
+        {
+            label: "24,150 kms",
+            icon: "kms",
+            value: "Genuine mileage"
+        },
+        {
+            label: "Petrol",
+            value: "23.2 kmpl",
+            icon: "fuel"
+        },
+        {
+            value: "KA-05 Registration",
+            label: "Reg. Year 2021",
+            icon: "registration"
+        },
+        {
+            label: " Comprehensive Insurance",
+            value: "Valid until Aug 2025",
+            icon: "insurance"
+        },
+        {
+            value: "Transmission",
+            label: "Manual",
+            icon: "gear"
+        }
+    ],
+    inspectionReport: {
+        score: 8.5,
+        grade: "Excellent",
+        summary: "Inspected on 150+ checkpoints by our certified technicians.",
+        certifiedBy: "OnlyCars Certified",
+        sections: [
+            {
+                title: "Engine",
+                status: "No issues found",
+                statusType: "good"
+            },
+            {
+                title: "Tires",
+                status: "80% tread left",
+                statusType: "good"
+            },
+            {
+                title: "Transmission",
+                status: "Smooth shifting",
+                statusType: "good"
+            },
+            {
+                title: "Exterior",
+                status: "Minor scratches",
+                statusType: "warning"
+            }
+        ],
+        downloadableReport: true
+    }
+};
 }),
 "[project]/src/components/sellYourCar/fourthForm.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
