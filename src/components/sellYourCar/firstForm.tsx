@@ -3,7 +3,6 @@
 import { useState } from "react";
 import type { MenuProps } from "antd";
 import { FaCarSide } from "react-icons/fa";
-
 import CustomDropdown from "../customDropdown";
 import CustomInput from "../customInput";
 
@@ -126,7 +125,6 @@ function FirstForm() {
         </div>
       </div>
 
-      {/* KMs & City */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="flex flex-col gap-2">
           <span className="text-sm md:text-base font-medium text-[#1F232E]">

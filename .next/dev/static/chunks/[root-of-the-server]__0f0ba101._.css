@@ -2308,6 +2308,12 @@
     }
   }
 
+  @media (min-width: 80rem) {
+    .xl\:px-0 {
+      padding-inline: calc(var(--spacing) * 0);
+    }
+  }
+
   @media (min-width: 96rem) {
     .\32 xl\:grid-cols-4 {
       grid-template-columns: repeat(4, minmax(0, 1fr));
