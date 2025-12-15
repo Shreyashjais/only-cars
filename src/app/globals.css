@@ -39,3 +39,14 @@
     border-radius: 4px;
   }
   
+
+  .scrollable-content::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+  }
+  
+
+  .scrollable-content {
+    scrollbar-width: none;
+  
+  }

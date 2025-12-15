@@ -59,12 +59,14 @@ const Filters = () => {
   };
 
   return (
-    <div>
-      <div className="flex flex-col mx-2 my-8">
-        <div className="text-[#1f232e] text-2xl md:text-3xl font-semibold">Buy Used Cars</div>
+    <div className="">
+      <div className="flex flex-col mx-2 my-4 xl:my-8">
+        <div className="text-[#1f232e] text-2xl md:text-3xl font-semibold">
+          Buy Used Cars
+        </div>
         <div className="text-[#626c84] text-md">Showing 6 certified cars</div>
       </div>
-      <div className="w-80 bg-white border border-gray-200  rounded-xl p-6 space-y-6">
+      <div className="w-full bg-white border border-gray-200  rounded-xl p-6 space-y-6">
         <h2 className="text-lg font-semibold">Filters</h2>
 
         <div>
@@ -117,7 +119,7 @@ const Filters = () => {
 
         <button
           onClick={() => setCertified(!certified)}
-          className={`w-full py-3 rounded-lg flex items-center gap-3 justify-center cursor-pointer 
+          className={`w-full py-3 rounded-lg flex items-center gap-2 px-2 justify-center cursor-pointer 
     transition-all active:scale-95 duration-300
     ${certified ? "bg-green-100 text-green-700" : "bg-gray-100 text-gray-700"}
   `}
