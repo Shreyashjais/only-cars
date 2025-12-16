@@ -13,7 +13,7 @@ function SimilarCards() {
           <Link
             key={car.id}
             href={`/buyCars/${car.slug}`}
-            className="group rounded-2xl border border-gray-200 overflow-hidden hover:shadow-md transition active:scale-95 duration-500"
+            className="group rounded-2xl border border-gray-200 overflow-hidden hover:shadow-md transition active:scale-95 duration-200"
           >
             <div className="relative h-44 w-full">
               <Image

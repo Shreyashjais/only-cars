@@ -50,7 +50,7 @@ export default function CarPriceCard({ car }: CarPriceCardProps) {
         </span>
       </div>
 
-      <button className="w-full bg-[#1D4ED8] cursor-pointer active:scale-95 transition-all duration-500 text-white py-3 rounded-lg font-semibold hover:bg-blue-700">
+      <button className="w-full bg-[#1D4ED8] cursor-pointer active:scale-95 transition-all duration-200 text-white py-3 rounded-lg font-semibold hover:bg-blue-700">
         Reserve for ₹{car.price.reserveAmount}
       </button>
 
@@ -59,7 +59,7 @@ export default function CarPriceCard({ car }: CarPriceCardProps) {
       </div>
 
       {car.actions.bookTestDrive && (
-        <button className="w-full border border-gray-300 py-3 active:scale-95 transition-all duration-500 rounded-lg font-medium text-gray-800 hover:bg-gray-50 cursor-pointer">
+        <button className="w-full border border-gray-300 py-3 active:scale-95 transition-all duration-200 rounded-lg font-medium text-gray-800 hover:bg-gray-50 cursor-pointer">
           Book a Test Drive
         </button>
       )}

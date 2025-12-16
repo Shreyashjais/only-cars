@@ -16,7 +16,7 @@
   "static/chunks/node_modules_antd_es_d2e863dc._.js",
   "static/chunks/node_modules_@rc-component_menu_es_4d40768f._.js",
   "static/chunks/node_modules_0ead6512._.js",
-  "static/chunks/src_a3c01526._.js"
+  "static/chunks/src_7d8fda1d._.js"
 ],
     source: "dynamic"
 });

@@ -9,6 +9,7 @@ import Filters from "./filterSection";
 import CustomDropdown from "../customDropdown";
 import { CiFilter } from "react-icons/ci";
 import { RxCross2 } from "react-icons/rx";
+import Paginate from "../pagination";
 
 const handleSearch = () => {
   console.log("search button clicked");
@@ -17,7 +18,15 @@ const handleSearch = () => {
 function BuyingCarPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [sortBy, setSortBy] = useState("Recommended");
+  //Will change this later while api integration
+  const currentPage=1;
+  const totalStories=200;
+  const LIMIT= 4;
+  const handlePageChange= ()=>{
+    console.log("page changed")
+  }
 
+ 
   const sortItems: MenuProps["items"] = [
     { key: "recommended", label: "Recommended" },
     { key: "latest", label: "Latest Listings" },
@@ -75,6 +84,15 @@ function BuyingCarPage() {
           </div>
 
           <BuyCarCardsContainer />
+
+          <div>
+          <Paginate
+                current={currentPage}
+                total={totalStories}
+                pageSize={LIMIT}
+                onChange={handlePageChange}
+              />
+          </div>
         </div>
       </div>
       <Drawer

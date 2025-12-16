@@ -76,7 +76,7 @@ export default function Footer() {
             {socialIcons.map((item, index) => (
               <button
                 key={index}
-                className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center text-lg hover:opacity-80 transition"
+                className="w-10 h-10 cursor-pointer rounded-full bg-white text-black flex items-center justify-center text-lg hover:opacity-80 transition"
               >
                 {item.icon}
               </button>

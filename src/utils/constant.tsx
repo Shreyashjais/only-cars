@@ -95,6 +95,7 @@ export const carData = [
     location: "Mumbai, Maharashtra",
     price: "₹5.45L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -106,6 +107,7 @@ export const carData = [
     location: "Bangalore, Karnataka",
     price: "₹12.80L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -117,6 +119,7 @@ export const carData = [
     location: "Delhi, NCR",
     price: "₹9.20L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -128,6 +131,7 @@ export const carData = [
     location: "Pune, Maharashtra",
     price: "₹28.5L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -139,6 +143,7 @@ export const carData = [
     location: "Hyderabad, Telangana",
     price: "₹17.25L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -150,6 +155,7 @@ export const carData = [
     location: "Jaipur, Rajasthan",
     price: "₹15.40L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -161,6 +167,7 @@ export const carData = [
     location: "Chennai, Tamil Nadu",
     price: "₹18.60L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
   {
     image: "/assets/car.jpeg",
@@ -172,6 +179,7 @@ export const carData = [
     location: "Kolkata, West Bengal",
     price: "₹9.90L",
     certified: true,
+    slug: "hyundai-creta-2022-delhi",
   },
 ];
 

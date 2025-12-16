@@ -80,7 +80,7 @@ function FifthForm() {
           </div>
           
            <div className=" flex justify-center ">
-           <button className="mt-4 w-full max-w-3xl border cursor-pointer transition active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700">
+           <button className="mt-4 w-full max-w-3xl border cursor-pointer transition-all active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700">
             List My Car
           </button>
            </div>

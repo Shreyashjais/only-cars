@@ -112,7 +112,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 const InfoCard = ({ icon, title, subtitle, color = "#0f6f7c" })=>{
     const lightBg = `${color}15`;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "p-6 rounded-xl bg-white shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer",
+        className: "p-6 rounded-xl bg-white shadow-sm hover:shadow-md transition-all duration-200 ",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "w-12 h-12 rounded-xl flex items-center justify-center mb-4",
@@ -339,7 +339,8 @@ const carData = [
         fuel: "Petrol",
         location: "Mumbai, Maharashtra",
         price: "₹5.45L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -350,7 +351,8 @@ const carData = [
         fuel: "Diesel",
         location: "Bangalore, Karnataka",
         price: "₹12.80L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -361,7 +363,8 @@ const carData = [
         fuel: "Petrol",
         location: "Delhi, NCR",
         price: "₹9.20L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -372,7 +375,8 @@ const carData = [
         fuel: "Diesel",
         location: "Pune, Maharashtra",
         price: "₹28.5L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -383,7 +387,8 @@ const carData = [
         fuel: "Petrol",
         location: "Hyderabad, Telangana",
         price: "₹17.25L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -394,7 +399,8 @@ const carData = [
         fuel: "Diesel",
         location: "Jaipur, Rajasthan",
         price: "₹15.40L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -405,7 +411,8 @@ const carData = [
         fuel: "Diesel",
         location: "Chennai, Tamil Nadu",
         price: "₹18.60L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -416,7 +423,8 @@ const carData = [
         fuel: "Petrol",
         location: "Kolkata, West Bengal",
         price: "₹9.90L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     }
 ];
 const feedBackData = [
@@ -511,7 +519,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 271,
+        lineNumber: 279,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -561,7 +569,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 295,
+        lineNumber: 303,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -607,7 +615,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 318,
+        lineNumber: 326,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -652,7 +660,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 345,
+            lineNumber: 353,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -665,7 +673,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 351,
+            lineNumber: 359,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -677,7 +685,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 356,
+            lineNumber: 364,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -688,7 +696,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 365,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -699,7 +707,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 358,
+            lineNumber: 366,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -710,7 +718,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 367,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -721,7 +729,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 360,
+            lineNumber: 368,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -732,7 +740,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 361,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"

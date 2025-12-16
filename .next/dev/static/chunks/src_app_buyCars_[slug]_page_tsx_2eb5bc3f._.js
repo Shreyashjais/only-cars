@@ -2,7 +2,7 @@
     script: typeof document === "object" ? document.currentScript : undefined,
     chunks: [
   "static/chunks/node_modules_next_6c83ff1a._.js",
-  "static/chunks/src_components_buyCar_carMedia_tsx_d8159a7d._.js"
+  "static/chunks/src_components_47c07342._.js"
 ],
     source: "dynamic"
 });

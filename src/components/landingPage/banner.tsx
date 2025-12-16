@@ -100,7 +100,7 @@ export default function HeroBanner() {
             </div>
 
           
-            <button className="mt-6 w-full cursor-pointer bg-white text-[#0A1C3A] py-3 rounded-xl font-semibold hover:bg-gray-100 transition">
+            <button className="mt-6 w-full cursor-pointer active:scale-95 duration-200 bg-white text-[#0A1C3A] py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all">
               Get Car Valuation
             </button>
           </div>
@@ -174,7 +174,7 @@ export default function HeroBanner() {
             </div>
 
           
-            <button className="mt-6 w-full cursor-pointer bg-white text-[#0A1C3A] py-3 rounded-xl font-semibold hover:bg-gray-100 transition">
+            <button className="mt-6 w-full cursor-pointer bg-white duration-200 text-[#0A1C3A] py-3 rounded-xl font-semibold active:scale-95 hover:bg-gray-100 transition-all">
               Get Car Valuation
             </button>
           </div>

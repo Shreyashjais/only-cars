@@ -149,7 +149,7 @@ const Filters = () => {
             setPrice(0);
             setCertified(false);
           }}
-          className=" w-full max-w-3xl border cursor-pointer transition-all duration-500 active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700"
+          className=" w-full max-w-3xl border cursor-pointer transition-all duration-200 active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700"
         >
           Reset Filters
         </button>

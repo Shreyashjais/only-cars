@@ -6,6 +6,7 @@ import { GoShieldCheck } from "react-icons/go";
 import { CiCalendar, CiLocationOn } from "react-icons/ci";
 import { PiSpeedometerLight } from "react-icons/pi";
 import { FaGasPump } from "react-icons/fa6";
+import Link from "next/link";
 
 interface CarCardProps {
   image: string;
@@ -17,6 +18,7 @@ interface CarCardProps {
   location: string;
   price: string;
   certified?: boolean;
+  slug?:string;
 }
 
 const CarCard: React.FC<CarCardProps> = ({
@@ -28,6 +30,7 @@ const CarCard: React.FC<CarCardProps> = ({
   fuel,
   location,
   price,
+  slug,
   certified = true,
 }) => {
   return (
@@ -86,9 +89,10 @@ const CarCard: React.FC<CarCardProps> = ({
      
       <div className="px-4 pb-4 flex justify-between items-center">
         <p className="text-xl font-bold text-[#21282c]">{price}</p>
-        <button className="px-4 py-2 text-sm bg-[#0051AD] text-white rounded-lg font-medium hover:shadow-md transition-all">
+       <Link href={`/buyCars/${slug}`}>
+       <button className="px-4 py-2 text-sm active:scale-95 duration-200 transition-all bg-[#0051AD] text-white rounded-lg cursor-pointer font-medium hover:shadow-md ">
           View Details
-        </button>
+        </button></Link> 
       </div>
     </div>
   );

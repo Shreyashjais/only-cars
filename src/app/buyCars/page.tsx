@@ -5,6 +5,7 @@ function Page() {
   return (
     <div>
       <BuyingCarPage/>
+      
     </div>
   )
 }
