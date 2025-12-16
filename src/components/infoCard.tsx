@@ -18,7 +18,7 @@ const InfoCard: React.FC<InfoCardProps> = ({
   const lightBg = `${color}15`;
 
   return (
-    <div className="p-6 rounded-xl bg-white shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer">
+    <div className="p-6 rounded-xl bg-white shadow-sm hover:shadow-md transition-all duration-200 ">
       <div
         className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
         style={{ backgroundColor: lightBg, color }}

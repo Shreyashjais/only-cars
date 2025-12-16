@@ -286,7 +286,8 @@ const carData = [
         fuel: "Petrol",
         location: "Mumbai, Maharashtra",
         price: "₹5.45L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -297,7 +298,8 @@ const carData = [
         fuel: "Diesel",
         location: "Bangalore, Karnataka",
         price: "₹12.80L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -308,7 +310,8 @@ const carData = [
         fuel: "Petrol",
         location: "Delhi, NCR",
         price: "₹9.20L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -319,7 +322,8 @@ const carData = [
         fuel: "Diesel",
         location: "Pune, Maharashtra",
         price: "₹28.5L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -330,7 +334,8 @@ const carData = [
         fuel: "Petrol",
         location: "Hyderabad, Telangana",
         price: "₹17.25L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -341,7 +346,8 @@ const carData = [
         fuel: "Diesel",
         location: "Jaipur, Rajasthan",
         price: "₹15.40L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -352,7 +358,8 @@ const carData = [
         fuel: "Diesel",
         location: "Chennai, Tamil Nadu",
         price: "₹18.60L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -363,7 +370,8 @@ const carData = [
         fuel: "Petrol",
         location: "Kolkata, West Bengal",
         price: "₹9.90L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     }
 ];
 const feedBackData = [
@@ -458,7 +466,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 271,
+        lineNumber: 279,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -508,7 +516,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 295,
+        lineNumber: 303,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -554,7 +562,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 318,
+        lineNumber: 326,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -599,7 +607,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 345,
+            lineNumber: 353,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -612,7 +620,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 351,
+            lineNumber: 359,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -624,7 +632,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 356,
+            lineNumber: 364,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -635,7 +643,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 365,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -646,7 +654,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 358,
+            lineNumber: 366,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -657,7 +665,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 367,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -668,7 +676,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 360,
+            lineNumber: 368,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -679,7 +687,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 361,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
@@ -979,220 +987,225 @@ const handleSearch = ()=>{
 function BuyCarCardsContainer() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         className: "w-full grid auto-rows-fr gap-x-4 gap-y-8 md:gap-y-7 lg:gap-y-20 grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4",
-        children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["carCardData"].map((car)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                href: `/buyCars/${car.slug}`,
-                className: "block",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex flex-col cursor-pointer  duration-200 active:scale-95 h-full rounded-xl shadow-sm bg-white overflow-hidden hover:shadow-md transition",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "relative",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                    src: car.image,
-                                    alt: car.title,
-                                    width: 500,
-                                    height: 300,
-                                    className: "w-full h-48 object-cover"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 29,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "absolute top-3 left-3 flex gap-2",
-                                    children: [
-                                        car.certified && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "bg-[#3bba69] text-white text-xs px-2 py-1 rounded-md",
-                                            children: "Certified"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 40,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "bg-[#e5e7eb] text-[#1f232e] text-xs px-2 py-1 rounded-md",
-                                            children: car.owner
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 44,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 38,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "absolute top-3 right-3 bg-white px-2 py-1 rounded-md text-sm font-semibold shadow",
-                                    children: [
-                                        "⭐ ",
-                                        car.rating
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 50,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                            lineNumber: 28,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "p-4 flex flex-col flex-1",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    className: "font-semibold text-lg",
-                                    children: car.title
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 57,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "text-[#0051ad] font-bold text-xl mt-1",
-                                    children: [
-                                        "₹",
-                                        car.price,
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "text-gray-500 text-sm font-normal ml-3",
-                                            children: [
-                                                "EMI from ₹",
-                                                car.emi
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 61,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 59,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex flex-wrap items-center gap-x-4 gap-y-2 text-gray-600 text-sm mt-3",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "flex items-center gap-1 whitespace-nowrap",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PiSpeedometer"], {}, void 0, false, {
-                                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                                    lineNumber: 69,
-                                                    columnNumber: 17
-                                                }, this),
-                                                car.kms
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 68,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "flex items-center gap-1 whitespace-nowrap",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$bs$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["BsFuelPump"], {}, void 0, false, {
-                                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                                    lineNumber: 73,
-                                                    columnNumber: 17
-                                                }, this),
-                                                car.fuel
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 72,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "flex items-center gap-1 whitespace-nowrap",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GiGearStick"], {}, void 0, false, {
-                                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                                    lineNumber: 77,
-                                                    columnNumber: 17
-                                                }, this),
-                                                car.transmission
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 76,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "whitespace-nowrap",
-                                            children: car.year
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 80,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 67,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex items-center gap-1 text-gray-600 text-sm mt-3",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$hi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HiOutlineLocationMarker"], {}, void 0, false, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 85,
-                                            columnNumber: 15
-                                        }, this),
-                                        car.location
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 84,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex flex-col sm:flex-row gap-3 mt-auto pt-4",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            className: "w-full sm:w-1/2 border-2 border-gray-200 rounded-lg py-2 cursor-pointer text-gray-700 transition duration-200 active:scale-95 hover:bg-gray-100",
+        children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["carCardData"].map((car)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex flex-col   duration-200  h-full rounded-xl shadow-sm bg-white overflow-hidden hover:shadow-md transition",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "relative",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                src: car.image,
+                                alt: car.title,
+                                width: 500,
+                                height: 300,
+                                loading: "lazy",
+                                className: "w-full h-48 object-cover"
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 23,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "absolute top-3 left-3 flex gap-2",
+                                children: [
+                                    car.certified && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "bg-[#3bba69] text-white text-xs px-2 py-1 rounded-md",
+                                        children: "Certified"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 34,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "bg-[#e5e7eb] text-[#1f232e] text-xs px-2 py-1 rounded-md",
+                                        children: car.owner
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 38,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 32,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "absolute top-3 right-3 bg-white px-2 py-1 rounded-md text-sm font-semibold shadow",
+                                children: [
+                                    "⭐ ",
+                                    car.rating
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 43,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                        lineNumber: 22,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "p-4 flex flex-col flex-1",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                className: "font-semibold text-lg",
+                                children: car.title
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 49,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "text-[#0051ad] font-bold text-xl mt-1",
+                                children: [
+                                    "₹",
+                                    car.price,
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "text-gray-500 text-sm font-normal ml-3",
+                                        children: [
+                                            "EMI from ₹",
+                                            car.emi
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 53,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 51,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-wrap items-center gap-x-4 gap-y-2 text-gray-600 text-sm mt-3",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex items-center gap-1 whitespace-nowrap",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PiSpeedometer"], {}, void 0, false, {
+                                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                                lineNumber: 60,
+                                                columnNumber: 17
+                                            }, this),
+                                            car.kms
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 59,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex items-center gap-1 whitespace-nowrap",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$bs$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["BsFuelPump"], {}, void 0, false, {
+                                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                                lineNumber: 64,
+                                                columnNumber: 17
+                                            }, this),
+                                            car.fuel
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 63,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex items-center gap-1 whitespace-nowrap",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GiGearStick"], {}, void 0, false, {
+                                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                                lineNumber: 68,
+                                                columnNumber: 17
+                                            }, this),
+                                            car.transmission
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 67,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "whitespace-nowrap",
+                                        children: car.year
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 71,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 58,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex items-center gap-1 text-gray-600 text-sm mt-3",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$hi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HiOutlineLocationMarker"], {}, void 0, false, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 75,
+                                        columnNumber: 15
+                                    }, this),
+                                    car.location
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 74,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-col sm:flex-row gap-3 mt-auto pt-4",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: `/buyCars/${car.slug}`,
+                                        className: "w-full sm:w-1/2",
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            className: " cursor-pointer w-full border-2 border-gray-200 rounded-lg py-2 text-gray-700 transition active:scale-95 hover:bg-gray-100",
                                             children: "Enquire"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 91,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$generalButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                            className: "w-full sm:w-1/2 h-10",
-                                            onClick: handleSearch,
-                                            children: "Reserve"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                            lineNumber: 95,
-                                            columnNumber: 15
+                                            lineNumber: 81,
+                                            columnNumber: 17
                                         }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                                    lineNumber: 90,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                            lineNumber: 56,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, car.id, true, {
-                    fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
-                    lineNumber: 23,
-                    columnNumber: 9
-                }, this)
-            }, car.id, false, {
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 80,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$generalButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        className: "w-full sm:w-1/2 h-10",
+                                        onClick: (e)=>{
+                                            e.preventDefault();
+                                            e.stopPropagation();
+                                            handleSearch();
+                                        },
+                                        children: "Reserve"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                        lineNumber: 86,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                                lineNumber: 79,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
+                        lineNumber: 48,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, car.id, true, {
                 fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
                 lineNumber: 18,
-                columnNumber: 10
+                columnNumber: 9
             }, this))
     }, void 0, false, {
         fileName: "[project]/src/components/buyCar/buyCarCardsContainer.tsx",
@@ -1465,7 +1478,7 @@ const Filters = ()=>{
                             setPrice(0);
                             setCertified(false);
                         },
-                        className: " w-full max-w-3xl border cursor-pointer transition-all duration-500 active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700",
+                        className: " w-full max-w-3xl border cursor-pointer transition-all duration-200 active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700",
                         children: "Reset Filters"
                     }, void 0, false, {
                         fileName: "[project]/src/components/buyCar/filterSection.tsx",
@@ -1516,7 +1529,7 @@ const CustomDropdown = ({ items, label, placement = "bottomLeft", trigger = [
         className: "w-full",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
             type: "button",
-            className: "w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
+            className: "w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white cursor-pointer text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$space$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__$3c$export__default__as__Space$3e$__["Space"], {
                 className: "flex justify-between w-full",
                 children: [

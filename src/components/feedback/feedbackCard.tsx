@@ -23,6 +23,7 @@ export default function TestimonialCard({ data }: { data: FeedbackType }) {
           alt={data.name}
           width={64}
           height={64}
+          loading="lazy"
           className="rounded-md object-cover shadow-lg border-2 border-white"
         />
       </div>

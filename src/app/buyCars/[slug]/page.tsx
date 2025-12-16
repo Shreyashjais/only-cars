@@ -1,7 +1,6 @@
 import { carDetailData } from "@/utils/constant";
 import Image from "next/image";
 import { FaCarSide, FaCog } from "react-icons/fa";
-
 import { BsDownload } from "react-icons/bs";
 import {
   IoDocumentTextOutline,
@@ -15,6 +14,7 @@ import { ReactNode } from "react";
 import CarMediaSection from "@/components/buyCar/carMedia";
 import CarPriceCard from "@/components/buyCar/carPriceCard";
 import SimilarCards from "@/components/buyCar/similarCard";
+import Breadcrumbs from "@/components/breadcrumbs";
 
 interface PageProps {
   params: {
@@ -43,8 +43,15 @@ export default function BuyCarSlugPage({ params }: PageProps) {
     Exterior: <FaCarSide />,
   };
 
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Buy Cars", href: "/buyCars" },
+    { label: car.title, href:`/buycars/${car.slug}` }, 
+  ];
+
   return (
     <div className="max-w-7xl mx-auto px-4 py-6">
+       <Breadcrumbs items={breadcrumbItems} />
       <div className="grid grid-cols-3 gap-6">
       
         <div className="col-span-3 lg:col-span-2">
@@ -52,9 +59,9 @@ export default function BuyCarSlugPage({ params }: PageProps) {
             src={car.gallery.images[0]}
             alt={car.slug}
             width={1200}
+            loading="lazy"
             height={800}
             className="w-full h-[420px] object-cover rounded-xl"
-            priority
           />
         </div>
 
@@ -99,7 +106,7 @@ export default function BuyCarSlugPage({ params }: PageProps) {
               </h2>
 
               {car.inspectionReport.downloadableReport && (
-                <button className="flex font-semibold items-center cursor-pointer transition-all active:scale-95 duration-500 gap-2 px-4 py-2 border border-gray-300 rounded-lg text-sm  hover:bg-gray-50">
+                <button className="flex font-semibold items-center cursor-pointer transition-all active:scale-95 duration-200 gap-2 px-4 py-2 border border-gray-300 rounded-lg text-sm  hover:bg-gray-50">
                   <BsDownload />
                   Download PDF
                 </button>

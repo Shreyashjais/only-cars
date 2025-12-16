@@ -11,7 +11,7 @@ interface CustomDropdownProps {
   placement?: DropdownProps["placement"];
   trigger?: DropdownProps["trigger"];
   overlayClassName?: string;
-  onSelect?: MenuProps["onClick"]; // ✅ ADD THIS
+  onSelect?: MenuProps["onClick"]; 
 }
 
 const CustomDropdown: React.FC<CustomDropdownProps> = ({
@@ -26,7 +26,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
     <Dropdown
       menu={{
         items,
-        onClick: onSelect, // ✅ VERY IMPORTANT
+        onClick: onSelect, 
       }}
       placement={placement}
       trigger={trigger}
@@ -36,7 +36,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
       <button
         type="button"
         className="w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left
-        outline-none transition-all duration-200 bg-white
+        outline-none transition-all duration-200 bg-white cursor-pointer
         text-sm md:text-base
         focus:border-[#0051AD] hover:border-[#0051AD]"
       >

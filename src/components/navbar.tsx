@@ -30,7 +30,7 @@ export default function Navbar() {
           <Link href="/">
             <button className="flex items-center gap-2 cursor-pointer">
               <div className="bg-[#0284c7] p-2 rounded-lg">
-                <FaCarSide className="text-white text-xl" />
+                <FaCarSide className="text-white text-xl"/>
               </div>
               <h2 className="text-2xl font-bold">
                 Only<span className="text-[#0284c7]">Cars</span>
@@ -38,7 +38,7 @@ export default function Navbar() {
             </button>
           </Link>
 
-          <div className="hidden md:flex items-center gap-2 bg-[#F1F5F9] px-4 py-2 rounded-full text-sm cursor-pointer">
+          <div className="hidden xl:flex items-center gap-2 bg-[#F1F5F9] px-4 py-2 rounded-full text-sm cursor-pointer">
             <FaLocationDot className="text-[#0284c7]" />
             <span>New Delhi</span>
             <MdKeyboardArrowDown className="text-gray-600" />
@@ -60,12 +60,12 @@ export default function Navbar() {
         <div className="hidden xl:flex items-center gap-5 text-gray-700">
           <FaHeart className="cursor-pointer text-lg hover:text-[#0284c7] transition" />
           <HiUser className="cursor-pointer text-xl hover:text-[#0284c7] transition" />
-          <button className="font-medium hover:text-[#0284c7] transition">
+          <button className="font-medium hover:text-[#0284c7] cursor-pointer transition">
             Login / Signup
           </button>
         </div>
 
-        <button className="xl:hidden text-xl" onClick={() => setMenuOpen(true)}>
+        <button className="xl:hidden text-xl cursor-pointer" onClick={() => setMenuOpen(true)}>
           <FaBars />
         </button>
       </div>
@@ -73,7 +73,7 @@ export default function Navbar() {
       <Drawer
         title={
           <div className="flex justify-between">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 cursor-pointer">
               <FaLocationDot className="text-[#0284c7]" />
               <span>New Delhi</span>
               <MdKeyboardArrowDown />
@@ -115,9 +115,11 @@ export default function Navbar() {
             </button>
           </Link>
 
-          <div className="flex items-center gap-3 mt-2">
+          <div className="flex items-center gap-3 mt-2 cursor-pointer">
             <HiUser />
-            <span className="font-medium">Login / Signup</span>
+            <button className=" cursor-pointer font-medium">
+              Login / Signup
+            </button>
           </div>
         </div>
       </Drawer>

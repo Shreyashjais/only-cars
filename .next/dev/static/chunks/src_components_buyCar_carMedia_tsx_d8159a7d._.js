@@ -61,16 +61,17 @@ function CarMediaSection({ images }) {
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 src: img,
                                 alt: `car-${index}`,
+                                loading: "lazy",
                                 fill: true,
                                 className: "object-cover"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                                lineNumber: 52,
+                                lineNumber: 50,
                                 columnNumber: 15
                             }, this)
                         }, index, false, {
                             fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                            lineNumber: 45,
+                            lineNumber: 44,
                             columnNumber: 13
                         }, this)),
                     extraCount > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -82,13 +83,13 @@ function CarMediaSection({ images }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                        lineNumber: 62,
+                        lineNumber: 61,
                         columnNumber: 13
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 43,
+                lineNumber: 42,
                 columnNumber: 9
             }, this),
             activeTab === "view360" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -96,7 +97,7 @@ function CarMediaSection({ images }) {
                 children: "360° View coming soon"
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 71,
+                lineNumber: 69,
                 columnNumber: 9
             }, this),
             activeTab === "video" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -104,7 +105,7 @@ function CarMediaSection({ images }) {
                 children: "Video coming soon"
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 77,
+                lineNumber: 75,
                 columnNumber: 9
             }, this)
         ]

@@ -15,7 +15,6 @@ export default function Home() {
       <PopularUsedCars/>
       <StatsCard/>
       <FeedbackSlider/>
-      
     </div>
   );
 }

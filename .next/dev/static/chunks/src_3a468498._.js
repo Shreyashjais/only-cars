@@ -28,7 +28,7 @@ const CustomDropdown = ({ items, label, placement = "bottomLeft", trigger = [
         className: "w-full",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
             type: "button",
-            className: "w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
+            className: "w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white cursor-pointer text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$space$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__$3c$export__default__as__Space$3e$__["Space"], {
                 className: "flex justify-between w-full",
                 children: [
@@ -712,7 +712,8 @@ const carData = [
         fuel: "Petrol",
         location: "Mumbai, Maharashtra",
         price: "₹5.45L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -723,7 +724,8 @@ const carData = [
         fuel: "Diesel",
         location: "Bangalore, Karnataka",
         price: "₹12.80L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -734,7 +736,8 @@ const carData = [
         fuel: "Petrol",
         location: "Delhi, NCR",
         price: "₹9.20L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -745,7 +748,8 @@ const carData = [
         fuel: "Diesel",
         location: "Pune, Maharashtra",
         price: "₹28.5L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -756,7 +760,8 @@ const carData = [
         fuel: "Petrol",
         location: "Hyderabad, Telangana",
         price: "₹17.25L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -767,7 +772,8 @@ const carData = [
         fuel: "Diesel",
         location: "Jaipur, Rajasthan",
         price: "₹15.40L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -778,7 +784,8 @@ const carData = [
         fuel: "Diesel",
         location: "Chennai, Tamil Nadu",
         price: "₹18.60L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -789,7 +796,8 @@ const carData = [
         fuel: "Petrol",
         location: "Kolkata, West Bengal",
         price: "₹9.90L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     }
 ];
 const feedBackData = [
@@ -884,7 +892,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 271,
+        lineNumber: 279,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -934,7 +942,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 295,
+        lineNumber: 303,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -980,7 +988,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 318,
+        lineNumber: 326,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -1025,7 +1033,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 345,
+            lineNumber: 353,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -1038,7 +1046,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 351,
+            lineNumber: 359,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -1050,7 +1058,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 356,
+            lineNumber: 364,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -1061,7 +1069,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 365,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -1072,7 +1080,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 358,
+            lineNumber: 366,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -1083,7 +1091,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 367,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -1094,7 +1102,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 360,
+            lineNumber: 368,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -1105,7 +1113,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 361,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
@@ -2370,7 +2378,7 @@ function FifthForm() {
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: " flex justify-center ",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    className: "mt-4 w-full max-w-3xl border cursor-pointer transition active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700",
+                                    className: "mt-4 w-full max-w-3xl border cursor-pointer transition-all active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700",
                                     children: "List My Car"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sellYourCar/fifthForm.tsx",
@@ -2663,7 +2671,7 @@ function Page() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "w-11/12 bg-white mt-15 m-4 rounded-lg px-4 md:px-8 py-6 shadow-sm max-w-6xl",
+                className: "w-11/12 bg-white my-15 m-4  rounded-lg px-4 md:px-8 py-6 shadow-sm max-w-6xl",
                 children: [
                     formSections[currentStep - 1],
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {

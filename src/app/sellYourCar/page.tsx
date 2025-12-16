@@ -91,7 +91,7 @@ function Page() {
         </div>
       </div>
 
-      <div className="w-11/12 bg-white mt-15 m-4 rounded-lg px-4 md:px-8 py-6 shadow-sm max-w-6xl">
+      <div className="w-11/12 bg-white my-15 m-4  rounded-lg px-4 md:px-8 py-6 shadow-sm max-w-6xl">
         {formSections[currentStep - 1]}
 
         <div className="w-full mt-8">

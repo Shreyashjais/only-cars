@@ -6,6 +6,7 @@ import CustomTabs from "../tabs";
 import CustomSwiper from "../customSwiper";
 import { SwiperSlide } from "swiper/react";
 import CarCard from "../cars/carsCard";
+import Link from "next/link";
 
 function FeaturedCars() {
   const [activeTab, setActiveTab] = useState("latest");
@@ -19,10 +20,11 @@ function FeaturedCars() {
             alignLeft={true}
             subtitle="Handpicked certified cars with complete inspection reports and warranty"
           />
-
-          <button className="px-8 py-3 border-2 border-[#0051AD] text-[#0051AD] rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide">
-            View All Cars
-          </button>
+          <Link href="/buyCars">
+            <button className="px-8 py-3 border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide">
+              View All Cars
+            </button>
+          </Link>
         </div>
 
         <div className="mt-6">
@@ -36,10 +38,7 @@ function FeaturedCars() {
         <div className="mt-6 pb-4 px-3">
           <CustomSwiper>
             {carData.map((car, idx) => (
-              <SwiperSlide
-                key={idx}
-                style={{ width: "350px" }}
-              >
+              <SwiperSlide key={idx} style={{ width: "350px" }}>
                 <CarCard {...car} />
               </SwiperSlide>
             ))}
