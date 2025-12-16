@@ -38,20 +38,19 @@ export default function CarMediaSection({ images }: Props) {
         ))}
       </div>
 
-  
       {activeTab === "photos" && (
         <div className="max-w-8xl w-full  gap-3 flex">
           {visibleImages.map((img, index) => (
             <div
               key={index}
               className={clsx(
-                "relative w-[90px] h-[72px] rounded-lg overflow-hidden cursor-pointer",
-                
+                "relative w-[90px] h-[72px] rounded-lg overflow-hidden cursor-pointer"
               )}
             >
               <Image
                 src={img}
                 alt={`car-${index}`}
+                loading="lazy"
                 fill
                 className="object-cover"
               />
@@ -66,7 +65,6 @@ export default function CarMediaSection({ images }: Props) {
         </div>
       )}
 
-    
       {activeTab === "view360" && (
         <div className="h-[120px] flex items-center justify-center text-gray-500 text-sm">
           360° View coming soon

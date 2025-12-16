@@ -31,6 +31,7 @@ function BuyCarCardsContainer() {
               alt={car.title}
               width={500}
               height={300}
+              loading="lazy"
               className="w-full h-48 object-cover"
             />
 

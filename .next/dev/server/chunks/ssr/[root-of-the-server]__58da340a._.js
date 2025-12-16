@@ -1124,30 +1124,31 @@ function SimilarCards() {
                 children: "Similar Cars You Might Like"
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                lineNumber: 9,
+                lineNumber: 8,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6",
                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["carCardData"].slice(0, 3).map((car)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                        href: `/buy-car/${car.slug}`,
-                        className: "group rounded-2xl border border-gray-200 overflow-hidden hover:shadow-md transition",
+                        href: `/buyCars/${car.slug}`,
+                        className: "group rounded-2xl border border-gray-200 overflow-hidden hover:shadow-md transition active:scale-95 duration-500",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "relative h-44 w-full",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                     src: car.image,
                                     alt: car.title,
+                                    loading: "lazy",
                                     fill: true,
                                     className: "object-cover"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                                    lineNumber: 23,
+                                    lineNumber: 19,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                                lineNumber: 22,
+                                lineNumber: 18,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1158,7 +1159,7 @@ function SimilarCards() {
                                         children: car.title
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                                        lineNumber: 32,
+                                        lineNumber: 28,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1169,7 +1170,7 @@ function SimilarCards() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                                        lineNumber: 36,
+                                        lineNumber: 31,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1184,24 +1185,24 @@ function SimilarCards() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                                        lineNumber: 40,
+                                        lineNumber: 34,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                                lineNumber: 31,
+                                lineNumber: 27,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, car.id, true, {
                         fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                        lineNumber: 16,
+                        lineNumber: 13,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/similarCard.tsx",
-                lineNumber: 14,
+                lineNumber: 11,
                 columnNumber: 7
             }, this)
         ]
@@ -1307,9 +1308,9 @@ function BuyCarSlugPage({ params }) {
                             src: car.gallery.images[0],
                             alt: car.slug,
                             width: 1200,
+                            loading: "lazy",
                             height: 800,
-                            className: "w-full h-[420px] object-cover rounded-xl",
-                            priority: true
+                            className: "w-full h-[420px] object-cover rounded-xl"
                         }, void 0, false, {
                             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
                             lineNumber: 51,

@@ -1684,6 +1684,7 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                         alt: title,
                         width: 400,
                         height: 200,
+                        loading: "lazy",
                         className: "w-full h-[180px] object-cover"
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
@@ -1697,19 +1698,19 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$go$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GoShieldCheck"], {}, void 0, false, {
                                     fileName: "[project]/src/components/cars/carsCard.tsx",
-                                    lineNumber: 47,
+                                    lineNumber: 48,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 " Certified"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/cars/carsCard.tsx",
-                            lineNumber: 46,
+                            lineNumber: 47,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0))
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 44,
+                        lineNumber: 45,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1719,19 +1720,19 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                             children: ownerType
                         }, void 0, false, {
                             fileName: "[project]/src/components/cars/carsCard.tsx",
-                            lineNumber: 56,
+                            lineNumber: 57,
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0))
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 53,
+                        lineNumber: 54,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FiHeart"], {
                         className: "absolute top-3 right-3 text-white text-[22px] cursor-pointer drop-shadow-md hover:text-red-500 transition"
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 61,
+                        lineNumber: 62,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
@@ -1745,7 +1746,7 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                 children: title
             }, void 0, false, {
                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                lineNumber: 65,
+                lineNumber: 66,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1758,28 +1759,10 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                                 className: "text-[18px]"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                                lineNumber: 71,
-                                columnNumber: 51
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            year
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 71,
-                        columnNumber: 9
-                    }, ("TURBOPACK compile-time value", void 0)),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: "flex items-center gap-1",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PiSpeedometerLight"], {
-                                className: "text-[18px]"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/cars/carsCard.tsx",
                                 lineNumber: 72,
                                 columnNumber: 51
                             }, ("TURBOPACK compile-time value", void 0)),
-                            kms,
-                            " km"
+                            year
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
@@ -1789,24 +1772,42 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         className: "flex items-center gap-1",
                         children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PiSpeedometerLight"], {
+                                className: "text-[18px]"
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/cars/carsCard.tsx",
+                                lineNumber: 73,
+                                columnNumber: 51
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            kms,
+                            " km"
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/cars/carsCard.tsx",
+                        lineNumber: 73,
+                        columnNumber: 9
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "flex items-center gap-1",
+                        children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaGasPump"], {
                                 className: "text-[16px]"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                                lineNumber: 73,
+                                lineNumber: 74,
                                 columnNumber: 51
                             }, ("TURBOPACK compile-time value", void 0)),
                             fuel
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 73,
+                        lineNumber: 74,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                lineNumber: 70,
+                lineNumber: 71,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1816,21 +1817,21 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                         className: "text-[18px]"
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 78,
+                        lineNumber: 79,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     location
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                lineNumber: 77,
+                lineNumber: 78,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "border-t border-gray-200 my-3 mx-3"
             }, void 0, false, {
                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                lineNumber: 83,
+                lineNumber: 84,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1841,7 +1842,7 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                         children: price
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 87,
+                        lineNumber: 88,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1849,13 +1850,13 @@ const CarCard = ({ image, title, ownerType, year, kms, fuel, location, price, ce
                         children: "View Details"
                     }, void 0, false, {
                         fileName: "[project]/src/components/cars/carsCard.tsx",
-                        lineNumber: 88,
+                        lineNumber: 89,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/cars/carsCard.tsx",
-                lineNumber: 86,
+                lineNumber: 87,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
@@ -2011,6 +2012,7 @@ function TestimonialCard({ data }) {
                     alt: data.name,
                     width: 64,
                     height: 64,
+                    loading: "lazy",
                     className: "rounded-md object-cover shadow-lg border-2 border-white"
                 }, void 0, false, {
                     fileName: "[project]/src/components/feedback/feedbackCard.tsx",
@@ -2028,12 +2030,12 @@ function TestimonialCard({ data }) {
                     size: 22
                 }, void 0, false, {
                     fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                    lineNumber: 31,
+                    lineNumber: 32,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                lineNumber: 30,
+                lineNumber: 31,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2043,19 +2045,19 @@ function TestimonialCard({ data }) {
                     children: data.feedback
                 }, void 0, false, {
                     fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                    lineNumber: 35,
+                    lineNumber: 36,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                lineNumber: 34,
+                lineNumber: 35,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("hr", {
                 className: "my-4 border-gray-200"
             }, void 0, false, {
                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                lineNumber: 40,
+                lineNumber: 41,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2068,7 +2070,7 @@ function TestimonialCard({ data }) {
                                 children: data.name
                             }, void 0, false, {
                                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                                lineNumber: 44,
+                                lineNumber: 45,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2076,13 +2078,13 @@ function TestimonialCard({ data }) {
                                 children: data.city
                             }, void 0, false, {
                                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                                lineNumber: 45,
+                                lineNumber: 46,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                        lineNumber: 43,
+                        lineNumber: 44,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2094,14 +2096,14 @@ function TestimonialCard({ data }) {
                                     className: "text-[#105F7A] text-lg"
                                 }, `f-${i}`, false, {
                                     fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                                    lineNumber: 50,
+                                    lineNumber: 51,
                                     columnNumber: 13
                                 }, this)),
                             hasHalfStar && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoStarHalf"], {
                                 className: "text-[#105F7A] text-lg"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                                lineNumber: 53,
+                                lineNumber: 54,
                                 columnNumber: 27
                             }, this),
                             [
@@ -2110,19 +2112,19 @@ function TestimonialCard({ data }) {
                                     className: "text-gray-300 text-lg"
                                 }, `e-${i}`, false, {
                                     fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                                    lineNumber: 56,
+                                    lineNumber: 57,
                                     columnNumber: 13
                                 }, this))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                        lineNumber: 48,
+                        lineNumber: 49,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/feedback/feedbackCard.tsx",
-                lineNumber: 42,
+                lineNumber: 43,
                 columnNumber: 7
             }, this)
         ]

@@ -52,9 +52,9 @@ export default function BuyCarSlugPage({ params }: PageProps) {
             src={car.gallery.images[0]}
             alt={car.slug}
             width={1200}
+            loading="lazy"
             height={800}
             className="w-full h-[420px] object-cover rounded-xl"
-            priority
           />
         </div>
 

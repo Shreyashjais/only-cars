@@ -38,6 +38,7 @@ const CarCard: React.FC<CarCardProps> = ({
           alt={title}
           width={400}
           height={200}
+          loading="lazy"
           className="w-full h-[180px] object-cover"
         />
 
