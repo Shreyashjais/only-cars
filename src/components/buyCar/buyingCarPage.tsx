@@ -27,7 +27,7 @@ function BuyingCarPage() {
   }
 
  
-  const sortItems: MenuProps["items"] = [
+  const sortItems = [
     { key: "recommended", label: "Recommended" },
     { key: "latest", label: "Latest Listings" },
     { key: "price_low_high", label: "Price: Low to High" },

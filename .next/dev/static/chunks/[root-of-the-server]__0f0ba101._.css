@@ -786,6 +786,10 @@
     height: calc(var(--spacing) * 10);
   }
 
+  .h-11 {
+    height: calc(var(--spacing) * 11);
+  }
+
   .h-12 {
     height: calc(var(--spacing) * 12);
   }
@@ -1850,6 +1854,12 @@
   @media (hover: hover) {
     .hover\:border-\[\#0051AD\]:hover {
       border-color: #0051ad;
+    }
+  }
+
+  @media (hover: hover) {
+    .hover\:bg-\[\#e8edf3\]:hover {
+      background-color: #e8edf3;
     }
   }
 

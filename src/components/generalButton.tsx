@@ -21,7 +21,7 @@ export default function GeneralButton({
         text-white 
         font-semibold 
         px-4 
-        h-12
+        h-11
         rounded-lg 
         transition 
         active:scale-95

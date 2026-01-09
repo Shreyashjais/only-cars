@@ -28,7 +28,7 @@ function FifthForm() {
           <p className="text-center text-sm text-gray-600">
             Estimated Market Value
           </p>
-
+ 
           <p className="text-center text-3xl md:text-4xl font-bold text-[#0051AD] mt-1">
             {data.minValue} – {data.maxValue}
           </p>

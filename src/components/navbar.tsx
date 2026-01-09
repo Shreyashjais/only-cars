@@ -3,12 +3,11 @@
 import { useState } from "react";
 import { Drawer } from "antd";
 import { FaCarSide, FaHeart, FaBars } from "react-icons/fa";
-import { FaLocationDot } from "react-icons/fa6";
-import { MdKeyboardArrowDown } from "react-icons/md";
 import { HiUser } from "react-icons/hi2";
 import { IoCloseOutline } from "react-icons/io5";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import LocationPill from "./location/locationButton";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -37,12 +36,8 @@ export default function Navbar() {
               </h2>
             </button>
           </Link>
-
-          <div className="hidden xl:flex items-center gap-2 bg-[#F1F5F9] px-4 py-2 rounded-full text-sm cursor-pointer">
-            <FaLocationDot className="text-[#0284c7]" />
-            <span>New Delhi</span>
-            <MdKeyboardArrowDown className="text-gray-600" />
-          </div>
+<div className="hidden xl:flex"><LocationPill/></div>
+          
         </div>
 
         <div className="hidden xl:flex items-center gap-8 font-medium text-gray-700">
@@ -74,9 +69,7 @@ export default function Navbar() {
         title={
           <div className="flex justify-between">
             <div className="flex items-center gap-2 cursor-pointer">
-              <FaLocationDot className="text-[#0284c7]" />
-              <span>New Delhi</span>
-              <MdKeyboardArrowDown />
+              <LocationPill/>
             </div>
             <IoCloseOutline
               className="cursor-pointer text-xl "

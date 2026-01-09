@@ -8,7 +8,7 @@ type Option = {
 };
 
 type Field = {
-  name: string; 
+  name: string;
   label: string;
   options: Option[];
 };

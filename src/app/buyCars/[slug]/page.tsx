@@ -46,7 +46,7 @@ export default function BuyCarSlugPage({ params }: PageProps) {
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Buy Cars", href: "/buyCars" },
-    { label: car.title, href:`/buycars/${car.slug}` }, 
+    { label: car.title, href:`/buycars/${car.slug}` },
   ];
 
   return (

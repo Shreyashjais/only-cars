@@ -17,7 +17,7 @@ function BuyCarCardsContainer() {
       {carCardData.map((car) => (
         <div
           key={car.id}
-          className="flex flex-col   duration-200  h-full rounded-xl shadow-sm bg-white overflow-hidden hover:shadow-md transition"
+          className="flex flex-col duration-200 h-full rounded-xl shadow-sm bg-white overflow-hidden hover:shadow-md transition"
         >
           <div className="relative">
             <Image
@@ -28,7 +28,6 @@ function BuyCarCardsContainer() {
               loading="lazy"
               className="w-full h-48 object-cover"
             />
-
             <div className="absolute top-3 left-3 flex gap-2">
               {car.certified && (
                 <span className="bg-[#3bba69] text-white text-xs px-2 py-1 rounded-md">
