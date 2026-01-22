@@ -1,9 +1,9 @@
 "use client";
 import { useState } from "react";
-import SectionHeader from "../sectionHeader";
+import SectionHeader from "../general/sectionHeader";
 import { carData, featuredTabs } from "@/utils/constant";
-import CustomTabs from "../tabs";
-import CustomSwiper from "../customSwiper";
+import CustomTabs from "../general/tabs";
+import CustomSwiper from "../general/customSwiper";
 import { SwiperSlide } from "swiper/react";
 import CarCard from "../cars/carsCard";
 import Link from "next/link";

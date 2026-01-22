@@ -1,20 +1,16 @@
-import HeroBanner from "@/components/landingPage/banner";
-import PopularUsedCars from "@/components/landingPage/categoryGrid";
-import FeaturedCars from "@/components/landingPage/featuredCars";
-import FeedbackSlider from "@/components/landingPage/feedbacks";
-import GeneralInfo from "@/components/landingPage/generalInfo";
-import StatsCard from "@/components/landingPage/statsCard";
+import LandingPage from "@/components/landingPage/landingPage";
+import { serverFetch } from "@/lib/serverFetch";
+import { ApiResponse, Brand, City } from "@/utils/interface";
 
 
-export default function Home() {
+export default async function Home() {
+  const brandRes = await serverFetch<ApiResponse<Brand[]>>("/brands");
+  const cityRes = await serverFetch<ApiResponse<City[]>>("/cities");
+
   return (
-    <div className="">
-      <HeroBanner/>
-      <GeneralInfo/>
-      <FeaturedCars/>
-      <PopularUsedCars/>
-      <StatsCard/>
-      <FeedbackSlider/>
-    </div>
+    <LandingPage
+      brands={brandRes.data}
+      cities={cityRes.data}
+    />
   );
 }

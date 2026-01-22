@@ -4,7 +4,7 @@ import { BsFuelPump } from "react-icons/bs";
 import { GiGearStick } from "react-icons/gi";
 import { HiOutlineLocationMarker } from "react-icons/hi";
 import { PiSpeedometer } from "react-icons/pi";
-import GeneralButton from "../generalButton";
+import GeneralButton from "../general/generalButton";
 import Link from "next/link";
 
 const handleSearch = () => {

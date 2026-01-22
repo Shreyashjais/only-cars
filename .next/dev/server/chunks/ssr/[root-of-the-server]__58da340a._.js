@@ -201,7 +201,8 @@ const carData = [
         fuel: "Petrol",
         location: "Mumbai, Maharashtra",
         price: "₹5.45L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -212,7 +213,8 @@ const carData = [
         fuel: "Diesel",
         location: "Bangalore, Karnataka",
         price: "₹12.80L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -223,7 +225,8 @@ const carData = [
         fuel: "Petrol",
         location: "Delhi, NCR",
         price: "₹9.20L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -234,7 +237,8 @@ const carData = [
         fuel: "Diesel",
         location: "Pune, Maharashtra",
         price: "₹28.5L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -245,7 +249,8 @@ const carData = [
         fuel: "Petrol",
         location: "Hyderabad, Telangana",
         price: "₹17.25L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -256,7 +261,8 @@ const carData = [
         fuel: "Diesel",
         location: "Jaipur, Rajasthan",
         price: "₹15.40L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -267,7 +273,8 @@ const carData = [
         fuel: "Diesel",
         location: "Chennai, Tamil Nadu",
         price: "₹18.60L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     },
     {
         image: "/assets/car.jpeg",
@@ -278,7 +285,8 @@ const carData = [
         fuel: "Petrol",
         location: "Kolkata, West Bengal",
         price: "₹9.90L",
-        certified: true
+        certified: true,
+        slug: "hyundai-creta-2022-delhi"
     }
 ];
 const feedBackData = [
@@ -373,7 +381,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 271,
+        lineNumber: 279,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -423,7 +431,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 295,
+        lineNumber: 303,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -469,7 +477,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 318,
+        lineNumber: 326,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -514,7 +522,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 345,
+            lineNumber: 353,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -527,7 +535,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 351,
+            lineNumber: 359,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -539,7 +547,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 356,
+            lineNumber: 364,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -550,7 +558,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 365,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -561,7 +569,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 358,
+            lineNumber: 366,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -572,7 +580,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 367,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -583,7 +591,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 360,
+            lineNumber: 368,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -594,7 +602,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 361,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
@@ -988,7 +996,7 @@ function CarPriceCard({ car }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                className: "w-full bg-[#1D4ED8] cursor-pointer active:scale-95 transition-all duration-500 text-white py-3 rounded-lg font-semibold hover:bg-blue-700",
+                className: "w-full bg-[#1D4ED8] cursor-pointer active:scale-95 transition-all duration-200 text-white py-3 rounded-lg font-semibold hover:bg-blue-700",
                 children: [
                     "Reserve for ₹",
                     car.price.reserveAmount
@@ -1007,7 +1015,7 @@ function CarPriceCard({ car }) {
                 columnNumber: 7
             }, this),
             car.actions.bookTestDrive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                className: "w-full border border-gray-300 py-3 active:scale-95 transition-all duration-500 rounded-lg font-medium text-gray-800 hover:bg-gray-50 cursor-pointer",
+                className: "w-full border border-gray-300 py-3 active:scale-95 transition-all duration-200 rounded-lg font-medium text-gray-800 hover:bg-gray-50 cursor-pointer",
                 children: "Book a Test Drive"
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/carPriceCard.tsx",
@@ -1131,7 +1139,7 @@ function SimilarCards() {
                 className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6",
                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["carCardData"].slice(0, 3).map((car)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         href: `/buyCars/${car.slug}`,
-                        className: "group rounded-2xl border border-gray-200 overflow-hidden hover:shadow-md transition active:scale-95 duration-500",
+                        className: "group rounded-2xl border border-gray-200 overflow-hidden hover:shadow-md transition active:scale-95 duration-200",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "relative h-44 w-full",
@@ -1230,6 +1238,12 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$ico
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$buyCar$2f$carMedia$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/buyCar/carMedia.tsx [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$buyCar$2f$carPriceCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/buyCar/carPriceCard.tsx [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$buyCar$2f$similarCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/buyCar/similarCard.tsx [app-rsc] (ecmascript)");
+(()=>{
+    const e = new Error("Cannot find module '@/components/breadcrumbs'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
+;
 ;
 ;
 ;
@@ -1245,54 +1259,54 @@ function BuyCarSlugPage({ params }) {
     const specIcons = {
         owner: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoPersonOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 30,
+            lineNumber: 31,
             columnNumber: 12
         }, this),
         kms: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 31,
+            lineNumber: 32,
             columnNumber: 10
         }, this),
         fuel: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoFlameOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 32,
+            lineNumber: 33,
             columnNumber: 11
         }, this),
         registration: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoDocumentTextOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 33,
+            lineNumber: 34,
             columnNumber: 19
         }, this),
         insurance: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoShieldCheckmarkOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 34,
+            lineNumber: 35,
             columnNumber: 16
         }, this),
         gear: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 35,
+            lineNumber: 36,
             columnNumber: 11
         }, this)
     };
     const sectionIcons = {
         Engine: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCog"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 39,
+            lineNumber: 40,
             columnNumber: 13
         }, this),
         Tires: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 40,
+            lineNumber: 41,
             columnNumber: 12
         }, this),
         Transmission: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 41,
+            lineNumber: 42,
             columnNumber: 19
         }, this),
         Exterior: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-            lineNumber: 42,
+            lineNumber: 43,
             columnNumber: 15
         }, this)
     };
@@ -1317,7 +1331,7 @@ function BuyCarSlugPage({ params }) {
                 items: breadcrumbItems
             }, void 0, false, {
                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                lineNumber: 53,
+                lineNumber: 54,
                 columnNumber: 8
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1334,12 +1348,12 @@ function BuyCarSlugPage({ params }) {
                             className: "w-full h-[420px] object-cover rounded-xl"
                         }, void 0, false, {
                             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                            lineNumber: 57,
+                            lineNumber: 58,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                        lineNumber: 56,
+                        lineNumber: 57,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1348,12 +1362,12 @@ function BuyCarSlugPage({ params }) {
                             car: car
                         }, void 0, false, {
                             fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                            lineNumber: 68,
+                            lineNumber: 69,
                             columnNumber: 50
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                        lineNumber: 68,
+                        lineNumber: 69,
                         columnNumber: 8
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1367,13 +1381,13 @@ function BuyCarSlugPage({ params }) {
                                         images: car.gallery.images
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 72,
+                                        lineNumber: 73,
                                         columnNumber: 44
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                lineNumber: 72,
+                                lineNumber: 73,
                                 columnNumber: 9
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1383,7 +1397,7 @@ function BuyCarSlugPage({ params }) {
                                         children: "Overview"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 75,
+                                        lineNumber: 76,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1391,7 +1405,7 @@ function BuyCarSlugPage({ params }) {
                                         children: car.overview.description
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 76,
+                                        lineNumber: 77,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1404,7 +1418,7 @@ function BuyCarSlugPage({ params }) {
                                                         children: specIcons[spec.icon]
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 83,
+                                                        lineNumber: 84,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1415,7 +1429,7 @@ function BuyCarSlugPage({ params }) {
                                                                 children: spec.label
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                                lineNumber: 88,
+                                                                lineNumber: 89,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1423,30 +1437,30 @@ function BuyCarSlugPage({ params }) {
                                                                 children: spec.value
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                                lineNumber: 89,
+                                                                lineNumber: 90,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 87,
+                                                        lineNumber: 88,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, i, true, {
                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                lineNumber: 82,
+                                                lineNumber: 83,
                                                 columnNumber: 17
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 80,
+                                        lineNumber: 81,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                lineNumber: 73,
+                                lineNumber: 74,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1459,28 +1473,28 @@ function BuyCarSlugPage({ params }) {
                                                 children: "Inspection Report"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                lineNumber: 103,
+                                                lineNumber: 104,
                                                 columnNumber: 15
                                             }, this),
                                             car.inspectionReport.downloadableReport && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                                className: "flex font-semibold items-center cursor-pointer transition-all active:scale-95 duration-500 gap-2 px-4 py-2 border border-gray-300 rounded-lg text-sm  hover:bg-gray-50",
+                                                className: "flex font-semibold items-center cursor-pointer transition-all active:scale-95 duration-200 gap-2 px-4 py-2 border border-gray-300 rounded-lg text-sm  hover:bg-gray-50",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$bs$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["BsDownload"], {}, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 109,
+                                                        lineNumber: 110,
                                                         columnNumber: 19
                                                     }, this),
                                                     "Download PDF"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                lineNumber: 108,
+                                                lineNumber: 109,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 102,
+                                        lineNumber: 103,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1494,7 +1508,7 @@ function BuyCarSlugPage({ params }) {
                                                         children: car.inspectionReport.score
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 117,
+                                                        lineNumber: 118,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1507,7 +1521,7 @@ function BuyCarSlugPage({ params }) {
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                                lineNumber: 122,
+                                                                lineNumber: 123,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1515,19 +1529,19 @@ function BuyCarSlugPage({ params }) {
                                                                 children: car.inspectionReport.summary
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                                lineNumber: 125,
+                                                                lineNumber: 126,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 121,
+                                                        lineNumber: 122,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                lineNumber: 116,
+                                                lineNumber: 117,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1535,20 +1549,20 @@ function BuyCarSlugPage({ params }) {
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoShieldCheckmarkOutline"], {}, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 132,
+                                                        lineNumber: 133,
                                                         columnNumber: 17
                                                     }, this),
                                                     car.inspectionReport.certifiedBy
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                lineNumber: 131,
+                                                lineNumber: 132,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 115,
+                                        lineNumber: 116,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1563,7 +1577,7 @@ function BuyCarSlugPage({ params }) {
                                                         children: sectionIcons[section.title]
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 148,
+                                                        lineNumber: 149,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1571,7 +1585,7 @@ function BuyCarSlugPage({ params }) {
                                                         children: section.title
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 158,
+                                                        lineNumber: 159,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1579,54 +1593,54 @@ function BuyCarSlugPage({ params }) {
                                                         children: section.status
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                        lineNumber: 161,
+                                                        lineNumber: 162,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, i, true, {
                                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                                lineNumber: 144,
+                                                lineNumber: 145,
                                                 columnNumber: 21
                                             }, this);
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                        lineNumber: 137,
+                                        lineNumber: 138,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                                lineNumber: 101,
+                                lineNumber: 102,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                        lineNumber: 71,
+                        lineNumber: 72,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                lineNumber: 54,
+                lineNumber: 55,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$buyCar$2f$similarCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                     fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                    lineNumber: 175,
+                    lineNumber: 176,
                     columnNumber: 12
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-                lineNumber: 175,
+                lineNumber: 176,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/buyCars/[slug]/page.tsx",
-        lineNumber: 52,
+        lineNumber: 53,
         columnNumber: 5
     }, this);
 }

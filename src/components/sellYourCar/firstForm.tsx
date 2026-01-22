@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
 import type { MenuProps } from "antd";
 import { FaCarSide } from "react-icons/fa";
-import CustomDropdown from "../customDropdown";
-import CustomInput from "../customInput";
+import CustomDropdown from "../general/customDropdown";
+import CustomInput from "../general/customInput";
+import { useCarInspectionStore } from "@/store/carInspectionStore";
 
 const menuBrand = [
   { key: "maruti", label: "Maruti Suzuki" },
@@ -36,32 +36,25 @@ const menuCity = [
 ];
 
 function FirstForm() {
-  const [brand, setBrand] = useState("Select Brand");
-  const [year, setYear] = useState("Select year");
-  const [city, setCity] = useState("Select city");
-
-  const[model, setModel] = useState("")
-  const[variant, setVariant] = useState("")
-  const[km, setKm] = useState("")
+  const { brand, model, yearOfManufacture, variant, kmDriven, city, setField } =
+    useCarInspectionStore();
 
   const handleBrandSelect: MenuProps["onClick"] = ({ key }) => {
     const selected = menuBrand.find((i) => i.key === key);
-    if (selected) setBrand(selected.label);
+    if (selected) setField("brand", selected.label);
   };
 
   const handleYearSelect: MenuProps["onClick"] = ({ key }) => {
-    const selected = menuYear.find((i) => i.key === key);
-    if (selected) setYear(selected.label);
+    setField("yearOfManufacture", Number(key));
   };
 
   const handleCitySelect: MenuProps["onClick"] = ({ key }) => {
     const selected = menuCity.find((i) => i.key === key);
-    if (selected) setCity(selected.label);
+    if (selected) setField("city", selected.label);
   };
 
   return (
     <div className="flex flex-col gap-8 w-full">
-   
       <div className="flex items-center gap-4">
         <div className="text-white bg-[#0051AD] p-2 rounded-full">
           <FaCarSide size={30} />
@@ -83,7 +76,7 @@ function FirstForm() {
           </span>
           <CustomDropdown
             items={menuBrand}
-            label={brand}
+            label={brand || "Select Brand"}
             onSelect={handleBrandSelect}
           />
         </div>
@@ -94,13 +87,12 @@ function FirstForm() {
           </span>
           <CustomInput
             value={model}
-            onChange={(e) => {setModel(e.target.value)}}
+            onChange={(e) => setField("model", e.target.value)}
             placeholder="e.g., Swift, Creta"
           />
         </div>
       </div>
 
-  
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="flex flex-col gap-2">
           <span className="text-sm md:text-base font-medium text-[#1F232E]">
@@ -108,7 +100,7 @@ function FirstForm() {
           </span>
           <CustomDropdown
             items={menuYear}
-            label={year}
+            label={yearOfManufacture || "Select year"}
             onSelect={handleYearSelect}
           />
         </div>
@@ -119,7 +111,7 @@ function FirstForm() {
           </span>
           <CustomInput
             value={variant}
-            onChange={(e) => {setVariant(e.target.value)}}
+            onChange={(e) => setField("variant", e.target.value)}
             placeholder="e.g., VXI, SX"
           />
         </div>
@@ -131,8 +123,8 @@ function FirstForm() {
             Kilometers Driven
           </span>
           <CustomInput
-            value={km}
-            onChange={(e) => {setKm(e.target.value)}}
+            value={kmDriven}
+            onChange={(e) => setField("kmDriven", Number(e.target.value))}
             placeholder="e.g., 35000"
           />
         </div>
@@ -143,7 +135,7 @@ function FirstForm() {
           </span>
           <CustomDropdown
             items={menuCity}
-            label={city}
+            label={city || "Select city"}
             onSelect={handleCitySelect}
           />
         </div>

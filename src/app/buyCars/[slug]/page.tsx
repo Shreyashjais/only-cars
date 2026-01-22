@@ -14,7 +14,7 @@ import { ReactNode } from "react";
 import CarMediaSection from "@/components/buyCar/carMedia";
 import CarPriceCard from "@/components/buyCar/carPriceCard";
 import SimilarCards from "@/components/buyCar/similarCard";
-import Breadcrumbs from "@/components/breadcrumbs";
+import Breadcrumbs from "@/components/general/breadcrumbs";
 
 interface PageProps {
   params: {

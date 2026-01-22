@@ -7,8 +7,7 @@ import { HiUser } from "react-icons/hi2";
 import { IoCloseOutline } from "react-icons/io5";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import LocationPill from "./location/locationButton";
-
+import LocationPill from "../location/locationButton";
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -36,8 +35,7 @@ export default function Navbar() {
               </h2>
             </button>
           </Link>
-<div className="hidden xl:flex"><LocationPill/></div>
-          
+<div className="hidden xl:flex"><LocationPill/></div> 
         </div>
 
         <div className="hidden xl:flex items-center gap-8 font-medium text-gray-700">

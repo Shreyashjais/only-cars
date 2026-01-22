@@ -7,7 +7,7 @@ __turbopack_context__.s([
     ()=>__TURBOPACK__default__export__
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fi$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fi/index.mjs [app-client] (ecmascript)"); // search icon
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fi$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fi/index.mjs [app-client] (ecmascript)");
 "use client";
 ;
 ;
@@ -20,7 +20,7 @@ const CustomInput = ({ label, value, placeholder, showSearchIcon = false, onChan
                 children: label
             }, void 0, false, {
                 fileName: "[project]/src/components/customInput.tsx",
-                lineNumber: 25,
+                lineNumber: 30,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -30,36 +30,36 @@ const CustomInput = ({ label, value, placeholder, showSearchIcon = false, onChan
                         className: "absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 text-lg"
                     }, void 0, false, {
                         fileName: "[project]/src/components/customInput.tsx",
-                        lineNumber: 32,
+                        lineNumber: 37,
                         columnNumber: 11
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                        value: value,
+                        value: value ?? "",
                         placeholder: placeholder,
                         onChange: onChange,
                         ...props,
                         className: `
             w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 outline-none
             transition-all duration-200 text-sm md:text-base
-            placeholder:text-xs md:placeholder:text-sm 
+            placeholder:text-xs md:placeholder:text-sm
             focus:border-[#0051AD] focus:border-2
-            ${showSearchIcon ? "pl-10" : ""}   // 👈 spacing when icon is visible
+            ${showSearchIcon ? "pl-10" : ""}
           `
                     }, void 0, false, {
                         fileName: "[project]/src/components/customInput.tsx",
-                        lineNumber: 37,
+                        lineNumber: 40,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/customInput.tsx",
-                lineNumber: 30,
+                lineNumber: 35,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/customInput.tsx",
-        lineNumber: 23,
+        lineNumber: 28,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 };
@@ -1687,7 +1687,7 @@ function Paginate({ current, total, pageSize, onChange }) {
                 children: "Previous"
             }, void 0, false, {
                 fileName: "[project]/src/components/pagination.tsx",
-                lineNumber: 26,
+                lineNumber: 25,
                 columnNumber: 7
             }, this),
             pages.map((page, index)=>{
@@ -1697,7 +1697,7 @@ function Paginate({ current, total, pageSize, onChange }) {
                         children: "…"
                     }, index, false, {
                         fileName: "[project]/src/components/pagination.tsx",
-                        lineNumber: 44,
+                        lineNumber: 43,
                         columnNumber: 13
                     }, this);
                 }
@@ -1710,7 +1710,7 @@ function Paginate({ current, total, pageSize, onChange }) {
                     children: page
                 }, index, false, {
                     fileName: "[project]/src/components/pagination.tsx",
-                    lineNumber: 54,
+                    lineNumber: 53,
                     columnNumber: 11
                 }, this);
             }),
@@ -1723,7 +1723,7 @@ function Paginate({ current, total, pageSize, onChange }) {
                 children: "Next"
             }, void 0, false, {
                 fileName: "[project]/src/components/pagination.tsx",
-                lineNumber: 72,
+                lineNumber: 71,
                 columnNumber: 7
             }, this)
         ]

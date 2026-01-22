@@ -14,6 +14,8 @@ function useLocation() {
     _s();
     const [state, setState] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
         "useLocation.useState": ()=>{
+            if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+            ;
             const savedCity = localStorage.getItem("city");
             return savedCity ? {
                 status: "success",
@@ -69,7 +71,7 @@ function useLocation() {
         detectLocation
     };
 }
-_s(useLocation, "p50Tz7GiFtDrvwqGlBM9tXBtAOw=");
+_s(useLocation, "A/w9rvYdRrCVxXG6dUW3rUCKB/0=");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }

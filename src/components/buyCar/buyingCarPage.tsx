@@ -2,14 +2,14 @@
 
 import { useState } from "react";
 import { Drawer, type MenuProps } from "antd";
-import CustomInput from "../customInput";
-import GeneralButton from "../generalButton";
+import CustomInput from "../general/customInput";
+import GeneralButton from "../general/generalButton";
 import BuyCarCardsContainer from "./buyCarCardsContainer";
 import Filters from "./filterSection";
-import CustomDropdown from "../customDropdown";
+import CustomDropdown from "../general/customDropdown";
 import { CiFilter } from "react-icons/ci";
 import { RxCross2 } from "react-icons/rx";
-import Paginate from "../pagination";
+import Paginate from "../general/pagination";
 
 const handleSearch = () => {
   console.log("search button clicked");

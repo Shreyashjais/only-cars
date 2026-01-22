@@ -9,6 +9,10 @@ type LocationState =
 
 export function useLocation() {
   const [state, setState] = useState<LocationState>(() => {
+    if (typeof window === "undefined") {
+      return { status: "idle" };
+    }
+
     const savedCity = localStorage.getItem("city");
     return savedCity
       ? { status: "success", city: savedCity }
@@ -27,6 +31,7 @@ export function useLocation() {
       async (position) => {
         try {
           const { latitude, longitude } = position.coords;
+
           const res = await fetch(
             `${process.env.NEXT_PUBLIC_LOCATION_API}/reverse?format=json&lat=${latitude}&lon=${longitude}`
           );

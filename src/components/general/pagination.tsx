@@ -22,7 +22,6 @@ export default function Paginate({
 
   return (
     <div className="flex items-center justify-center gap-2 mt-8 flex-wrap">
-    
       <button
         disabled={current === 1}
         onClick={() => onChange(current - 1)}
