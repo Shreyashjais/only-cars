@@ -1,8 +1,3 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
-  "/buyCars/[slug]/page": "app/buyCars/[slug]/page.js",
-  "/buyCars/page": "app/buyCars/page.js",
-  "/howItWorks/page": "app/howItWorks/page.js",
-  "/page": "app/page.js",
-  "/sellYourCar/page": "app/sellYourCar/page.js"
+  "/howItWorks/page": "app/howItWorks/page.js"
 }
