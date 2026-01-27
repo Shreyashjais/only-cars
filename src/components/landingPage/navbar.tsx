@@ -1,25 +1,38 @@
 "use client";
 
 import { useState } from "react";
-import { Drawer } from "antd";
 import { FaCarSide, FaHeart, FaBars } from "react-icons/fa";
 import { HiUser } from "react-icons/hi2";
-import { IoCloseOutline } from "react-icons/io5";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import LocationPill from "../location/locationButton";
+import MobileSidebar from "./mobileSidebar";
+import GeneralButton from "../general/generalButton";
+import useAuthStore from "@/store/authStore";
+import { FaRegHeart } from "react-icons/fa6";
+import { menuLinks } from "@/utils/constant";
+
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
 
+  const { user } = useAuthStore();
+
   const isActive = (path: string) => pathname === path;
 
   const linkClass = (path: string) =>
-    `transition cursor-pointer ${
+    `
+    relative cursor-pointer transition 
+    after:content-[''] after:absolute after:left-0 after:-bottom-1
+    after:h-[2px] after:w-0 after:bg-[#0284c7]
+    after:transition-all after:duration-300 after:ease-out
+    hover:after:w-full
+    ${
       isActive(path)
         ? "text-[#0284c7] font-semibold"
-        : "text-gray-700 hover:text-[#0284c7]"
-    }`;
+        : "text-gray-500 hover:text-[#0284c7]"
+    }
+    `;
 
   return (
     <nav className="sticky top-0 z-50 bg-white shadow-sm">
@@ -28,92 +41,71 @@ export default function Navbar() {
           <Link href="/">
             <button className="flex items-center gap-2 cursor-pointer">
               <div className="bg-[#0284c7] p-2 rounded-lg">
-                <FaCarSide className="text-white text-xl"/>
+                <FaCarSide className="text-white text-xl" />
               </div>
               <h2 className="text-2xl font-bold">
                 Only<span className="text-[#0284c7]">Cars</span>
               </h2>
             </button>
           </Link>
-<div className="hidden xl:flex"><LocationPill/></div> 
+
+          <div className="hidden xl:flex">
+            <LocationPill />
+          </div>
         </div>
 
         <div className="hidden xl:flex items-center gap-8 font-medium text-gray-700">
-          <Link href="/buyCars">
-            <button className={linkClass("/buyCars")}>Buy Cars</button>
-          </Link>
-          <Link href="/sellYourCar">
-            <button className={linkClass("/sellYourCar")}>Sell Your Car</button>
-          </Link>
-          <Link href="/howItWorks">
-            <button className={linkClass("/howItWorks")}>How It Works</button>
-          </Link>
+          {menuLinks.map(({ label, href }) => (
+            <Link key={href} href={href}>
+              <button className={linkClass(href)}>{label}</button>
+            </Link>
+          ))}
         </div>
 
         <div className="hidden xl:flex items-center gap-5 text-gray-700">
-          <FaHeart className="cursor-pointer text-lg hover:text-[#0284c7] transition" />
-          <HiUser className="cursor-pointer text-xl hover:text-[#0284c7] transition" />
-          <button className="font-medium hover:text-[#0284c7] cursor-pointer transition">
-            Login / Signup
-          </button>
+          <div className="group cursor-pointer">
+            <FaRegHeart className="text-lg text-[#0284c7] group-hover:hidden transition" />
+
+            <FaHeart className="text-lg text-[#0284c7] hidden group-hover:block transition" />
+          </div>
+          {user && (
+            <HiUser className="cursor-pointer text-xl hover:text-[#0284c7] transition" />
+          )}
+
+          {!user && (
+            <>
+              <GeneralButton>Login</GeneralButton>
+
+              <button
+                className="px-3 py-2 
+             border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide"
+              >
+                Sign Up
+              </button>
+            </>
+          )}
+
+          {user && (
+            <>
+              <HiUser className="cursor-pointer text-xl hover:text-[#0284c7] transition" />
+              <span className="font-medium text-gray-800">{user.name}</span>
+            </>
+          )}
         </div>
 
-        <button className="xl:hidden text-xl cursor-pointer" onClick={() => setMenuOpen(true)}>
+        <button
+          className="xl:hidden text-xl cursor-pointer"
+          onClick={() => setMenuOpen(true)}
+        >
           <FaBars />
         </button>
       </div>
 
-      <Drawer
-        title={
-          <div className="flex justify-between">
-            <div className="flex items-center gap-2 cursor-pointer">
-              <LocationPill/>
-            </div>
-            <IoCloseOutline
-              className="cursor-pointer text-xl "
-              onClick={() => setMenuOpen(false)}
-            />
-          </div>
-        }
-        placement="left"
+      <MobileSidebar
         open={menuOpen}
-        closable={false}
         onClose={() => setMenuOpen(false)}
-      >
-        <div className="flex flex-col gap-5 font-medium text-gray-700 text-lg mt-5">
-          <Link href="buyCars">
-            <button
-              onClick={() => setMenuOpen(false)}
-              className={linkClass("/buyCars")}
-            >
-              Buy Car
-            </button>
-          </Link>
-          <Link href="sellYourCar">
-            <button
-              onClick={() => setMenuOpen(false)}
-              className={linkClass("/sellYourCar")}
-            >
-              Sell Car
-            </button>
-          </Link>
-          <Link href="/howItWorks">
-            <button
-              onClick={() => setMenuOpen(false)}
-              className={linkClass("/howItWorks")}
-            >
-              How It Works
-            </button>
-          </Link>
-
-          <div className="flex items-center gap-3 mt-2 cursor-pointer">
-            <HiUser />
-            <button className=" cursor-pointer font-medium">
-              Login / Signup
-            </button>
-          </div>
-        </div>
-      </Drawer>
+        pathname={pathname}
+      />
     </nav>
   );
 }

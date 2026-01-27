@@ -8,7 +8,7 @@ export default function TopLoader() {
     <NextTopLoader
       color="#0051AD"
       height={3}
-      showSpinner={false}
+      showSpinner={true}
     />
   );
 }

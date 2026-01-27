@@ -1,57 +1,13 @@
 "use client";
 
+import { BY_BODY, BY_PRICE, TabName, VIEW_ALL, tabs } from "@/utils/constant";
 import { Brand, City } from "@/utils/interface";
 import { useState } from "react";
-import { FaMapMarkerAlt, FaCarSide, FaTags } from "react-icons/fa";
-import { GiCarDoor } from "react-icons/gi";
-const tabs: { name: TabName; icon?: React.ReactNode }[] = [
-  { name: "VIEW ALL" },
-  { name: "BY CITY", icon: <FaMapMarkerAlt /> },
-  { name: "BY BRAND", icon: <FaTags /> },
-  { name: "BY PRICE", icon: <FaCarSide /> },
-  { name: "BY BODY", icon: <GiCarDoor /> },
-];
-
 
 type Props = {
   brands: Brand[];
   cities: City[];
 };
-
-type TabName = "VIEW ALL" | "BY CITY" | "BY BRAND" | "BY PRICE" | "BY BODY";
-
-const VIEW_ALL = [
-  "UNDER 1 LAKH",
-  "₹1 TO ₹2 LAKHS",
-  "₹3 TO ₹4 LAKHS",
-  "₹4 TO ₹5 LAKHS",
-  "₹6 TO ₹8 LAKHS",
-  "₹8 TO ₹12 LAKHS",
-  "₹12 TO ₹20 LAKHS",
-  "20 LAKHS AND ABOVE",
-];
-
-const BY_PRICE = [
-  "UNDER 1 LAKH",
-  "₹1 TO ₹2 LAKHS",
-  "₹3 TO ₹4 LAKHS",
-  "₹4 TO ₹5 LAKHS",
-  "₹6 TO ₹8 LAKHS",
-  "₹8 TO ₹12 LAKHS",
-  "₹12 TO ₹20 LAKHS",
-  "20 LAKHS AND ABOVE",
-];
-
-const BY_BODY = [
-  "Hatchback",
-  "Sedan",
-  "SUV",
-  "MUV",
-  "Luxury",
-  "Convertible",
-  "Coupe",
-  "Pickup",
-];
 
 export default function PopularUsedCars({ brands, cities }: Props) {
   const [activeTab, setActiveTab] = useState<TabName>("VIEW ALL");

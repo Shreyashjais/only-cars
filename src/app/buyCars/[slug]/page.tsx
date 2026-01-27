@@ -1,16 +1,7 @@
-import { carDetailData } from "@/utils/constant";
+import { carDetailData, sectionIcons, specIcons } from "@/utils/constant";
 import Image from "next/image";
-import { FaCarSide, FaCog } from "react-icons/fa";
 import { BsDownload } from "react-icons/bs";
-import {
-  IoDocumentTextOutline,
-  IoFlameOutline,
-  IoPersonOutline,
-  IoSettingsOutline,
-  IoShieldCheckmarkOutline,
-  IoSpeedometerOutline,
-} from "react-icons/io5";
-import { ReactNode } from "react";
+import { IoShieldCheckmarkOutline} from "react-icons/io5";
 import CarMediaSection from "@/components/buyCar/carMedia";
 import CarPriceCard from "@/components/buyCar/carPriceCard";
 import SimilarCards from "@/components/buyCar/similarCard";
@@ -26,24 +17,7 @@ export default function BuyCarSlugPage({ params }: PageProps) {
   console.log("Opened slug:", params.slug);
 
   const car = carDetailData;
-
-  const specIcons: Record<string, ReactNode> = {
-    owner: <IoPersonOutline />,
-    kms: <IoSpeedometerOutline />,
-    fuel: <IoFlameOutline />,
-    registration: <IoDocumentTextOutline />,
-    insurance: <IoShieldCheckmarkOutline />,
-    gear: <IoSettingsOutline />,
-  };
-
-  const sectionIcons: Record<string, ReactNode> = {
-    Engine: <FaCog />,
-    Tires: <IoSpeedometerOutline />,
-    Transmission: <IoSettingsOutline />,
-    Exterior: <FaCarSide />,
-  };
-
-  const breadcrumbItems = [
+   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Buy Cars", href: "/buyCars" },
     { label: car.title, href:`/buycars/${car.slug}` },

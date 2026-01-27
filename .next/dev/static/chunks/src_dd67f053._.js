@@ -29,11 +29,6 @@ function HeroBanner() {
                         lineNumber: 14,
                         columnNumber: 7
                     }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {}, void 0, false, {
-                        fileName: "[project]/src/components/landingPage/banner.tsx",
-                        lineNumber: 15,
-                        columnNumber: 7
-                    }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "relative w-full max-w-7xl mx-auto px-6 md:px-10 lg:px-10",
                         children: [
@@ -43,7 +38,7 @@ function HeroBanner() {
                                     "Buy or Sell your next ",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 20,
+                                        lineNumber: 19,
                                         columnNumber: 33
                                     }, this),
                                     "car with ",
@@ -52,13 +47,13 @@ function HeroBanner() {
                                         children: "confidence."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 21,
+                                        lineNumber: 20,
                                         columnNumber: 20
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 19,
+                                lineNumber: 18,
                                 columnNumber: 9
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -71,14 +66,14 @@ function HeroBanner() {
                                                 className: "text-white"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 27,
+                                                lineNumber: 26,
                                                 columnNumber: 13
                                             }, this),
                                             " 300–point inspection"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 26,
+                                        lineNumber: 25,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -86,7 +81,7 @@ function HeroBanner() {
                                         children: "•"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 29,
+                                        lineNumber: 28,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -96,20 +91,20 @@ function HeroBanner() {
                                                 className: "text-white"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 31,
+                                                lineNumber: 30,
                                                 columnNumber: 13
                                             }, this),
                                             " RC Transfer Help"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 30,
+                                        lineNumber: 29,
                                         columnNumber: 11
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 25,
+                                lineNumber: 24,
                                 columnNumber: 9
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -124,12 +119,12 @@ function HeroBanner() {
                                                     className: "text-[#0C67FF] text-lg"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                    lineNumber: 50,
+                                                    lineNumber: 49,
                                                     columnNumber: 5
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 40,
+                                                lineNumber: 39,
                                                 columnNumber: 11
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -137,7 +132,7 @@ function HeroBanner() {
                                                 children: "Buy a Car"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 52,
+                                                lineNumber: 51,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -145,7 +140,7 @@ function HeroBanner() {
                                                 children: "Explore 5000+ certified cars with 7–day return policy."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 53,
+                                                lineNumber: 52,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -157,20 +152,20 @@ function HeroBanner() {
                                                         className: "w-full border rounded-lg py-3 pl-12 pr-4 border-gray-300 bg-gray-50 outline-none"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                        lineNumber: 59,
+                                                        lineNumber: 58,
                                                         columnNumber: 15
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FaSearch"], {
                                                         className: "absolute top-1/2 -translate-y-1/2 left-4 text-gray-500"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                        lineNumber: 64,
+                                                        lineNumber: 63,
                                                         columnNumber: 15
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 58,
+                                                lineNumber: 57,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -184,18 +179,18 @@ function HeroBanner() {
                                                         children: item
                                                     }, index, false, {
                                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                        lineNumber: 70,
+                                                        lineNumber: 69,
                                                         columnNumber: 17
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 68,
+                                                lineNumber: 67,
                                                 columnNumber: 13
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 39,
+                                        lineNumber: 38,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -206,7 +201,7 @@ function HeroBanner() {
                                                 children: "BEST PRICE"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 82,
+                                                lineNumber: 81,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -214,7 +209,7 @@ function HeroBanner() {
                                                 children: "Sell your Car"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 86,
+                                                lineNumber: 85,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -222,7 +217,7 @@ function HeroBanner() {
                                                 children: "Get an instant valuation & sell from home in 1 hour."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 87,
+                                                lineNumber: 86,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -233,7 +228,7 @@ function HeroBanner() {
                                                         children: "DL"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                        lineNumber: 93,
+                                                        lineNumber: 92,
                                                         columnNumber: 15
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -242,12 +237,12 @@ function HeroBanner() {
                                                             className: "h-full bg-linear-to-r from-blue-400 to-orange-500 w-1/2"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                            lineNumber: 95,
+                                                            lineNumber: 94,
                                                             columnNumber: 17
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                        lineNumber: 94,
+                                                        lineNumber: 93,
                                                         columnNumber: 15
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -255,13 +250,13 @@ function HeroBanner() {
                                                         children: "Calculating best market price…"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                        lineNumber: 97,
+                                                        lineNumber: 96,
                                                         columnNumber: 15
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 92,
+                                                lineNumber: 91,
                                                 columnNumber: 13
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -269,25 +264,25 @@ function HeroBanner() {
                                                 children: "Get Car Valuation"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                                lineNumber: 103,
+                                                lineNumber: 100,
                                                 columnNumber: 13
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 81,
+                                        lineNumber: 80,
                                         columnNumber: 11
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 36,
+                                lineNumber: 35,
                                 columnNumber: 9
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                        lineNumber: 17,
+                        lineNumber: 16,
                         columnNumber: 7
                     }, this)
                 ]
@@ -308,12 +303,12 @@ function HeroBanner() {
                                     className: "text-[#0C67FF] text-lg"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/banner.tsx",
-                                    lineNumber: 124,
+                                    lineNumber: 121,
                                     columnNumber: 5
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 114,
+                                lineNumber: 111,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -321,7 +316,7 @@ function HeroBanner() {
                                 children: "Buy a Car"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 126,
+                                lineNumber: 123,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -329,7 +324,7 @@ function HeroBanner() {
                                 children: "Explore 5000+ certified cars with 7–day return policy."
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 127,
+                                lineNumber: 124,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -341,20 +336,20 @@ function HeroBanner() {
                                         className: "w-full border rounded-lg py-3 pl-12 pr-4 border-gray-300 bg-gray-50 outline-none"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 133,
+                                        lineNumber: 130,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FaSearch"], {
                                         className: "absolute top-1/2 -translate-y-1/2 left-4 text-gray-500"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 138,
+                                        lineNumber: 135,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 132,
+                                lineNumber: 129,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -368,18 +363,18 @@ function HeroBanner() {
                                         children: item
                                     }, index, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 144,
+                                        lineNumber: 141,
                                         columnNumber: 17
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 142,
+                                lineNumber: 139,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                        lineNumber: 113,
+                        lineNumber: 110,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -390,7 +385,7 @@ function HeroBanner() {
                                 children: "BEST PRICE"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 156,
+                                lineNumber: 153,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -398,7 +393,7 @@ function HeroBanner() {
                                 children: "Sell your Car"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 160,
+                                lineNumber: 157,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -406,7 +401,7 @@ function HeroBanner() {
                                 children: "Get an instant valuation & sell from home in 1 hour."
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 161,
+                                lineNumber: 158,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -417,7 +412,7 @@ function HeroBanner() {
                                         children: "DL"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 167,
+                                        lineNumber: 164,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -426,12 +421,12 @@ function HeroBanner() {
                                             className: "h-full bg-linear-to-r from-blue-400 to-orange-500 w-1/2"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/landingPage/banner.tsx",
-                                            lineNumber: 169,
+                                            lineNumber: 166,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 168,
+                                        lineNumber: 165,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -439,13 +434,13 @@ function HeroBanner() {
                                         children: "Calculating best market price…"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                                        lineNumber: 171,
+                                        lineNumber: 168,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 166,
+                                lineNumber: 163,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -453,19 +448,19 @@ function HeroBanner() {
                                 children: "Get Car Valuation"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                                lineNumber: 177,
+                                lineNumber: 174,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/landingPage/banner.tsx",
-                        lineNumber: 155,
+                        lineNumber: 152,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/landingPage/banner.tsx",
-                lineNumber: 110,
+                lineNumber: 107,
                 columnNumber: 5
             }, this)
         ]
@@ -737,6 +732,8 @@ __turbopack_context__.s([
     ()=>interiorSection,
     "mechanicalSection",
     ()=>mechanicalSection,
+    "menuLinks",
+    ()=>menuLinks,
     "progressBarData",
     ()=>progressBarData,
     "tipsData",
@@ -749,6 +746,8 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$ico
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa6/index.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/gi/index.mjs [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/md/index.mjs [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -767,7 +766,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 16,
+            lineNumber: 17,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -779,7 +778,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 23,
+            lineNumber: 24,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -791,7 +790,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 30,
+            lineNumber: 31,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -803,7 +802,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 37,
+            lineNumber: 38,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -817,7 +816,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 48,
+            lineNumber: 49,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -829,7 +828,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 55,
+            lineNumber: 56,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -841,7 +840,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 62,
+            lineNumber: 63,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -853,7 +852,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 69,
+            lineNumber: 70,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -1077,7 +1076,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 279,
+        lineNumber: 280,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -1127,7 +1126,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 303,
+        lineNumber: 304,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -1173,7 +1172,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 326,
+        lineNumber: 327,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -1218,7 +1217,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 353,
+            lineNumber: 354,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -1231,7 +1230,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 359,
+            lineNumber: 360,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -1243,7 +1242,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 364,
+            lineNumber: 365,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -1254,7 +1253,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 365,
+            lineNumber: 366,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -1265,7 +1264,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 366,
+            lineNumber: 367,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -1276,7 +1275,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 367,
+            lineNumber: 368,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -1287,7 +1286,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 368,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -1298,7 +1297,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 369,
+            lineNumber: 370,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
@@ -1566,6 +1565,23 @@ const carDetailData = {
         downloadableReport: true
     }
 };
+const menuLinks = [
+    {
+        label: "Buy Car",
+        href: "/buyCars",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FaCarSide"]
+    },
+    {
+        label: "Sell Car",
+        href: "/sellYourCar",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["GiReceiveMoney"]
+    },
+    {
+        label: "How It Works",
+        href: "/howItWorks",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["MdOutlineWorkOutline"]
+    }
+];
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }

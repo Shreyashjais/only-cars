@@ -1,14 +1,18 @@
 import { CiSearch } from "react-icons/ci";
 import { GoShieldCheck } from "react-icons/go";
 import { LuHandshake } from "react-icons/lu";
-import { FaArrowTrendUp } from "react-icons/fa6";
-import { FaBolt, FaCamera, FaCogs, FaUserCog } from "react-icons/fa";
+import { FaArrowTrendUp, FaFacebookF, FaInstagram, FaLocationDot, FaTwitter, FaYoutube } from "react-icons/fa6";
+import { FaBolt, FaCamera, FaCertificate, FaCog, FaCogs, FaMapMarkerAlt, FaSmile, FaTags, FaUserCog, FaUserTie } from "react-icons/fa";
 import { FaRupeeSign } from "react-icons/fa";
 import { FaCarSide } from "react-icons/fa";
 import { FaChair } from "react-icons/fa6";
 import { FaTools } from "react-icons/fa";
 import { FaHome, FaStore } from "react-icons/fa";
-import { GiCarSeat, GiCarWheel } from "react-icons/gi";
+import { GiCarDoor, GiCarSeat, GiCarWheel, GiReceiveMoney } from "react-icons/gi";
+import { MdEmail, MdOutlineWorkOutline, MdPhone } from "react-icons/md";
+import { FilterSection } from "./interface";
+import { ReactNode } from "react";
+import { IoDocumentTextOutline, IoFlameOutline, IoPersonOutline, IoSettingsOutline, IoShieldCheckmarkOutline, IoSpeedometerOutline } from "react-icons/io5";
 
 
 export const forBuyers = [
@@ -371,7 +375,7 @@ export const inspectionPoints = [
 
 export const carCardData= [
   {
-    "id": 1,
+    "id": "1",
     "certified": true,
     "owner": "1st Owner",
     "rating": 4.8,
@@ -387,7 +391,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 2,
+    "id": "2",
     "certified": true,
     "owner": "2nd Owner",
     "rating": 4.6,
@@ -403,7 +407,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 3,
+    "id": "3",
     "certified": false,
     "owner": "1st Owner",
     "rating": 4.5,
@@ -419,7 +423,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 4,
+    "id": "4",
     "certified": true,
     "owner": "1st Owner",
     "rating": 4.9,
@@ -435,7 +439,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 5,
+    "id": "5",
     "certified": false,
     "owner": "2nd Owner",
     "rating": 4.3,
@@ -451,7 +455,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 6,
+    "id": "6",
     "certified": true,
     "owner": "1st Owner",
     "rating": 4.7,
@@ -467,7 +471,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 7,
+    "id": "7",
     "certified": false,
     "owner": "3rd Owner",
     "rating": 4.2,
@@ -483,7 +487,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 8,
+    "id": "8",
     "certified": true,
     "owner": "1st Owner",
     "rating": 4.9,
@@ -499,7 +503,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 9,
+    "id":"9",
     "certified": true,
     "owner": "2nd Owner",
     "rating": 4.4,
@@ -515,7 +519,7 @@ export const carCardData= [
     "slug": "hyundai-creta-2022-delhi",
   },
   {
-    "id": 10,
+    "id": "10",
     "certified": false,
     "owner": "1st Owner",
     "rating": 4.1,
@@ -651,5 +655,205 @@ export const carDetailData = {
 
     downloadableReport: true,
   },
+};
+
+// Footer data
+
+export const menuLinks = [
+  {
+    label: "Buy Car",
+    href: "/buyCars",
+    icon: FaCarSide,
+  },
+  {
+    label: "Sell Car",
+    href: "/sellYourCar",
+    icon: GiReceiveMoney,
+  },
+  {
+    label: "How It Works",
+    href: "/howItWorks",
+    icon: MdOutlineWorkOutline,
+  },
+];
+
+export const footerLinks = [
+  {
+    title: "Quick Links",
+    links: ["Buy Cars", "Sell Car", "Inspection", "Finance", "About Us"],
+  },
+  {
+    title: "Support",
+    links: [
+      "Help Center",
+      "Contact Us",
+      "FAQs",
+      "Track Order",
+      "Returns Policy",
+    ],
+  },
+  {
+    title: "Legal",
+    links: [
+      "Privacy Policy",
+      "Terms of Service",
+      "Refund Policy",
+      "Cookie Policy",
+      "Disclaimer",
+    ],
+  },
+];
+
+export const socialIcons = [
+  { icon: <FaFacebookF />, url: "#" },
+  { icon: <FaTwitter />, url: "#" },
+  { icon: <FaInstagram />, url: "#" },
+  { icon: <FaYoutube />, url: "#" },
+];
+
+export const contactInfo = [
+  {
+    icon: MdPhone,
+    text: "1800-XXX-XXXX (Toll Free)",
+  },
+  {
+    icon: MdEmail,
+    text: "support@onlycars.com",
+  },
+  {
+    icon: FaLocationDot,
+    text: "15+ Cities across India",
+  },
+];
+
+//Banner
+export const quickFilters = ["SUVs", "Under ₹5L", "Automatic"];
+
+//Category Grid on Landing page
+export type TabName =
+  | "VIEW ALL"
+  | "BY CITY"
+  | "BY BRAND"
+  | "BY PRICE"
+  | "BY BODY";
+
+export const tabs: { name: TabName; icon?: React.ReactNode }[] = [
+  { name: "VIEW ALL" },
+  { name: "BY CITY", icon: <FaMapMarkerAlt /> },
+  { name: "BY BRAND", icon: <FaTags /> },
+  { name: "BY PRICE", icon: <FaCarSide /> },
+  { name: "BY BODY", icon: <GiCarDoor /> },
+];
+
+
+
+export const VIEW_ALL = [
+  "UNDER 1 LAKH",
+  "₹1 TO ₹2 LAKHS",
+  "₹3 TO ₹4 LAKHS",
+  "₹4 TO ₹5 LAKHS",
+  "₹6 TO ₹8 LAKHS",
+  "₹8 TO ₹12 LAKHS",
+  "₹12 TO ₹20 LAKHS",
+  "20 LAKHS AND ABOVE",
+];
+
+export const BY_PRICE = [
+  "UNDER 1 LAKH",
+  "₹1 TO ₹2 LAKHS",
+  "₹3 TO ₹4 LAKHS",
+  "₹4 TO ₹5 LAKHS",
+  "₹6 TO ₹8 LAKHS",
+  "₹8 TO ₹12 LAKHS",
+  "₹12 TO ₹20 LAKHS",
+  "20 LAKHS AND ABOVE",
+];
+
+export const BY_BODY = [
+  "Hatchback",
+  "Sedan",
+  "SUV",
+  "MUV",
+  "Luxury",
+  "Convertible",
+  "Coupe",
+  "Pickup",
+];
+
+//Stats on landing page
+
+export const statsData = [
+  {
+    icon: <FaCarSide size={32} className="text-orange-500" />,
+    count: "1724",
+    label: "Projects Completed",
+  },
+  {
+    icon: <FaSmile size={32} className="text-orange-500" />,
+    count: "3685",
+    label: "Satisfied Customers",
+  },
+  {
+    icon: <FaUserTie size={32} className="text-orange-500" />,
+    count: "295+",
+    label: "Experts Reviews",
+  },
+  {
+    icon: <FaCertificate size={32} className="text-orange-500" />,
+    count: "7",
+    label: "Certification Hold",
+  },
+];
+
+//Buy cars page
+export   const sortItems = [
+  { key: "recommended", label: "Recommended" },
+  { key: "latest", label: "Latest Listings" },
+  { key: "price_low_high", label: "Price: Low to High" },
+  { key: "price_high_low", label: "Price: High to Low" },
+  { key: "year_new_old", label: "Year: New to Old" },
+  { key: "mileage_low_high", label: "Mileage: Low to High" },
+];
+
+export const filterData: FilterSection[] = [
+  {
+    key: "brand",
+    title: "Brand",
+    options: ["Maruti Suzuki", "Hyundai", "Honda", "Tata", "Mahindra"],
+  },
+  {
+    key: "fuelType",
+    title: "Fuel Type",
+    options: ["Petrol", "Diesel", "CNG", "Electric"],
+  },
+  {
+    key: "transmission",
+    title: "Transmission",
+    options: ["Manual", "Automatic"],
+  },
+  {
+    key: "owner",
+    title: "Owner",
+    options: ["1st Owner", "2nd Owner", "3+ Owners"],
+  },
+];
+
+//Single car
+
+
+export const specIcons: Record<string, ReactNode> = {
+  owner: <IoPersonOutline />,
+  kms: <IoSpeedometerOutline />,
+  fuel: <IoFlameOutline />,
+  registration: <IoDocumentTextOutline />,
+  insurance: <IoShieldCheckmarkOutline />,
+  gear: <IoSettingsOutline />,
+};
+
+export const sectionIcons: Record<string, ReactNode> = {
+  Engine: <FaCog />,
+  Tires: <IoSpeedometerOutline />,
+  Transmission: <IoSettingsOutline />,
+  Exterior: <FaCarSide />,
 };
 

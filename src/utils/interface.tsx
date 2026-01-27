@@ -38,4 +38,30 @@ export interface CarSpec {
     updated_at: string | null;
   }
   
+  export type FilterKey = "brand" | "fuelType" | "transmission" | "owner";
+  export interface FilterSection {
+    key: FilterKey;
+    title: string;
+    options: string[];
+  }
+
+  export interface Car {
+    id: string;
+    title: string;
+    slug: string;
+    year: number;
+    price: string;
+    emi: string;
+    kms: string;  
+    fuel: string;
+    transmission: string;
+    owner:string;
+    certified: boolean;
+    rating: number;    
+    location: string;
+    image: string;    
+  }
+
+  
+  
   

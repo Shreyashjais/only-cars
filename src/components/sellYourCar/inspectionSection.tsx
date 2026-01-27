@@ -19,8 +19,8 @@ interface Props {
   fields: Field[];
   photoText?: string;
 
-  selected?: Record<string, string>;
-  onSelect?: (field: string, value: string) => void;
+  selected: Record<string, string>;
+  onSelect: (field: string, value: string) => void;
 }
 
 export default function InspectionSection({
@@ -28,7 +28,7 @@ export default function InspectionSection({
   title,
   fields,
   photoText,
-  selected = {},
+  selected,
   onSelect,
 }: Props) {
   return (
@@ -42,8 +42,7 @@ export default function InspectionSection({
         {fields.map((field) => (
           <div key={field.name} className="mb-4">
             <div className="flex gap-2 items-center">
-              {" "}
-              <p className="text-gray-600 mb-2">{field.label}</p>{" "}
+              <p className="text-gray-600 mb-2">{field.label}</p>
               <AiFillInfoCircle className="text-gray-400 mb-2" size={18} />
             </div>
 
@@ -54,8 +53,9 @@ export default function InspectionSection({
                 return (
                   <button
                     key={opt.value}
-                    onClick={() => onSelect?.(field.name, opt.value)}
-                    className={`border-2 px-6 py-2 rounded-md cursor-pointer 
+                    type="button"
+                    onClick={() => onSelect(field.name, opt.value)}
+                    className={`border-2 px-6 py-2 rounded-md cursor-pointer transition
                       ${
                         isActive
                           ? "border-[#0B57D0] bg-[#EFF6FF] text-[#0B57D0]"
@@ -73,7 +73,10 @@ export default function InspectionSection({
       </div>
 
       {photoText && (
-        <button className="text-blue-600 cursor-pointer flex gap-2 items-center text-sm mt-2">
+        <button
+          type="button"
+          className="text-blue-600 cursor-pointer flex gap-2 items-center text-sm mt-2"
+        >
           <FaCamera />
           {photoText}
         </button>
