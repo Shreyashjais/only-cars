@@ -1,29 +1,6 @@
 "use client";
-import { FaCarSide, FaSmile, FaUserTie } from "react-icons/fa";
-import { FaCertificate } from "react-icons/fa6";
+import { statsData } from "@/utils/constant";
 
-const statsData = [
-  {
-    icon: <FaCarSide size={32} className="text-orange-500" />,
-    count: "1724",
-    label: "Projects Completed",
-  },
-  {
-    icon: <FaSmile size={32} className="text-orange-500" />,
-    count: "3685",
-    label: "Satisfied Customers",
-  },
-  {
-    icon: <FaUserTie size={32} className="text-orange-500" />,
-    count: "295+",
-    label: "Experts Reviews",
-  },
-  {
-    icon: <FaCertificate size={32} className="text-orange-500" />,
-    count: "7",
-    label: "Certification Hold",
-  },
-];
 
 export default function StatsCard() {
   return (

@@ -1,37 +1,9 @@
 "use client";
 
+import { filterData } from "@/utils/constant";
+import { FilterKey } from "@/utils/interface";
 import React, { useState } from "react";
 import { TiTick } from "react-icons/ti";
-type FilterKey = "brand" | "fuelType" | "transmission" | "owner";
-
-interface FilterSection {
-  key: FilterKey;
-  title: string;
-  options: string[];
-}
-
-const filterData: FilterSection[] = [
-  {
-    key: "brand",
-    title: "Brand",
-    options: ["Maruti Suzuki", "Hyundai", "Honda", "Tata", "Mahindra"],
-  },
-  {
-    key: "fuelType",
-    title: "Fuel Type",
-    options: ["Petrol", "Diesel", "CNG", "Electric"],
-  },
-  {
-    key: "transmission",
-    title: "Transmission",
-    options: ["Manual", "Automatic"],
-  },
-  {
-    key: "owner",
-    title: "Owner",
-    options: ["1st Owner", "2nd Owner", "3+ Owners"],
-  },
-];
 
 const Filters = () => {
   const [brand, setBrand] = useState("");
@@ -119,14 +91,14 @@ const Filters = () => {
 
         <button
           onClick={() => setCertified(!certified)}
-          className={`w-full py-3 rounded-lg flex items-center gap-2 px-2 justify-center cursor-pointer 
+          className={`w-full py-3 rounded-lg flex items-center gap-2 px-3 justify-center cursor-pointer 
     transition-all active:scale-95 duration-300
     ${certified ? "bg-green-100 text-green-700" : "bg-gray-100 text-gray-700"}
   `}
         >
           <div
             className={`
-      h-5 w-5 rounded-full border flex items-center justify-center 
+      h-5 w-5 rounded-full border flex items-center text-sm justify-center px-2
       transition-all duration-300
       ${certified ? "bg-blue-600 border-blue-600" : "border-gray-400"}
     `}
@@ -137,7 +109,7 @@ const Filters = () => {
               </span>
             )}
           </div>
-          Show only certified cars
+          <div className="text-sm">Show only certified cars</div>
         </button>
 
         <button

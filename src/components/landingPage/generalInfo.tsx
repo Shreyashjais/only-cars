@@ -1,8 +1,8 @@
 "use client";
 
-import SectionHeader from "../sectionHeader";
-import SmallHeader from "../smallHeader";
-import InfoCard from "../infoCard";
+import SectionHeader from "../general/sectionHeader";
+import SmallHeader from "../general/smallHeader";
+import InfoCard from "../howItWorks/infoCard";
 import { forBuyers, forSellers } from "@/utils/constant";
 
 function GeneralInfo() {

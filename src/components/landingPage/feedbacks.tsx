@@ -1,7 +1,7 @@
 "use client";
 
 import { SwiperSlide } from "swiper/react";
-import CustomSwiper from "../customSwiper"; 
+import CustomSwiper from "../general/customSwiper"; 
 import { feedBackData } from "@/utils/constant";
 import TestimonialCard from "../feedback/feedbackCard";
 

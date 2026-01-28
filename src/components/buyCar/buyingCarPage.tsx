@@ -1,15 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import { Drawer, type MenuProps } from "antd";
-import CustomInput from "../customInput";
-import GeneralButton from "../generalButton";
+import { type MenuProps } from "antd";
+import CustomInput from "../general/customInput";
+import GeneralButton from "../general/generalButton";
 import BuyCarCardsContainer from "./buyCarCardsContainer";
 import Filters from "./filterSection";
-import CustomDropdown from "../customDropdown";
+import CustomDropdown from "../general/customDropdown";
 import { CiFilter } from "react-icons/ci";
-import { RxCross2 } from "react-icons/rx";
-import Paginate from "../pagination";
+import Paginate from "../general/pagination";
+import { sortItems } from "@/utils/constant";
+import FiltersDrawer from "./filterDrawer";
 
 const handleSearch = () => {
   console.log("search button clicked");
@@ -19,22 +20,12 @@ function BuyingCarPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [sortBy, setSortBy] = useState("Recommended");
   //Will change this later while api integration
-  const currentPage=1;
-  const totalStories=200;
-  const LIMIT= 4;
-  const handlePageChange= ()=>{
-    console.log("page changed")
-  }
-
- 
-  const sortItems: MenuProps["items"] = [
-    { key: "recommended", label: "Recommended" },
-    { key: "latest", label: "Latest Listings" },
-    { key: "price_low_high", label: "Price: Low to High" },
-    { key: "price_high_low", label: "Price: High to Low" },
-    { key: "year_new_old", label: "Year: New to Old" },
-    { key: "mileage_low_high", label: "Mileage: Low to High" },
-  ];
+  const currentPage = 1;
+  const totalStories = 200;
+  const LIMIT = 4;
+  const handlePageChange = () => {
+    console.log("page changed");
+  };
 
   const handleSortChange: MenuProps["onClick"] = ({ key }) => {
     const selected = sortItems.find((i) => i?.key === key);
@@ -61,9 +52,11 @@ function BuyingCarPage() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-5 w-full max-w-8xl mx-auto px-5">
-        <div className="hidden xl:flex justify-center lg:col-span-1 mb-4">
-          <Filters />
-        </div>
+        {!showDrawer && (
+          <div className="hidden xl:flex justify-center lg:col-span-1 mb-4">
+            <Filters />
+          </div>
+        )}
 
         <div className="col-span-5 xl:col-span-4 my-8 w-full flex flex-col gap-4">
           <div className="flex items-center mb-6">
@@ -71,7 +64,7 @@ function BuyingCarPage() {
               onClick={() => setShowDrawer(true)}
               className="cursor-pointer xl:hidden flex"
             >
-              <CiFilter size={30} />
+              <CiFilter size={30}  className="text-gray-400"/>
             </button>
             <div className="w-56 ml-auto">
               <CustomDropdown
@@ -86,40 +79,18 @@ function BuyingCarPage() {
           <BuyCarCardsContainer />
 
           <div>
-          <Paginate
-                current={currentPage}
-                total={totalStories}
-                pageSize={LIMIT}
-                onChange={handlePageChange}
-              />
+            <Paginate
+              current={currentPage}
+              total={totalStories}
+              pageSize={LIMIT}
+              onChange={handlePageChange}
+            />
           </div>
         </div>
       </div>
-      <Drawer
-        placement="left"
-        open={showDrawer}
-        onClose={() => setShowDrawer(false)}
-        width={400}
-        className="xl:hidden"
-        closable={false}
-        bodyStyle={{
-          padding: 0,
-          overflow: "hidden",
-        }}
-      >
-        <div className="flex items-center justify-end px-4 h-12 ">
-          <button
-            className="cursor-pointer"
-            onClick={() => setShowDrawer(false)}
-          >
-            <RxCross2 size={20} />
-          </button>
-        </div>
-
-        <div className="h-[calc(100vh-48px)] scrollable-content overflow-y-auto px-4 py-2">
-          <Filters />
-        </div>
-      </Drawer>
+     
+        <FiltersDrawer open={showDrawer} onClose={() => setShowDrawer(false)} />
+    
     </div>
   );
 }

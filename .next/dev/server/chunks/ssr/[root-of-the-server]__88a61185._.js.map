@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/app/buyCars/%5Bslug%5D/page.tsx"],"sourcesContent":["import React from 'react'\n\nfunction Page() {\n  return (\n    <div>page</div>\n  )\n}\n\nexport default Page"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe"}}]
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":""}}]
 }
