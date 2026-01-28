@@ -17,7 +17,7 @@ function ThirdForm() {
 
   return (
     <div className=''>
-      <div className="flex items-center gap-4 ">
+      <div className="flex items-center gap-4  mb-6">
         <div className="text-white bg-[#0051AD] p-3 rounded-full">
           <IoMdCheckmarkCircleOutline size={25} />
         </div>
@@ -31,19 +31,19 @@ function ThirdForm() {
         </div>
       </div>
 
-      <InspectionSection 
+      <InspectionSection
         {...exteriorSection}
         selected={exterior}
         onSelect={updateSection(setExterior)}
       />
 
-      <InspectionSection 
+      <InspectionSection
         {...interiorSection}
         selected={interior}
         onSelect={updateSection(setInterior)}
       />
 
-      <InspectionSection 
+      <InspectionSection
         {...mechanicalSection}
         selected={mechanical}
         onSelect={updateSection(setMechanical)}

@@ -38,19 +38,19 @@ function FifthForm() {
           </p>
 
           <div className="mt-6 space-y-3">
-            <div className="flex items-center justify-between bg-[#FFFFFF] py-2 px-3 rounded-lg text-sm">
+            <div className="flex items-center justify-between bg-[#FFFFFF] py-4 px-3 rounded-2xl text-sm">
               <span className="text-gray-600">Market average</span>
               <span className="font-medium">{data.average}</span>
             </div>
 
-            <div className="flex items-center justify-between bg-[#FFFFFF] py-2 px-3 rounded-lg text-sm">
+            <div className="flex items-center justify-between bg-[#FFFFFF]  py-4 px-3 rounded-2xl text-sm">
               <span className="text-gray-600">Your condition bonus</span>
               <span className="font-medium text-[#0051AD]">{data.bonus}</span>
             </div>
           </div>
         </div>
 
-        <div className="border-2 flex flex-col border-[#0051AD] rounded-xl p-6">
+        <div className="border-2 flex flex-col border-[#0051AD] rounded-xl p-6 bg-[#F5F9FF]">
           <div>
             <div className="flex items-center gap-2 font-semibold text-[#0051AD]">
               <FaMoneyBillWave />

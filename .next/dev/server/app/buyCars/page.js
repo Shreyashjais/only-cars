@@ -1,6 +1,6 @@
 var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/buyCars/page.js")
-R.c("server/chunks/ssr/node_modules_next_dist_be3a7c4e._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__0af4d5a2._.js")
+R.c("server/chunks/ssr/node_modules_next_6662e27e._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__5efe8470._.js")
 R.c("server/chunks/ssr/node_modules_473cc24e._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__e8a2741f._.js")
 R.c("server/chunks/ssr/src_app_5b2047f8._.js")

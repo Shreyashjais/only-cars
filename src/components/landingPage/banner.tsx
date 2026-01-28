@@ -81,18 +81,15 @@ function HeroCards() {
 export default function HeroBanner() {
   return (
     <>
-  
       <section
         className="relative w-full min-h-[40vh] lg:min-h-[80vh] bg-cover bg-center flex items-center"
         style={{ backgroundImage: "url('/assets/banner.jpg')" }}
       >
-      
         <div className="absolute inset-0 bg-black/30" />
-
         <div className="relative w-full max-w-7xl mx-auto px-6 lg:px-10">
           <h1 className="text-white text-4xl lg:text-6xl font-bold leading-tight max-w-3xl">
             Buy or Sell your next <br />
-            car with <span className="text-[#0C67FF]">confidence.</span>
+            car with <span className="text-[#0051AD]">confidence.</span>
           </h1>
 
           <div className="flex items-center gap-5 mt-5 text-white font-medium text-sm">

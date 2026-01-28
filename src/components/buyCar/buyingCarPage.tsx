@@ -11,12 +11,13 @@ import { CiFilter } from "react-icons/ci";
 import Paginate from "../general/pagination";
 import { sortItems } from "@/utils/constant";
 import FiltersDrawer from "./filterDrawer";
+import { Brand } from "@/utils/interface";
 
 const handleSearch = () => {
   console.log("search button clicked");
 };
 
-function BuyingCarPage() {
+function BuyingCarPage({ brands }: { brands: Brand[] }) {
   const [searchTerm, setSearchTerm] = useState("");
   const [sortBy, setSortBy] = useState("Recommended");
   //Will change this later while api integration
@@ -54,7 +55,7 @@ function BuyingCarPage() {
       <div className="grid grid-cols-1 md:grid-cols-5 w-full max-w-8xl mx-auto px-5">
         {!showDrawer && (
           <div className="hidden xl:flex justify-center lg:col-span-1 mb-4">
-            <Filters />
+            <Filters brands={brands} />
           </div>
         )}
 
@@ -88,8 +89,7 @@ function BuyingCarPage() {
           </div>
         </div>
       </div>
-     
-        <FiltersDrawer open={showDrawer} onClose={() => setShowDrawer(false)} />
+        <FiltersDrawer brands={brands} open={showDrawer} onClose={() => setShowDrawer(false)} />
     
     </div>
   );

@@ -2,9 +2,12 @@ import React from "react";
 import { AiFillInfoCircle } from "react-icons/ai";
 import { FaCamera } from "react-icons/fa";
 
+type OptionVariant = string;
+
 type Option = {
   label: string;
   value: string;
+  variant?: OptionVariant;
 };
 
 type Field = {
@@ -23,6 +26,15 @@ interface Props {
   onSelect: (field: string, value: string) => void;
 }
 
+
+const variantClasses: Record<OptionVariant, string> = {
+  default: "border-gray-200 hover:bg-blue-50",
+  success: "border-green-500 bg-green-50 text-green-700",
+  warning: "border-yellow-500 bg-yellow-50 text-yellow-700",
+  danger: "border-red-500 bg-red-50 text-red-700",
+};
+
+
 export default function InspectionSection({
   icon,
   title,
@@ -32,7 +44,7 @@ export default function InspectionSection({
   onSelect,
 }: Props) {
   return (
-    <div className="border border-gray-200 rounded-xl p-6 my-4">
+    <div className="border border-gray-200 rounded-xl p-6 py-10 my-8">
       <div className="flex items-center gap-2 mb-6">
         {icon}
         <h2 className="text-lg text-[#192F60]">{title}</h2>
@@ -49,6 +61,7 @@ export default function InspectionSection({
             <div className="flex gap-2 flex-wrap">
               {field.options.map((opt) => {
                 const isActive = selected[field.name] === opt.value;
+                const variant: OptionVariant = opt.variant ?? "default";
 
                 return (
                   <button
@@ -59,7 +72,7 @@ export default function InspectionSection({
                       ${
                         isActive
                           ? "border-[#0B57D0] bg-[#EFF6FF] text-[#0B57D0]"
-                          : "border-gray-200 hover:bg-blue-50"
+                          : variantClasses[variant]
                       }
                     `}
                   >

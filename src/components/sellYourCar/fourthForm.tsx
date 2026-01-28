@@ -21,26 +21,26 @@ function FourthForm() {
           </div>
         </div>
       </div>
-      <div className="grid md:grid-cols-2 gap-10">
+      <div className="grid lg:grid-cols-2 gap-10">
         <div className="flex flex-col gap-3">
           <div className="my-4 mt-10 text-[#1F2937] text-lg">Car Documents</div>
           <div className="bg-[#FFFFFF] py-10 flex flex-col justify-center items-center border-2 border-gray-300 border-dashed rounded-2xl">
            
-            <div className="font-semibold my-2">Upload Registration Certificate (RC)</div>
-            <div className="text-sm text-gray-400 mb-2">
+            <div className="font-semibold my-4">Upload Registration Certificate (RC)</div>
+            <div className="text-sm text-gray-400 mb-4">
             Drag & drop or click to upload. Supports JPG, PNG, PDF
             </div>
-            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg border cursor-pointer  border-gray-200 active:scale-90 transition-all duration-200">
+            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg  cursor-pointer   active:scale-90 transition-all duration-200">
               Choose File
             </button>
           </div>
           <div className="bg-[#FFFFFF] py-10 mt-4 flex flex-col justify-center items-center border-2 border-gray-300 border-dashed rounded-2xl">
            
-            <div className="font-semibold my-2">Upload Car Insurance Policy</div>
-            <div className="text-sm text-gray-400 mb-2">
+            <div className="font-semibold my-4">Upload Car Insurance Policy</div>
+            <div className="text-sm text-gray-400 mb-4">
             Drag & drop or click to upload. Supports JPG, PNG, PDF.
             </div>
-            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg border cursor-pointer  border-gray-200 active:scale-90 transition-all duration-200">
+            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg  cursor-pointer   active:scale-90 transition-all duration-200">
               Choose Files
             </button>
           </div>

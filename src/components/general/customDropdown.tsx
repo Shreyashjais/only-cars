@@ -1,9 +1,9 @@
 "use client";
 
 import { Dropdown, Space } from "antd";
-import { DownOutlined } from "@ant-design/icons";
 import type { MenuProps, DropdownProps } from "antd";
 import React from "react";
+import { FaChevronDown } from "react-icons/fa";
 
 interface CustomDropdownProps {
   items: MenuProps["items"];
@@ -35,7 +35,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
     >
       <button
         type="button"
-        className="w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left
+        className="w-full rounded-xl border border-gray-300 px-3 py-2 h-12 text-left
         outline-none transition-all duration-200 bg-white cursor-pointer
         text-sm md:text-base
         focus:border-[#0051AD] hover:border-[#0051AD]"
@@ -44,7 +44,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
           <span className="text-sm md:text-base text-gray-700">
             {label}
           </span>
-          <DownOutlined className="text-xs md:text-sm" />
+          <FaChevronDown className="text-xs md:text-sm text-gray-400" />
         </Space>
       </button>
     </Dropdown>

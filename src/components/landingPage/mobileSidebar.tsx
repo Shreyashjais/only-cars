@@ -112,7 +112,7 @@ export default function MobileSidebar({
 
             <button
               onClick={onClose}
-              className="w-full px-8 py-3 cursor-pointer border border-[#0051AD] text-[#0051AD] rounded-lg font-semibold transition-all duration-200 hover:bg-blue-50 active:scale-95 tracking-wide"
+              className="w-full px-8 py-3 cursor-pointer border border-[#0051AD] text-[#0051AD] rounded-lg font-semibold transition-all duration-200 active:scale-95 tracking-wide"
             >
               Sign Up
             </button>
