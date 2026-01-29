@@ -86,6 +86,8 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$ico
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/md/index.mjs [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/io5/index.mjs [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$lia$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/lia/index.mjs [app-rsc] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/pi/index.mjs [app-rsc] (ecmascript)");
+;
 ;
 ;
 ;
@@ -107,7 +109,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 21,
+            lineNumber: 22,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -119,7 +121,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 28,
+            lineNumber: 29,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -131,7 +133,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 35,
+            lineNumber: 36,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -143,7 +145,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 42,
+            lineNumber: 43,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -157,7 +159,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 53,
+            lineNumber: 54,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -169,7 +171,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 60,
+            lineNumber: 61,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -181,7 +183,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 67,
+            lineNumber: 68,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -193,7 +195,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 74,
+            lineNumber: 75,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -417,7 +419,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 288,
+        lineNumber: 289,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -467,7 +469,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 312,
+        lineNumber: 313,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -513,7 +515,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 335,
+        lineNumber: 336,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -528,7 +530,8 @@ const mechanicalSection = {
                 },
                 {
                     label: "Check Engine On",
-                    value: "check-engine"
+                    value: "check-engine",
+                    variant: "warning"
                 }
             ]
         },
@@ -558,7 +561,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 362,
+            lineNumber: 363,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -571,7 +574,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 368,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -583,7 +586,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 373,
+            lineNumber: 374,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -594,7 +597,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 374,
+            lineNumber: 375,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -605,7 +608,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 375,
+            lineNumber: 376,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -616,7 +619,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 376,
+            lineNumber: 377,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -627,7 +630,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 377,
+            lineNumber: 378,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -638,7 +641,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 378,
+            lineNumber: 379,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
@@ -859,7 +862,7 @@ const socialIcons = [
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaFacebookF"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 593,
+            lineNumber: 594,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         url: "#"
@@ -867,7 +870,7 @@ const socialIcons = [
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaTwitter"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 594,
+            lineNumber: 595,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         url: "#"
@@ -875,7 +878,7 @@ const socialIcons = [
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaInstagram"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 595,
+            lineNumber: 596,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         url: "#"
@@ -883,7 +886,7 @@ const socialIcons = [
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaYoutube"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 596,
+            lineNumber: 597,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         url: "#"
@@ -916,7 +919,7 @@ const tabs = [
         name: "BY CITY",
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaMapMarkerAlt"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 627,
+            lineNumber: 628,
             columnNumber: 28
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -924,7 +927,7 @@ const tabs = [
         name: "BY BRAND",
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaTags"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 628,
+            lineNumber: 629,
             columnNumber: 29
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -932,7 +935,7 @@ const tabs = [
         name: "BY PRICE",
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 629,
+            lineNumber: 630,
             columnNumber: 29
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -940,7 +943,7 @@ const tabs = [
         name: "BY BODY",
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["GiCarDoor"], {}, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 630,
+            lineNumber: 631,
             columnNumber: 28
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -977,24 +980,24 @@ const BY_BODY = [
 ];
 const statsData = [
     {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCarSide"], {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoCarSportOutline"], {
             size: 32,
             className: "text-orange-500"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 672,
+            lineNumber: 673,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         count: "1724",
         label: "Projects Completed"
     },
     {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaSmile"], {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaFaceLaugh"], {
             size: 32,
             className: "text-orange-500"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 677,
+            lineNumber: 678,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         count: "3685",
@@ -1006,19 +1009,19 @@ const statsData = [
             className: "text-orange-500"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 682,
+            lineNumber: 683,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         count: "295+",
         label: "Experts Reviews"
     },
     {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCertificate"], {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["PiCertificateFill"], {
             size: 32,
             className: "text-orange-500"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 687,
+            lineNumber: 688,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         count: "7",
@@ -1052,17 +1055,11 @@ const sortItems = [
     }
 ];
 const filterData = [
-    {
-        key: "brand",
-        title: "Brand",
-        options: [
-            "Maruti Suzuki",
-            "Hyundai",
-            "Honda",
-            "Tata",
-            "Mahindra"
-        ]
-    },
+    // {
+    //   key: "brand",
+    //   title: "Brand",
+    //   options: ["Maruti Suzuki", "Hyundai", "Honda", "Tata", "Mahindra"],
+    // },
     {
         key: "fuelType",
         title: "Fuel Type",
@@ -1094,54 +1091,54 @@ const filterData = [
 const specIcons = {
     owner: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoPersonOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 731,
+        lineNumber: 732,
         columnNumber: 10
     }, ("TURBOPACK compile-time value", void 0)),
     kms: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 732,
+        lineNumber: 733,
         columnNumber: 8
     }, ("TURBOPACK compile-time value", void 0)),
     fuel: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoFlameOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 733,
+        lineNumber: 734,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     registration: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoDocumentTextOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 734,
+        lineNumber: 735,
         columnNumber: 17
     }, ("TURBOPACK compile-time value", void 0)),
     insurance: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoShieldCheckmarkOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 735,
+        lineNumber: 736,
         columnNumber: 14
     }, ("TURBOPACK compile-time value", void 0)),
     gear: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 736,
+        lineNumber: 737,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0))
 };
 const sectionIcons = {
     Engine: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCog"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 740,
+        lineNumber: 741,
         columnNumber: 11
     }, ("TURBOPACK compile-time value", void 0)),
     Tires: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 741,
+        lineNumber: 742,
         columnNumber: 10
     }, ("TURBOPACK compile-time value", void 0)),
     Transmission: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 742,
+        lineNumber: 743,
         columnNumber: 17
     }, ("TURBOPACK compile-time value", void 0)),
     Exterior: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 743,
+        lineNumber: 744,
         columnNumber: 13
     }, ("TURBOPACK compile-time value", void 0))
 };

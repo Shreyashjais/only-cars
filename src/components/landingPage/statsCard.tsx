@@ -9,12 +9,12 @@ export default function StatsCard() {
       style={{ backgroundImage: "url('/assets/statsCar.jpg')" }}
     >
     
-      <div className="absolute inset-0 bg-black/80" />
+      <div className="absolute inset-0 bg-black/90" />
 
      
       <div className="relative max-w-6xl mx-auto p-12">
         <div className=" p-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
             {statsData.map((item, index) => (
               <div
                 key={index}
@@ -26,7 +26,7 @@ export default function StatsCard() {
                     {item.count}
                   </span>
                 </div>
-                <p className="mt-2 text-white text-lg px-4 py-2 bg-[#333333]">
+                <p className="mt-2 text-white text-sm md:text-lg px-4 py-2 bg-[#333333] border border-gray-800">
                   {item.label}
                 </p>
               </div>

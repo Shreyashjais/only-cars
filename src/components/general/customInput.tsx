@@ -43,11 +43,11 @@ const CustomInput: React.FC<CustomInputProps> = ({
           onChange={onChange}
           {...props}
           className={`
-            w-full rounded-xl border border-gray-300 px-3 py-2 h-12 outline-none
+            w-full rounded-xl border border-gray-300 px-3 py-2 h-10 lg:h-12 outline-none
             transition-all duration-200 text-sm md:text-base
             placeholder:text-xs md:placeholder:text-sm
             focus:border-[#0051AD] focus:border
-            ${showSearchIcon ? "pl-10" : ""}
+            ${showSearchIcon ? "pl-9 lg:pl-10" : ""}
           `}
         />
       </div>

@@ -55,7 +55,7 @@ function BuyCarCard() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                         type: "text",
                         placeholder: "Search by brand or model...",
-                        className: "w-full border rounded-lg py-3 pl-12 pr-4 border-gray-300 bg-gray-50 outline-none"
+                        className: "w-full border rounded-lg py-2 lg:py-3 pl-10 lg:pl-12 pr-4 border-gray-300 bg-gray-50 outline-none text-sm lg:text-md"
                     }, void 0, false, {
                         fileName: "[project]/src/components/landingPage/banner.tsx",
                         lineNumber: 20,
@@ -99,10 +99,10 @@ function BuyCarCard() {
 _c = BuyCarCard;
 function SellCarCard() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "w-full lg:w-1/2 p-8 bg-[#0A1C3A] text-white relative rounded-xl",
+        className: "w-full lg:w-1/2 p-4 lg:p-8 bg-[#0A1C3A] text-white relative rounded-xl",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute top-5 right-5 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md",
+                className: "absolute top-4 right-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md",
                 children: "BEST PRICE"
             }, void 0, false, {
                 fileName: "[project]/src/components/landingPage/banner.tsx",
@@ -367,7 +367,7 @@ function PopularUsedCars({ brands, cities }) {
         "BY BRAND": brands.map((brand)=>brand.name)
     };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "w-full  mt-16 py-10 px-6 lg:px-14",
+        className: "w-full mt-4 lg:mt-10 py-4 lg:py-10 px-6 lg:px-14 ",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                 className: "text-center text-3xl font-bold text-[#1A1A1A] tracking-wide",
@@ -516,7 +516,7 @@ const CustomTabs = ({ tabs, activeTab, onTabChange })=>{
             const isActive = activeTab === tab.key;
             return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                 onClick: ()=>onTabChange(tab.key),
-                className: "px-4 py-2 rounded-lg text-md cursor-pointer",
+                className: "px-4 py-2 rounded-lg text-sm lg:text-md cursor-pointer",
                 style: {
                     backgroundColor: isActive ? "#f2f0ed" : "transparent",
                     color: "#21282c"
@@ -873,33 +873,51 @@ function FeaturedCars() {
     const [activeTab, setActiveTab] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("latest");
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10",
+            className: "w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 ",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex flex-col md:flex-row justify-between md:items-center gap-4",
+                    className: "flex flex-col",
                     children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$sectionHeader$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                            title: "Featured Cars",
-                            alignLeft: true,
-                            subtitle: "Handpicked certified cars with complete inspection reports and warranty"
-                        }, void 0, false, {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "flex flex-row  justify-between gap-4 ",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$sectionHeader$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                    title: "Featured Cars",
+                                    alignLeft: true,
+                                    subtitle: ""
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/landingPage/featuredCars.tsx",
+                                    lineNumber: 19,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                    href: "/buyCars",
+                                    className: "shrink-0",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        className: "px-3 md:px-8 py-2.5 md:py-3 my-5 md:text-lg text-sm border-2 border-[#0051AD] text-[#0051AD] rounded-lg font-semibold tracking-wide hover:shadow-md transition-all duration-200 active:scale-95 cursor-pointer",
+                                        children: "View All Cars"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/landingPage/featuredCars.tsx",
+                                        lineNumber: 22,
+                                        columnNumber: 15
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/landingPage/featuredCars.tsx",
+                                    lineNumber: 21,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
                             fileName: "[project]/src/components/landingPage/featuredCars.tsx",
                             lineNumber: 18,
                             columnNumber: 11
                         }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                            href: "/buyCars",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                className: "px-8 py-3 border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide",
-                                children: "View All Cars"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                                lineNumber: 24,
-                                columnNumber: 13
-                            }, this)
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: " text-sm sm:text-base md:text-lg text-gray-500 px-3 mb-4",
+                            children: "Handpicked certified cars with complete inspection reports and warranty"
                         }, void 0, false, {
                             fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                            lineNumber: 23,
+                            lineNumber: 32,
                             columnNumber: 11
                         }, this)
                     ]
@@ -909,23 +927,23 @@ function FeaturedCars() {
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mt-6",
+                    className: "mt-3 lg:mt-6",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         tabs: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["featuredTabs"],
                         activeTab: activeTab,
                         onTabChange: setActiveTab
                     }, void 0, false, {
                         fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                        lineNumber: 31,
+                        lineNumber: 39,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                    lineNumber: 30,
+                    lineNumber: 38,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mt-6 pb-4 px-3",
+                    className: "mt-3 lg:mt-6  px-3",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$customSwiper$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["carData"].map((car, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$swiper$2f$swiper$2d$react$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SwiperSlide"], {
                                 style: {
@@ -935,22 +953,22 @@ function FeaturedCars() {
                                     ...car
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                                    lineNumber: 42,
+                                    lineNumber: 50,
                                     columnNumber: 17
                                 }, this)
                             }, idx, false, {
                                 fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                                lineNumber: 41,
+                                lineNumber: 49,
                                 columnNumber: 15
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                        lineNumber: 39,
+                        lineNumber: 47,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/landingPage/featuredCars.tsx",
-                    lineNumber: 38,
+                    lineNumber: 46,
                     columnNumber: 9
                 }, this)
             ]
@@ -1343,7 +1361,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$
 ;
 function GeneralInfo() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "w-full max-w-8xl mx-auto px-4 sm:px-6 lg:px-8  md:mt-2 py-14",
+        className: "w-full max-w-8xl mx-auto px-4 sm:px-6 lg:px-8  md:mt-2 py-8 lg:py-14",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$sectionHeader$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                 title: "How It Works",
@@ -1456,7 +1474,7 @@ function StatsCard() {
         },
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute inset-0 bg-black/80"
+                className: "absolute inset-0 bg-black/90"
             }, void 0, false, {
                 fileName: "[project]/src/components/landingPage/statsCard.tsx",
                 lineNumber: 12,
@@ -1467,7 +1485,7 @@ function StatsCard() {
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: " p-8",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4",
+                        className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4",
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["statsData"].map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "flex flex-col items-center justify-center text-center py-4  last:border-none ",
                                 children: [
@@ -1490,7 +1508,7 @@ function StatsCard() {
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mt-2 text-white text-lg px-4 py-2 bg-[#333333]",
+                                        className: "mt-2 text-white text-sm md:text-lg px-4 py-2 bg-[#333333] border border-gray-800",
                                         children: item.label
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/statsCard.tsx",

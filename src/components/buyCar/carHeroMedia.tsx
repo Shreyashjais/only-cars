@@ -11,7 +11,7 @@ interface Props {
 
 export default function CarHeroMedia({ media, slug }: Props) {
   return (
-    <div className="w-full h-[420px] rounded-xl overflow-hidden">
+    <div className="w-full h-[300px] lg:h-[420px] rounded-xl overflow-hidden">
       {media.type === "image" && (
         <Image
           src={media.src}

@@ -58,25 +58,25 @@ function SellCarClient({ brands, cities }: Props) {
 
   return (
     <div className=" flex flex-col items-center justify-center">
-      <div className="flex w-full pt-12 md:pt-20 flex-col items-center justify-center bg-linear-to-r from-[#F2F8FF] to-[#DCEBFF]">
+      <div className="flex w-full pt-12 md:pt-20 pb-6 lg:pb-10 flex-col items-center justify-center bg-linear-to-r from-[#F2F8FF] to-[#DCEBFF]">
         <div className="flex gap-3 text-center">
-          <h1 className="text-[#1F232E] text-3xl md:text-5xl font-semibold">
+          <h1 className="text-[#1F232E] text-md lg:text-5xl font-semibold">
             Sell Your Car in
           </h1>
-          <h1 className="text-[#0051AD] text-3xl md:text-5xl font-semibold">
+          <h1 className="text-[#0051AD] text-md lg:text-5xl font-semibold">
             5 Easy Steps
           </h1>
         </div>
 
-        <div className="flex gap-1  md:gap-2 text-sm md:text-lg my-4  text-[#626C84] items-center justify-center">
-          <div>Get instant valuation</div>
-          <GoDotFill />
-          <div>Free home inspection</div>
-          <GoDotFill />
-          <div>Best price guaranteed</div>
+        <div className="flex gap-1  md:gap-2 text-sm md:text-lg my-4  text-[#626C84] items-center justify-between">
+          <div className="text-center">Get instant valuation</div>
+          <div><GoDotFill /></div>
+          <div className="text-center">Free home inspection</div>
+          <div><GoDotFill /></div>
+          <div className="text-center">Best price guaranteed</div>
         </div>
 
-        <div className="relative max-w-3xl w-full px-6 py-3 md:py-6">
+        <div className="relative max-w-3xl w-full px-3 lg:px-6 py-3 md:py-6">
           <div className="w-full h-2 md:h-3 bg-[#54545A] rounded-full">
             <div
               className="md:h-3 h-2 bg-[#0051AD] rounded-full transition-all duration-300"
@@ -90,7 +90,7 @@ function SellCarClient({ brands, cities }: Props) {
             <button
             key={item.key}
             onClick={() => setCurrentStep(item.key)}
-            className={`text-sm md:text-lg mt-2 cursor-pointer transition-colors duration-300
+            className={`text-sm lg:text-md mt-2 cursor-pointer transition-colors duration-300
               ${
                 item.key <= currentStep
                   ? "text-[#545A5A] font-medium"
@@ -115,7 +115,7 @@ function SellCarClient({ brands, cities }: Props) {
             {currentStep > 1 && (
               <button
                 onClick={handleBack}
-                className="flex items-center cursor-pointer border justify-center border-gray-300 gap-1 w-full bg-[#FFFFFF] text-black px-4 py-3 rounded-lg transition active:scale-95"
+                className="flex items-center h-10 lg:h-12 cursor-pointer border justify-center border-gray-300 gap-1 w-full bg-[#FFFFFF] text-black px-4  rounded-lg transition active:scale-95"
               >
                 Back
               </button>
@@ -124,7 +124,7 @@ function SellCarClient({ brands, cities }: Props) {
             {currentStep < formSections.length && (
               <button
                 onClick={handleNext}
-                className="bg-[#0051AD] w-full cursor-pointer text-white font-semibold px-4 py-3 rounded-lg transition active:scale-95"
+                className="bg-[#0051AD] w-full h-10 lg:h-12 cursor-pointer text-white font-semibold px-4  rounded-lg transition active:scale-95"
               >
                 Continue
               </button>

@@ -36,7 +36,7 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="max-w-7xl mx-auto px-4 xl:px-0 flex items-center justify-between h-20">
+      <div className="max-w-7xl mx-auto px-4 xl:px-2 flex items-center justify-between h-20">
         <div className="flex items-center gap-6">
           <Link href="/">
             <button className="flex items-center gap-2 cursor-pointer">

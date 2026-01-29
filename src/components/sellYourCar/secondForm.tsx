@@ -26,7 +26,7 @@ function SecondForm() {
         <div className="text-sm text-gray-500 mb-2">
           or click to browse from your device.
         </div>
-        <button className="bg-[#FFFFFF] py-2 px-4 rounded-xl border cursor-pointer mb-20 border-gray-200 active:scale-90 transition-all duration-200">
+        <button className="bg-[#FFFFFF] py-2 px-4 rounded-xl border cursor-pointer mb-10 lg:mb-20 border-gray-200 active:scale-90 transition-all duration-200">
           Choose Files
         </button>
       </div>

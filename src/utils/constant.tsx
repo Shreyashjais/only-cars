@@ -1,8 +1,8 @@
 import { CiSearch } from "react-icons/ci";
 import { GoShieldCheck } from "react-icons/go";
 import { LuHandshake } from "react-icons/lu";
-import { FaArrowRotateLeft, FaArrowTrendUp, FaFacebookF, FaInstagram, FaLocationDot, FaTwitter, FaYoutube } from "react-icons/fa6";
-import { FaBolt, FaCamera, FaCertificate, FaCog, FaCogs, FaMapMarkerAlt, FaSmile, FaTags, FaUserCog, FaUserTie } from "react-icons/fa";
+import { FaArrowRotateLeft, FaArrowTrendUp, FaFacebookF, FaFaceLaugh, FaInstagram, FaLocationDot, FaTwitter, FaYoutube } from "react-icons/fa6";
+import { FaBolt, FaCamera, FaCog, FaCogs, FaMapMarkerAlt, FaTags, FaUserCog, FaUserTie } from "react-icons/fa";
 import { FaRupeeSign } from "react-icons/fa";
 import { FaCarSide } from "react-icons/fa";
 import { FaChair } from "react-icons/fa6";
@@ -12,8 +12,9 @@ import { GiCarDoor, GiCarSeat, GiCarWheel, GiReceiveMoney } from "react-icons/gi
 import { MdEmail, MdOutlineWorkOutline, MdPhone } from "react-icons/md";
 import { CarDetail, FilterSection } from "./interface";
 import { ReactNode } from "react";
-import { IoDocumentTextOutline, IoFlameOutline, IoPersonOutline, IoSettingsOutline, IoShieldCheckmarkOutline, IoShieldHalfOutline, IoSpeedometerOutline } from "react-icons/io5";
+import { IoCarSportOutline, IoDocumentTextOutline, IoFlameOutline, IoPersonOutline, IoSettingsOutline, IoShieldCheckmarkOutline, IoShieldHalfOutline, IoSpeedometerOutline } from "react-icons/io5";
 import { LiaCertificateSolid } from "react-icons/lia";
+import { PiCertificateFill } from "react-icons/pi";
 
 //How it works
 export const forBuyers = [
@@ -669,12 +670,12 @@ export const BY_BODY = [
 
 export const statsData = [
   {
-    icon: <FaCarSide size={32} className="text-orange-500" />,
+    icon: <IoCarSportOutline  size={32} className="text-orange-500" />,
     count: "1724",
     label: "Projects Completed",
   },
   {
-    icon: <FaSmile size={32} className="text-orange-500" />,
+    icon: <FaFaceLaugh size={32} className="text-orange-500" />,
     count: "3685",
     label: "Satisfied Customers",
   },
@@ -684,7 +685,7 @@ export const statsData = [
     label: "Experts Reviews",
   },
   {
-    icon: <FaCertificate size={32} className="text-orange-500" />,
+    icon: <PiCertificateFill  size={32} className="text-orange-500" />,
     count: "7",
     label: "Certification Hold",
   },

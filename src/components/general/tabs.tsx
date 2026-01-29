@@ -26,7 +26,7 @@ const CustomTabs: React.FC<CustomTabsProps> = ({
           <button
             key={tab.key}
             onClick={() => onTabChange(tab.key)}
-            className="px-4 py-2 rounded-lg text-md cursor-pointer"
+            className="px-4 py-2 rounded-lg text-sm lg:text-md cursor-pointer"
             style={{
               backgroundColor: isActive ? "#f2f0ed" : "transparent",
               color: "#21282c",

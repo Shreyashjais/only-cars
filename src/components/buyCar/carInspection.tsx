@@ -10,7 +10,7 @@ export default function CarInspection({ report }: Props) {
   return (
     <section>
       <div className="flex items-center justify-between mb-4">
-        <h2 className="text-2xl font-semibold">Inspection Report</h2>
+        <h2 className="text-md lg:text-2xl font-semibold">Inspection Report</h2>
 
         {report.downloadableReport && (
           <button className="flex items-center gap-2 cursor-pointer transition-all duration-200 active:scale-95 px-4 py-2 border border-gray-300 rounded-lg text-sm font-semibold hover:bg-gray-50">
@@ -20,9 +20,9 @@ export default function CarInspection({ report }: Props) {
         )}
       </div>
 
-      <div className="flex flex-col md:flex-row justify-between gap-6 bg-gray-50 rounded-xl p-6">
+      <div className="flex flex-col md:flex-row justify-between gap-6 bg-gray-50 rounded-xl p-3 lg:p-6">
         <div className="flex items-center gap-6">
-          <div className="h-20 w-20 rounded-full border-4 border-green-400 flex items-center justify-center text-2xl font-bold text-green-400">
+          <div className="p-4 rounded-full border-4 border-green-400 flex items-center justify-center text-md lg:text-2xl font-bold text-green-400">
             {report.score}
           </div>
 

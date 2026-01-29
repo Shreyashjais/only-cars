@@ -8,7 +8,6 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$dropdown$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Dropdown$3e$__ = __turbopack_context__.i("[project]/node_modules/antd/es/dropdown/index.js [app-client] (ecmascript) <export default as Dropdown>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$space$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__$3c$export__default__as__Space$3e$__ = __turbopack_context__.i("[project]/node_modules/antd/es/space/index.js [app-client] (ecmascript) <locals> <export default as Space>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [app-client] (ecmascript)");
 "use client";
 ;
@@ -16,7 +15,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$ico
 ;
 const CustomDropdown = ({ items, label, placement = "bottomLeft", trigger = [
     "click"
-], overlayClassName, onSelect })=>{
+], onSelect })=>{
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$dropdown$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Dropdown$3e$__["Dropdown"], {
         menu: {
             items,
@@ -24,43 +23,42 @@ const CustomDropdown = ({ items, label, placement = "bottomLeft", trigger = [
         },
         placement: placement,
         trigger: trigger,
-        overlayClassName: overlayClassName,
         className: "w-full",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
             type: "button",
-            className: "w-full rounded-xl border border-gray-300 px-3 py-2 h-12 text-left outline-none transition-all duration-200 bg-white cursor-pointer text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$antd$2f$es$2f$space$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__$3c$export__default__as__Space$3e$__["Space"], {
-                className: "flex justify-between w-full",
+            className: "w-full rounded-xl border border-gray-300 px-3 py-2 h-10 lg:h-12 text-left outline-none transition-all duration-200 bg-white cursor-pointer text-sm md:text-base focus:border-[#0051AD] hover:border-[#0051AD]",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex items-center justify-between w-full",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         className: "text-sm md:text-base text-gray-700",
                         children: label
                     }, void 0, false, {
                         fileName: "[project]/src/components/general/customDropdown.tsx",
-                        lineNumber: 44,
+                        lineNumber: 43,
                         columnNumber: 11
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FaChevronDown"], {
                         className: "text-xs md:text-sm text-gray-400"
                     }, void 0, false, {
                         fileName: "[project]/src/components/general/customDropdown.tsx",
-                        lineNumber: 47,
+                        lineNumber: 46,
                         columnNumber: 11
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/general/customDropdown.tsx",
-                lineNumber: 43,
+                lineNumber: 42,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0))
         }, void 0, false, {
             fileName: "[project]/src/components/general/customDropdown.tsx",
-            lineNumber: 36,
+            lineNumber: 35,
             columnNumber: 7
         }, ("TURBOPACK compile-time value", void 0))
     }, void 0, false, {
         fileName: "[project]/src/components/general/customDropdown.tsx",
-        lineNumber: 26,
+        lineNumber: 25,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 };
@@ -112,11 +110,11 @@ const CustomInput = ({ label, value, placeholder, showSearchIcon = false, onChan
                         onChange: onChange,
                         ...props,
                         className: `
-            w-full rounded-xl border border-gray-300 px-3 py-2 h-12 outline-none
+            w-full rounded-xl border border-gray-300 px-3 py-2 h-10 lg:h-12 outline-none
             transition-all duration-200 text-sm md:text-base
             placeholder:text-xs md:placeholder:text-sm
             focus:border-[#0051AD] focus:border
-            ${showSearchIcon ? "pl-10" : ""}
+            ${showSearchIcon ? "pl-9 lg:pl-10" : ""}
           `
                     }, void 0, false, {
                         fileName: "[project]/src/components/general/customInput.tsx",
@@ -630,7 +628,7 @@ function FourthForm() {
                                 className: "bg-[#FFFFFF] py-10 flex flex-col justify-center items-center border-2 border-gray-300 border-dashed rounded-2xl",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "font-semibold my-4",
+                                        className: "font-semibold my-4 text-center",
                                         children: "Upload Registration Certificate (RC)"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
@@ -638,7 +636,7 @@ function FourthForm() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "text-sm text-gray-400 mb-4",
+                                        className: "text-sm text-gray-400 mb-4 mx-2 text-center",
                                         children: "Drag & drop or click to upload. Supports JPG, PNG, PDF"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
@@ -663,7 +661,7 @@ function FourthForm() {
                                 className: "bg-[#FFFFFF] py-10 mt-4 flex flex-col justify-center items-center border-2 border-gray-300 border-dashed rounded-2xl",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "font-semibold my-4",
+                                        className: "font-semibold my-4 text-center",
                                         children: "Upload Car Insurance Policy"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
@@ -671,7 +669,7 @@ function FourthForm() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "text-sm text-gray-400 mb-4",
+                                        className: "text-sm text-gray-400 mb-4 mx-2 text-center",
                                         children: "Drag & drop or click to upload. Supports JPG, PNG, PDF."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
@@ -767,19 +765,19 @@ function FourthForm() {
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: `w-5 h-5 rounded-full border flex items-center justify-center 
+                                            className: ` rounded-full border flex items-center justify-center 
                 ${isActive ? "border-[#0051AD]" : "border-gray-300"}
               `,
                                             children: isActive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "w-3 h-3 rounded-full bg-[#0051AD]"
+                                                className: "w-3 h-3 m-1 rounded-full bg-[#0051AD]"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                                lineNumber: 78,
+                                                lineNumber: 76,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                            lineNumber: 72,
+                                            lineNumber: 70,
                                             columnNumber: 13
                                         }, this)
                                     ]
@@ -797,7 +795,7 @@ function FourthForm() {
                                         children: "Our 150-Point Inspection Covers"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                        lineNumber: 85,
+                                        lineNumber: 83,
                                         columnNumber: 7
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -811,24 +809,24 @@ function FourthForm() {
                                                         children: item.label
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                                        lineNumber: 93,
+                                                        lineNumber: 91,
                                                         columnNumber: 13
                                                     }, this)
                                                 ]
                                             }, index, true, {
                                                 fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                                lineNumber: 91,
+                                                lineNumber: 89,
                                                 columnNumber: 11
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                        lineNumber: 89,
+                                        lineNumber: 87,
                                         columnNumber: 7
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sellYourCar/fourthForm.tsx",
-                                lineNumber: 84,
+                                lineNumber: 82,
                                 columnNumber: 7
                             }, this)
                         ]
@@ -960,7 +958,7 @@ function SecondForm() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                        className: "bg-[#FFFFFF] py-2 px-4 rounded-xl border cursor-pointer mb-20 border-gray-200 active:scale-90 transition-all duration-200",
+                        className: "bg-[#FFFFFF] py-2 px-4 rounded-xl border cursor-pointer mb-10 lg:mb-20 border-gray-200 active:scale-90 transition-all duration-200",
                         children: "Choose Files"
                     }, void 0, false, {
                         fileName: "[project]/src/components/sellYourCar/secondForm.tsx",
@@ -1720,13 +1718,13 @@ function SellCarClient({ brands, cities }) {
         className: " flex flex-col items-center justify-center",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex w-full pt-12 md:pt-20 flex-col items-center justify-center bg-linear-to-r from-[#F2F8FF] to-[#DCEBFF]",
+                className: "flex w-full pt-12 md:pt-20 pb-6 lg:pb-10 flex-col items-center justify-center bg-linear-to-r from-[#F2F8FF] to-[#DCEBFF]",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "flex gap-3 text-center",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                className: "text-[#1F232E] text-3xl md:text-5xl font-semibold",
+                                className: "text-[#1F232E] text-md lg:text-5xl font-semibold",
                                 children: "Sell Your Car in"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
@@ -1734,7 +1732,7 @@ function SellCarClient({ brands, cities }) {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                className: "text-[#0051AD] text-3xl md:text-5xl font-semibold",
+                                className: "text-[#0051AD] text-md lg:text-5xl font-semibold",
                                 children: "5 Easy Steps"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
@@ -1748,33 +1746,48 @@ function SellCarClient({ brands, cities }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex gap-1  md:gap-2 text-sm md:text-lg my-4  text-[#626C84] items-center justify-center",
+                        className: "flex gap-1  md:gap-2 text-sm md:text-lg my-4  text-[#626C84] items-center justify-between",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "text-center",
                                 children: "Get instant valuation"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
                                 lineNumber: 72,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$go$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["GoDotFill"], {}, void 0, false, {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$go$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["GoDotFill"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
+                                    lineNumber: 73,
+                                    columnNumber: 16
+                                }, this)
+                            }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
                                 lineNumber: 73,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "text-center",
                                 children: "Free home inspection"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
                                 lineNumber: 74,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$go$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["GoDotFill"], {}, void 0, false, {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$go$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["GoDotFill"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
+                                    lineNumber: 75,
+                                    columnNumber: 16
+                                }, this)
+                            }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
                                 lineNumber: 75,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "text-center",
                                 children: "Best price guaranteed"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
@@ -1788,7 +1801,7 @@ function SellCarClient({ brands, cities }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "relative max-w-3xl w-full px-6 py-3 md:py-6",
+                        className: "relative max-w-3xl w-full px-3 lg:px-6 py-3 md:py-6",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "w-full h-2 md:h-3 bg-[#54545A] rounded-full",
@@ -1811,7 +1824,7 @@ function SellCarClient({ brands, cities }) {
                                 className: "flex w-full justify-between items-center ",
                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["progressBarData"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>setCurrentStep(item.key),
-                                        className: `text-sm md:text-lg mt-2 cursor-pointer transition-colors duration-300
+                                        className: `text-sm lg:text-md mt-2 cursor-pointer transition-colors duration-300
               ${item.key <= currentStep ? "text-[#545A5A] font-medium" : "text-[#626C84]"}
             `,
                                         children: item.label
@@ -1848,7 +1861,7 @@ function SellCarClient({ brands, cities }) {
                             children: [
                                 currentStep > 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     onClick: handleBack,
-                                    className: "flex items-center cursor-pointer border justify-center border-gray-300 gap-1 w-full bg-[#FFFFFF] text-black px-4 py-3 rounded-lg transition active:scale-95",
+                                    className: "flex items-center h-10 lg:h-12 cursor-pointer border justify-center border-gray-300 gap-1 w-full bg-[#FFFFFF] text-black px-4  rounded-lg transition active:scale-95",
                                     children: "Back"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",
@@ -1857,7 +1870,7 @@ function SellCarClient({ brands, cities }) {
                                 }, this),
                                 currentStep < formSections.length && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     onClick: handleNext,
-                                    className: "bg-[#0051AD] w-full cursor-pointer text-white font-semibold px-4 py-3 rounded-lg transition active:scale-95",
+                                    className: "bg-[#0051AD] w-full h-10 lg:h-12 cursor-pointer text-white font-semibold px-4  rounded-lg transition active:scale-95",
                                     children: "Continue"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sellYourCar/sellCarClient.tsx",

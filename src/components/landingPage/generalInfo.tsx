@@ -7,7 +7,7 @@ import { forBuyers, forSellers } from "@/utils/constant";
 
 function GeneralInfo() {
   return (
-    <section className="w-full max-w-8xl mx-auto px-4 sm:px-6 lg:px-8  md:mt-2 py-14">
+    <section className="w-full max-w-8xl mx-auto px-4 sm:px-6 lg:px-8  md:mt-2 py-8 lg:py-14">
       <SectionHeader
         title="How It Works"
         subtitle="Simple, transparent, and hassle-free process for buyers and sellers"

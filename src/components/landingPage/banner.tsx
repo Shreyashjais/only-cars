@@ -20,7 +20,7 @@ function BuyCarCard() {
         <input
           type="text"
           placeholder="Search by brand or model..."
-          className="w-full border rounded-lg py-3 pl-12 pr-4 border-gray-300 bg-gray-50 outline-none"
+          className="w-full border rounded-lg py-2 lg:py-3 pl-10 lg:pl-12 pr-4 border-gray-300 bg-gray-50 outline-none text-sm lg:text-md"
         />
         <FaSearch className="absolute top-1/2 -translate-y-1/2 left-4 text-gray-500" />
       </div>
@@ -41,8 +41,8 @@ function BuyCarCard() {
 
 function SellCarCard() {
   return (
-    <div className="w-full lg:w-1/2 p-8 bg-[#0A1C3A] text-white relative rounded-xl">
-      <div className="absolute top-5 right-5 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md">
+    <div className="w-full lg:w-1/2 p-4 lg:p-8 bg-[#0A1C3A] text-white relative rounded-xl">
+      <div className="absolute top-4 right-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md">
         BEST PRICE
       </div>
 
