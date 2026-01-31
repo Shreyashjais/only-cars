@@ -12,19 +12,23 @@ type FiltersDrawerProps = {
 };
 
 export default function FiltersDrawer({ open, onClose , brands}: FiltersDrawerProps) {
- 
+
 
   return (
     <Drawer
       placement="left"
       open={open}
       onClose={onClose}
-      width={400}
       className="xl:hidden"
       closable={false}
-      bodyStyle={{
-        padding: 0,
-        overflow: "hidden",
+      styles={{
+        wrapper: {
+          width: 400,
+        },
+        body: {
+          padding: 0,
+          overflow: "hidden",
+        },
       }}
     >
         <div className="flex justify-end p-2">

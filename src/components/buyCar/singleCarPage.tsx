@@ -3,11 +3,14 @@
 import { useState } from "react";
 import { CarDetail, MediaType } from "@/utils/interface";
 import CarPriceCard from "@/components/buyCar/carPriceCard";
-import CarMediaSection from "@/components/buyCar/carMedia";
-import SimilarCards from "@/components/buyCar/similarCard";
 import CarHeroMedia from "@/components/buyCar/carHeroMedia";
 import CarOverview from "@/components/buyCar/carOverview";
-import CarInspection from "@/components/buyCar/carInspection";
+import dynamic from "next/dynamic";
+
+
+const CarMediaSection = dynamic(() => import("@/components/buyCar/carMedia"));
+const CarInspection = dynamic(() => import("@/components/buyCar/carInspection"));
+const SimilarCardsContainer = dynamic(() => import("@/components/buyCar/similarCardsContainer"));
 
 interface Props {
   car: CarDetail;
@@ -42,7 +45,7 @@ export default function SingleCarPage({ car }: Props) {
         </div>
       </div>
 
-      <SimilarCards />
+      <SimilarCardsContainer />
     </>
   );
 }

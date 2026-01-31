@@ -1,13 +1,10 @@
 "use client";
 
-import type { MenuProps } from "antd";
 import { FaCarSide } from "react-icons/fa";
 import CustomDropdown from "../general/customDropdown";
 import CustomInput from "../general/customInput";
 import { useCarInspectionStore } from "@/store/carInspectionStore";
 import { Brand, City } from "@/utils/interface";
-
-
 
 const menuYear = [
   { key: "2025", label: "2025" },
@@ -18,6 +15,7 @@ const menuYear = [
   { key: "2020", label: "2020" },
   { key: "2019", label: "2019" },
 ];
+
 
 function FirstForm({
   brands,
@@ -39,19 +37,19 @@ function FirstForm({
       label: c.name,
     }));
 
-  const handleBrandSelect: MenuProps["onClick"] = ({ key }) => {
-    const selected = menuBrand.find((i) => i.key === key);
-    if (selected) setField("brand", selected.label);
-  };
 
-  const handleYearSelect: MenuProps["onClick"] = ({ key }) => {
-    setField("yearOfManufacture", Number(key));
-  };
+    const handleBrandSelect = (key: string) => {
+      const selected = menuBrand.find((i) => i.key === key);
+      if (selected) setField("brand", selected.label);
+    };
 
-  const handleCitySelect: MenuProps["onClick"] = ({ key }) => {
-    const selected = menuCity.find((i) => i.key === key);
-    if (selected) setField("city", selected.label);
-  };
+    const handleYearSelect = (key: string) => {
+      setField("yearOfManufacture", Number(key));
+    };
+    const handleCitySelect = (key: string) => {
+      const selected = menuCity.find((i) => i.key === key);
+      if (selected) setField("city", selected.label);
+    };
 
   return (
     <div className="flex flex-col gap-8 w-full">

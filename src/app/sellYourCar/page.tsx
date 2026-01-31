@@ -1,7 +1,10 @@
 
-import SellCarClient from "@/components/sellYourCar/sellCarClient";
 import { serverFetch } from "@/lib/serverFetch";
 import { ApiResponse, Brand, City } from "@/utils/interface";
+import dynamic from "next/dynamic";
+const SellCarClient = dynamic(
+  () => import("@/components/sellYourCar/sellCarClient"),
+);
 
 
 export default async function Page() {

@@ -1,0 +1,14 @@
+(globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/src/components/landingPage/mobileSidebar.tsx [app-client] (ecmascript, next/dynamic entry, async loader)", ((__turbopack_context__) => {
+
+__turbopack_context__.v((parentImport) => {
+    return Promise.all([
+  "static/chunks/node_modules_bb97270d._.js",
+  "static/chunks/src_components_5ebc6cfb._.js",
+  "static/chunks/src_components_landingPage_mobileSidebar_tsx_2f296ac9._.js"
+].map((chunk) => __turbopack_context__.l(chunk))).then(() => {
+        return parentImport("[project]/src/components/landingPage/mobileSidebar.tsx [app-client] (ecmascript, next/dynamic entry)");
+    });
+});
+}),
+]);

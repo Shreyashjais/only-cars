@@ -101,7 +101,7 @@ async function Page() {
         cities: cityRes.data
     }, void 0, false, {
         fileName: "[project]/src/app/sellYourCar/page.tsx",
-        lineNumber: 12,
+        lineNumber: 13,
         columnNumber: 5
     }, this);
 }

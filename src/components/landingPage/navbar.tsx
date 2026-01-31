@@ -5,19 +5,21 @@ import { FaCarSide, FaHeart, FaBars } from "react-icons/fa";
 import { HiUser } from "react-icons/hi2";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import LocationPill from "../location/locationButton";
-import MobileSidebar from "./mobileSidebar";
 import GeneralButton from "../general/generalButton";
 import useAuthStore from "@/store/authStore";
 import { FaRegHeart } from "react-icons/fa6";
 import { menuLinks } from "@/utils/constant";
+import dynamic from "next/dynamic";
+const MobileSidebar = dynamic(() => import("./mobileSidebar"), { ssr: false });
+const LocationPill = dynamic(() => import("../location/locationButton"), {
+  ssr: false,
+});
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
 
   const { user } = useAuthStore();
-
   const isActive = (path: string) => pathname === path;
 
   const linkClass = (path: string) =>
@@ -63,25 +65,28 @@ export default function Navbar() {
         </div>
 
         <div className="hidden xl:flex items-center gap-5 text-gray-700">
-          <div className="group cursor-pointer">
+          <Link href="/wishlist" className="group cursor-pointer">
             <FaRegHeart className="text-lg text-[#0284c7] group-hover:hidden transition" />
 
             <FaHeart className="text-lg text-[#0284c7] hidden group-hover:block transition" />
-          </div>
+          </Link>
           {user && (
             <HiUser className="cursor-pointer text-xl hover:text-[#0284c7] transition" />
           )}
 
           {!user && (
             <>
-              <GeneralButton>Login</GeneralButton>
-
-              <button
-                className="px-3 py-2 
+              <Link href="/login">
+                <GeneralButton>Login</GeneralButton>
+              </Link>
+              <Link href="/signUp">
+                <button
+                  className="px-3 py-2 
              border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide"
-              >
-                Sign Up
-              </button>
+                >
+                  Sign Up
+                </button>
+              </Link>
             </>
           )}
 

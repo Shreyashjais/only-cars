@@ -543,7 +543,7 @@ export const carCardData= [
   }
 ]
 
-// Footer data
+//Footer data
 
 export const menuLinks = [
   {
@@ -723,8 +723,6 @@ export const filterData: FilterSection[] = [
     options: ["1st Owner", "2nd Owner", "3+ Owners"],
   },
 ];
-
-
 
 //Single car
 

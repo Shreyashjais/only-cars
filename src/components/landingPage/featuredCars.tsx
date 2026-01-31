@@ -3,13 +3,15 @@ import { useState } from "react";
 import SectionHeader from "../general/sectionHeader";
 import { carData, featuredTabs } from "@/utils/constant";
 import CustomTabs from "../general/tabs";
-import CustomSwiper from "../general/customSwiper";
 import { SwiperSlide } from "swiper/react";
 import CarCard from "../cars/carsCard";
 import Link from "next/link";
+import { useJsEnabled } from "@/hooks/useJsEnabled";
+import CustomSwiper from "../general/customSwiper";
 
 function FeaturedCars() {
   const [activeTab, setActiveTab] = useState("latest");
+  const jsEnabled = useJsEnabled();
 
   return (
     <div>
@@ -43,14 +45,22 @@ function FeaturedCars() {
           />
         </div>
 
-        <div className="mt-3 lg:mt-6  px-3">
-          <CustomSwiper>
-            {carData.map((car, idx) => (
-              <SwiperSlide key={idx} style={{ width: "350px" }}>
-                <CarCard {...car} />
-              </SwiperSlide>
-            ))}
-          </CustomSwiper>
+        <div className="mt-3 lg:mt-6 px-3">
+          {!jsEnabled ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+              {carData.map((car, idx) => (
+                <CarCard key={idx} {...car} />
+              ))}
+            </div>
+          ) : (
+            <CustomSwiper>
+              {carData.map((car, idx) => (
+                <SwiperSlide key={idx} style={{ width: "350px" }}>
+                  <CarCard {...car} />
+                </SwiperSlide>
+              ))}
+            </CustomSwiper>
+          )}
         </div>
       </div>
     </div>

@@ -1,11 +1,16 @@
 import { inspectionModes, inspectionPoints } from "@/utils/constant";
-import { useState } from "react";
 import { FaLock } from "react-icons/fa";
 import { IoMdCheckmarkCircleOutline } from "react-icons/io";
+import { useCarInspectionStore } from "@/store/carInspectionStore";
 
 
 function FourthForm() {
-  const [selected, setSelected] = useState("home");
+  const inspectionMethod = useCarInspectionStore(
+    (state) => state.inspectionMethod
+  );
+
+  const setField = useCarInspectionStore((state) => state.setField);
+ 
   return (
     <div className="">
       <div className="flex items-center gap-4">
@@ -50,12 +55,12 @@ function FourthForm() {
         <div className="flex flex-col gap-3">
         <div className="my-4 mt-10 text-[#1F2937] text-lg">Choose Your Free Inspection Method</div>
         {inspectionModes.map((item) => {
-        const isActive = selected === item.id;
+        const isActive = inspectionMethod === item.id;
 
         return (
           <div
             key={item.id}
-            onClick={() => setSelected(item.id)}
+            onClick={() => setField("inspectionMethod", item.id)}
             className={`flex cursor-pointer mb-2 justify-between items-center p-4 border-2 rounded-xl transition 
               ${isActive ? "border-[#0051AD] bg-[#F5F9FF]" : "border-gray-200 bg-white"}
             `}

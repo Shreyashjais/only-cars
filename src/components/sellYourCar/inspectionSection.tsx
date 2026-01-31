@@ -3,6 +3,9 @@ import { AiFillInfoCircle } from "react-icons/ai";
 import { FaCamera } from "react-icons/fa";
 
 type OptionVariant = string;
+type StringFields<T> = {
+  [K in keyof T as T[K] extends string ? K : never]: string;
+};
 
 type Option = {
   label: string;
@@ -16,16 +19,15 @@ type Field = {
   options: Option[];
 };
 
-interface Props {
+interface Props<T> {
   icon?: React.ReactNode;
   title: string;
   fields: Field[];
   photoText?: string;
 
-  selected: Record<string, string>;
-  onSelect: (field: string, value: string) => void;
+  selected: StringFields<T>;
+  onSelect: (field: keyof StringFields<T>, value: string) => void;
 }
-
 
 const variantClasses: Record<OptionVariant, string> = {
   default: "border-gray-200 hover:bg-blue-50",
@@ -34,15 +36,14 @@ const variantClasses: Record<OptionVariant, string> = {
   danger: "border-red-500 bg-red-50 text-red-700",
 };
 
-
-export default function InspectionSection({
+export default function InspectionSection<T>({
   icon,
   title,
   fields,
   photoText,
   selected,
   onSelect,
-}: Props) {
+}: Props<T>) {
   return (
     <div className="border border-gray-200 rounded-xl p-6 py-10 my-8">
       <div className="flex items-center gap-2 mb-6">
@@ -60,14 +61,18 @@ export default function InspectionSection({
 
             <div className="flex gap-2 flex-wrap">
               {field.options.map((opt) => {
-                const isActive = selected[field.name] === opt.value;
+                const isActive =
+                  selected[field.name as keyof typeof selected] === opt.value;
+
                 const variant: OptionVariant = opt.variant ?? "default";
 
                 return (
                   <button
                     key={opt.value}
                     type="button"
-                    onClick={() => onSelect(field.name, opt.value)}
+                    onClick={() =>
+                      onSelect(field.name as keyof typeof selected, opt.value)
+                    }
                     className={`border-2 px-6 py-2 rounded-md cursor-pointer transition
                       ${
                         isActive

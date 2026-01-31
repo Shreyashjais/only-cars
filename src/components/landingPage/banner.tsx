@@ -3,6 +3,7 @@
 import { FaShieldAlt, FaSearch, FaArrowRight } from "react-icons/fa";
 import { MdDirectionsCar } from "react-icons/md";
 import { quickFilters } from "@/utils/constant";
+import Image from "next/image";
 
 function BuyCarCard() {
   return (
@@ -77,17 +78,23 @@ function HeroCards() {
   );
 }
 
-
 export default function HeroBanner() {
   return (
     <>
       <section
         className="relative w-full min-h-[40vh] lg:min-h-[80vh] bg-cover bg-center flex items-center"
-        style={{ backgroundImage: "url('/assets/banner.jpg')" }}
       >
+        <Image
+          src="/assets/banner.jpg"
+          alt="Buy or sell cars banner"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
         <div className="absolute inset-0 bg-black/30" />
         <div className="relative w-full max-w-7xl mx-auto px-6 lg:px-10">
-          <h1 className="text-white text-4xl lg:text-6xl font-bold leading-tight max-w-3xl">
+          <h1 className="text-white text-2xl md:text-4xl lg:text-6xl font-bold leading-tight max-w-3xl">
             Buy or Sell your next <br />
             car with <span className="text-[#0051AD]">confidence.</span>
           </h1>
@@ -102,13 +109,11 @@ export default function HeroBanner() {
             </span>
           </div>
 
-
           <div className="hidden lg:block mt-10">
             <HeroCards />
           </div>
         </div>
       </section>
-
 
       <div className="lg:hidden max-w-7xl mx-auto px-6 mt-8">
         <HeroCards />

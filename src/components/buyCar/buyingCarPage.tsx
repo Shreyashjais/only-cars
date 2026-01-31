@@ -1,17 +1,18 @@
 "use client";
 
 import { useState } from "react";
-import { type MenuProps } from "antd";
 import CustomInput from "../general/customInput";
 import GeneralButton from "../general/generalButton";
-import BuyCarCardsContainer from "./buyCarCardsContainer";
-import Filters from "./filterSection";
 import CustomDropdown from "../general/customDropdown";
 import { CiFilter } from "react-icons/ci";
 import Paginate from "../general/pagination";
 import { sortItems } from "@/utils/constant";
-import FiltersDrawer from "./filterDrawer";
 import { Brand } from "@/utils/interface";
+import dynamic from "next/dynamic";
+
+const FiltersDrawer = dynamic(() => import("./filterDrawer"));
+const Filters = dynamic(() => import("./filterSection"));
+const BuyCarCardsContainer = dynamic(() => import("./buyCarCardsContainer"));
 
 const handleSearch = () => {
   console.log("search button clicked");
@@ -28,7 +29,7 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
     console.log("page changed");
   };
 
-  const handleSortChange: MenuProps["onClick"] = ({ key }) => {
+  const handleSortChange = (key: string) => {
     const selected = sortItems.find((i) => i?.key === key);
     if (selected && "label" in selected) {
       setSortBy(selected.label as string);
@@ -66,13 +67,12 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
               onClick={() => setShowDrawer(true)}
               className="cursor-pointer xl:hidden flex"
             >
-              <CiFilter size={30}  className="text-gray-400"/>
+              <CiFilter size={30} className="text-gray-400" />
             </button>
             <div className="w-56 ml-auto">
               <CustomDropdown
                 label={sortBy}
                 items={sortItems}
-                placement="bottomRight"
                 onSelect={handleSortChange}
               />
             </div>
@@ -90,8 +90,11 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
           </div>
         </div>
       </div>
-        <FiltersDrawer brands={brands} open={showDrawer} onClose={() => setShowDrawer(false)} />
-    
+      <FiltersDrawer
+        brands={brands}
+        open={showDrawer}
+        onClose={() => setShowDrawer(false)}
+      />
     </div>
   );
 }

@@ -1,7 +1,8 @@
 import { carDetailData } from "@/utils/constant";
 import { CarDetail } from "@/utils/interface";
 import Breadcrumbs from "@/components/general/breadcrumbs";
-import SingleCarPage from "@/components/buyCar/singleCarPage";
+import dynamic from "next/dynamic";
+const SingleCarPage = dynamic( () => import("@/components/buyCar/singleCarPage"),);
 
 interface PageProps {
   params: {

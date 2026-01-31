@@ -347,7 +347,7 @@ async function Home() {
         cities: cityRes.data
     }, void 0, false, {
         fileName: "[project]/src/app/page.tsx",
-        lineNumber: 11,
+        lineNumber: 12,
         columnNumber: 5
     }, this);
 }

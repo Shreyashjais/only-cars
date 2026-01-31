@@ -1,22 +1,27 @@
 "use client";
-import FirstForm from "@/components/sellYourCar/firstForm";
-import FourthForm from "@/components/sellYourCar/fourthForm";
-import SecondForm from "@/components/sellYourCar/secondForm";
-import ThirdForm from "@/components/sellYourCar/thirdForm";
+
 import { message } from "antd";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { GoDotFill } from "react-icons/go";
-import FifthForm from "@/components/sellYourCar/fifthForm";
 import { progressBarData } from "@/utils/constant";
 import { Brand, City } from "@/utils/interface";
+import dynamic from "next/dynamic";
+import { useRouter, useSearchParams } from "next/navigation";
+const FirstForm = dynamic(() => import("@/components/sellYourCar/firstForm"));
+const SecondForm = dynamic(() => import("@/components/sellYourCar/secondForm"));
+const ThirdForm = dynamic(() => import("@/components/sellYourCar/thirdForm"));
+const FourthForm = dynamic(() => import("@/components/sellYourCar/fourthForm"));
+const FifthForm = dynamic(() => import("@/components/sellYourCar/fifthForm"));
 
 interface Props {
-    brands: Brand[];
-    cities: City[];
-  }
+  brands: Brand[];
+  cities: City[];
+}
 
 function SellCarClient({ brands, cities }: Props) {
-  const [currentStep, setCurrentStep] = useState(1);
+  const router = useRouter();
+  const searchParams = useSearchParams();
+
   const formSections = [
     <FirstForm key="1" brands={brands} cities={cities} />,
     <SecondForm key="2" />,
@@ -24,6 +29,11 @@ function SellCarClient({ brands, cities }: Props) {
     <FourthForm key="4" />,
     <FifthForm key="5" />,
   ];
+
+  const currentStep = Math.min(
+    Math.max(Number(searchParams.get("step")) || 1, 1),
+    formSections.length
+  );
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -42,37 +52,47 @@ function SellCarClient({ brands, cities }: Props) {
     }
   };
 
+  const goToStep = (step: number) => {
+    router.replace(`?step=${step}`, { scroll: false });
+  };
+
   const handleNext = () => {
-    if (isStepValid()) {
-      if (currentStep < formSections.length) setCurrentStep((prev) => prev + 1);
-    } else {
+    if (!isStepValid()) {
       message.error("Please fill all the fields");
+      return;
+    }
+
+    if (currentStep < formSections.length) {
+      goToStep(currentStep + 1);
     }
   };
-
   const handleBack = () => {
-    if (currentStep > 1) setCurrentStep((prev) => prev - 1);
+    if (currentStep > 1) {
+      goToStep(currentStep - 1);
+    }
   };
-
-
 
   return (
     <div className=" flex flex-col items-center justify-center">
       <div className="flex w-full pt-12 md:pt-20 pb-6 lg:pb-10 flex-col items-center justify-center bg-linear-to-r from-[#F2F8FF] to-[#DCEBFF]">
         <div className="flex gap-3 text-center">
-          <h1 className="text-[#1F232E] text-md lg:text-5xl font-semibold">
+          <h1 className="text-[#1F232E] text-md md:text-2xl lg:text-5xl font-semibold">
             Sell Your Car in
           </h1>
-          <h1 className="text-[#0051AD] text-md lg:text-5xl font-semibold">
+          <h1 className="text-[#0051AD] text-md md:text-2xl lg:text-5xl font-semibold">
             5 Easy Steps
           </h1>
         </div>
 
         <div className="flex gap-1  md:gap-2 text-sm md:text-lg my-4  text-[#626C84] items-center justify-between">
           <div className="text-center">Get instant valuation</div>
-          <div><GoDotFill /></div>
+          <div>
+            <GoDotFill />
+          </div>
           <div className="text-center">Free home inspection</div>
-          <div><GoDotFill /></div>
+          <div>
+            <GoDotFill />
+          </div>
           <div className="text-center">Best price guaranteed</div>
         </div>
 
@@ -87,20 +107,19 @@ function SellCarClient({ brands, cities }: Props) {
           </div>
           <div className="flex w-full justify-between items-center ">
             {progressBarData.map((item) => (
-            <button
-            key={item.key}
-            onClick={() => setCurrentStep(item.key)}
-            className={`text-sm lg:text-md mt-2 cursor-pointer transition-colors duration-300
+              <button
+                key={item.key}
+                onClick={() => goToStep(item.key)}
+                className={`text-sm lg:text-md mt-2 cursor-pointer transition-colors duration-300
               ${
                 item.key <= currentStep
                   ? "text-[#545A5A] font-medium"
                   : "text-[#626C84]"
               }
             `}
-          >
-            {item.label}
-          </button>
-          
+              >
+                {item.label}
+              </button>
             ))}
           </div>
         </div>
@@ -110,7 +129,6 @@ function SellCarClient({ brands, cities }: Props) {
         {formSections[currentStep - 1]}
 
         <div className="w-full mt-8">
-
           <div className="flex gap-3  w-full">
             {currentStep > 1 && (
               <button
