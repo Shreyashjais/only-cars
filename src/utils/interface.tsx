@@ -149,3 +149,15 @@ export interface CarDetail {
 
   inspectionReport: InspectionReport;
 }
+
+
+export interface CarPriceInfo {
+  title: string;
+  location: string;
+  price: CarPrice;
+  actions: {
+    bookTestDrive: boolean;
+  };
+  highlights: string[];
+}
+

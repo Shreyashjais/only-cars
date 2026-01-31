@@ -1,5 +1,5 @@
 import LandingPage from "@/components/landingPage/landingPage";
-import { serverFetch } from "@/lib/serverFetch";
+import { serverFetch } from "@/lib/server-fetch";
 import { ApiResponse, Brand, City } from "@/utils/interface";
 
 

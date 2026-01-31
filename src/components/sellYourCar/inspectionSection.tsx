@@ -24,7 +24,6 @@ interface Props<T> {
   title: string;
   fields: Field[];
   photoText?: string;
-
   selected: StringFields<T>;
   onSelect: (field: keyof StringFields<T>, value: string) => void;
 }

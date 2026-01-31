@@ -1,4 +1,4 @@
-import { serverFetch } from "@/lib/serverFetch";
+import { serverFetch } from "@/lib/server-fetch";
 import { ApiResponse, Brand } from "@/utils/interface";
 import dynamic from "next/dynamic";
 const BuyingCarPage = dynamic(
