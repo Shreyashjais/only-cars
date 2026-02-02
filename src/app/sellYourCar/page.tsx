@@ -1,5 +1,4 @@
-
-import { serverFetch } from "@/lib/server-fetch";
+import {  ssrGet } from "@/lib/server-fetch";
 import { ApiResponse, Brand, City } from "@/utils/interface";
 import dynamic from "next/dynamic";
 const SellCarClient = dynamic(
@@ -8,8 +7,8 @@ const SellCarClient = dynamic(
 
 
 export default async function Page() {
-  const brandRes = await serverFetch<ApiResponse<Brand[]>>("/brands");
-  const cityRes = await serverFetch<ApiResponse<City[]>>("/cities");
+  const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
+  const cityRes = await ssrGet<ApiResponse<City[]>>("/cities");
 
   return (
     <SellCarClient

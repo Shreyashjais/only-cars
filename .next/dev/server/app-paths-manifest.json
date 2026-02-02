@@ -1,3 +1,6 @@
 {
-  "/page": "app/page.js"
+  "/buyCars/page": "app/buyCars/page.js",
+  "/howItWorks/page": "app/howItWorks/page.js",
+  "/page": "app/page.js",
+  "/sellYourCar/page": "app/sellYourCar/page.js"
 }

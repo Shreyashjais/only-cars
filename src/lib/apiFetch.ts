@@ -27,11 +27,13 @@ api.interceptors.request.use((config) => {
   if (!hasHydrated) return config;
 
   if (user?.token) {
-    config.headers?.set("Authorization", `Bearer ${user.token}`);
+    config.headers = config.headers ?? {};
+    config.headers.Authorization = `Bearer ${user.token}`;
   }
 
   return config;
 });
+
 
 
 api.interceptors.response.use(

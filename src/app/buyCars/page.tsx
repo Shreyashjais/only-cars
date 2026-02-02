@@ -1,11 +1,11 @@
-import { serverFetch } from "@/lib/server-fetch";
+import { ssrGet } from "@/lib/server-fetch";
 import { ApiResponse, Brand } from "@/utils/interface";
 import dynamic from "next/dynamic";
 const BuyingCarPage = dynamic(
   () => import("@/components/buyCar/buyingCarPage")
 );
 
-const brandRes = await serverFetch<ApiResponse<Brand[]>>("/brands");
+const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
 
 function Page() {
   return (
