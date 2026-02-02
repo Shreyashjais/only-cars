@@ -1,18 +1,13 @@
 import { ssrGet } from "@/lib/server-fetch";
 import { ApiResponse, Brand } from "@/utils/interface";
-import dynamic from "next/dynamic";
-const BuyingCarPage = dynamic(
-  () => import("@/components/buyCar/buyingCarPage")
+import dynamicImport from "next/dynamic";
+
+const BuyingCarPage = dynamicImport(
+  () => import("@/components/buyCar/buyingCarPage"),
 );
 
-const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
+export default async function Page() {
+  const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
 
-function Page() {
-  return (
-    <div>
-      <BuyingCarPage brands={brandRes.data} />
-    </div>
-  );
+  return <BuyingCarPage brands={brandRes.data} />;
 }
-
-export default Page;
