@@ -1,23 +1,35 @@
-import { IoMdCheckmarkCircleOutline } from 'react-icons/io'
-import InspectionSection from './inspectionSection'
-import { exteriorSection, interiorSection, mechanicalSection } from '@/utils/constant'
-import { useState } from "react";
-
-type SectionState = Record<string, string>;
+import { IoMdCheckmarkCircleOutline } from "react-icons/io";
+import InspectionSection from "./inspectionSection";
+import {
+  exteriorSection,
+  interiorSection,
+  mechanicalSection,
+} from "@/utils/constant";
+import { useCarInspectionStore } from "@/store/carInspectionStore";
+import { useShallow } from "zustand/shallow";
 
 function ThirdForm() {
-  const [exterior, setExterior] = useState<SectionState>({});
-  const [interior, setInterior] = useState<SectionState>({});
-  const [mechanical, setMechanical] = useState<SectionState>({});
-
-  const updateSection = (
-    setter: React.Dispatch<React.SetStateAction<SectionState>>
-  ) => (field: string, value: string) =>
-    setter((prev) => ({ ...prev, [field]: value }));
+  const {
+    exteriorCondition,
+    interiorCondition,
+    mechanicalCondition,
+    updateExteriorCondition,
+    updateInteriorCondition,
+    updateMechanicalCondition,
+  } = useCarInspectionStore(
+    useShallow((state) => ({
+      exteriorCondition: state.exteriorCondition,
+      interiorCondition: state.interiorCondition,
+      mechanicalCondition: state.mechanicalCondition,
+      updateExteriorCondition: state.updateExteriorCondition,
+      updateInteriorCondition: state.updateInteriorCondition,
+      updateMechanicalCondition: state.updateMechanicalCondition,
+    }))
+  );
 
   return (
-    <div className=''>
-      <div className="flex items-center gap-4 ">
+    <div>
+      <div className="flex items-center gap-4 mb-6">
         <div className="text-white bg-[#0051AD] p-3 rounded-full">
           <IoMdCheckmarkCircleOutline size={25} />
         </div>
@@ -31,22 +43,24 @@ function ThirdForm() {
         </div>
       </div>
 
-      <InspectionSection 
+      <InspectionSection
         {...exteriorSection}
-        selected={exterior}
-        onSelect={updateSection(setExterior)}
+        selected={exteriorCondition}
+        onSelect={(field, value) => updateExteriorCondition({ [field]: value })}
       />
 
-      <InspectionSection 
+      <InspectionSection
         {...interiorSection}
-        selected={interior}
-        onSelect={updateSection(setInterior)}
+        selected={interiorCondition}
+        onSelect={(field, value) => updateInteriorCondition({ [field]: value })}
       />
 
-      <InspectionSection 
+      <InspectionSection
         {...mechanicalSection}
-        selected={mechanical}
-        onSelect={updateSection(setMechanical)}
+        selected={mechanicalCondition}
+        onSelect={(field, value) =>
+          updateMechanicalCondition({ [field]: value })
+        }
       />
     </div>
   );

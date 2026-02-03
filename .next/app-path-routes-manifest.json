@@ -1,8 +1,13 @@
 {
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
+  "/buyCars/[slug]/page": "/buyCars/[slug]",
   "/buyCars/page": "/buyCars",
   "/favicon.ico/route": "/favicon.ico",
+  "/howItWorks/page": "/howItWorks",
+  "/login/page": "/login",
   "/page": "/",
-  "/sellYourCar/page": "/sellYourCar"
+  "/sellYourCar/page": "/sellYourCar",
+  "/signUp/page": "/signUp",
+  "/wishlist/page": "/wishlist"
 }

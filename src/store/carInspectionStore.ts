@@ -31,8 +31,6 @@ type CarInspectionState = {
   mechanicalCondition: MechanicalCondition;
   rcDocumentLink: string;
   insurancePolicyLink: string;
-
-
   inspectionMethod: string;
 
 
@@ -86,7 +84,7 @@ const initialState = {
   rcDocumentLink: "",
   insurancePolicyLink: "",
 
-  inspectionMethod: "",
+  inspectionMethod: "home",
 };
 
 export const useCarInspectionStore = create<CarInspectionState>()(

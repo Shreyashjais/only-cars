@@ -1,11 +1,11 @@
 "use client";
 
 import { filterData } from "@/utils/constant";
-import { FilterKey } from "@/utils/interface";
+import { Brand, FilterKey } from "@/utils/interface";
 import React, { useState } from "react";
 import { TiTick } from "react-icons/ti";
 
-const Filters = () => {
+const Filters = ({ brands }: { brands: Brand[] }) => {
   const [brand, setBrand] = useState("");
   const [fuelType, setFuelType] = useState("");
   const [transmission, setTransmission] = useState("");
@@ -59,6 +59,33 @@ const Filters = () => {
           </div>
         </div>
 
+        <div className="mt-4">
+          <p className="font-medium">Brand</p>
+
+          <div className="flex flex-col gap-2 mt-2">
+            {brands.map((b) => (
+              <div key={b.id} className="flex items-center gap-2 group">
+                <input
+                  id={`brand-${b.id}`}
+                  type="radio"
+                  name="brand"
+                  checked={brand === b.name}
+                  onChange={() => setBrand(b.name)}
+                  className="w-3 h-3 cursor-pointer accent-[#0051AD]"
+                />
+
+                <label
+                  htmlFor={`brand-${b.id}`}
+                  className="font-medium cursor-pointer text-[#495560]
+        group-hover:text-[#0051AD]"
+                >
+                  {b.name}
+                </label>
+              </div>
+            ))}
+          </div>
+        </div>
+
         {filterData.map((section) => (
           <div key={section.key} className="mt-4">
             <p className="font-medium">{section.title}</p>
@@ -100,7 +127,7 @@ const Filters = () => {
             className={`
       h-5 w-5 rounded-full border flex items-center text-sm justify-center px-2
       transition-all duration-300
-      ${certified ? "bg-blue-600 border-blue-600" : "border-gray-400"}
+      ${certified ? "bg-[#0051AD] border-[#0051AD]" : "border-gray-400"}
     `}
           >
             {certified && (

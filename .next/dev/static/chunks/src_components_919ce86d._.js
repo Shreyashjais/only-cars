@@ -19,13 +19,14 @@ var _s = __turbopack_context__.k.signature();
 function CarMediaSection({ images }) {
     _s();
     const [activeTab, setActiveTab] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("photos");
-    const visibleImages = images.slice(0, 5);
-    const extraCount = images.length - visibleImages.length;
+    const [showAll, setShowAll] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const visibleImages = showAll ? images : images.slice(0, 5);
+    const extraCount = images.length - 5;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "space-y-4 w-full  max-w-8xl",
+        className: "space-y-4 w-full max-w-8xl",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex gap-6 border-b border-gray-300 max-w-6xl ",
+                className: "flex gap-6 border-b border-gray-300 max-w-6xl",
                 children: [
                     {
                         key: "photos",
@@ -41,40 +42,40 @@ function CarMediaSection({ images }) {
                     }
                 ].map((tab)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                         onClick: ()=>setActiveTab(tab.key),
-                        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])("pb-3 text-sm font-medium cursor-pointer", activeTab === tab.key ? "text-blue-600 border-b-2  border-blue-600" : "text-gray-500 hover:text-gray-700"),
+                        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])("pb-3 text-sm font-medium cursor-pointer", activeTab === tab.key ? "text-blue-600 border-b-2 border-blue-600" : "text-gray-500 hover:text-gray-700"),
                         children: tab.label
                     }, tab.key, false, {
                         fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                        lineNumber: 26,
+                        lineNumber: 29,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 20,
+                lineNumber: 23,
                 columnNumber: 7
             }, this),
             activeTab === "photos" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-8xl w-full  gap-3 flex",
+                className: "flex gap-3 flex-wrap",
                 children: [
                     visibleImages.map((img, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])("relative w-[90px] h-[72px] rounded-lg overflow-hidden cursor-pointer"),
+                            className: "relative w-[90px] h-[72px] rounded-lg overflow-hidden cursor-pointer",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 src: img,
                                 alt: `car-${index}`,
-                                loading: "lazy",
                                 fill: true,
                                 className: "object-cover"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                                lineNumber: 50,
+                                lineNumber: 51,
                                 columnNumber: 15
                             }, this)
                         }, index, false, {
                             fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                            lineNumber: 44,
+                            lineNumber: 47,
                             columnNumber: 13
                         }, this)),
-                    extraCount > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    !showAll && extraCount > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        onClick: ()=>setShowAll(true),
                         className: "h-[72px] w-[90px] rounded-lg bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-200",
                         children: [
                             "+",
@@ -85,11 +86,20 @@ function CarMediaSection({ images }) {
                         fileName: "[project]/src/components/buyCar/carMedia.tsx",
                         lineNumber: 61,
                         columnNumber: 13
+                    }, this),
+                    showAll && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        onClick: ()=>setShowAll(false),
+                        className: "h-[72px] w-[90px] rounded-lg bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-200",
+                        children: "Show less"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/buyCar/carMedia.tsx",
+                        lineNumber: 70,
+                        columnNumber: 13
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 42,
+                lineNumber: 45,
                 columnNumber: 9
             }, this),
             activeTab === "view360" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -97,7 +107,7 @@ function CarMediaSection({ images }) {
                 children: "360° View coming soon"
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 69,
+                lineNumber: 81,
                 columnNumber: 9
             }, this),
             activeTab === "video" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -105,17 +115,17 @@ function CarMediaSection({ images }) {
                 children: "Video coming soon"
             }, void 0, false, {
                 fileName: "[project]/src/components/buyCar/carMedia.tsx",
-                lineNumber: 75,
+                lineNumber: 87,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/buyCar/carMedia.tsx",
-        lineNumber: 19,
+        lineNumber: 21,
         columnNumber: 5
     }, this);
 }
-_s(CarMediaSection, "rm0mXRWrz8xsxn+4FMkmqnIYG6Q=");
+_s(CarMediaSection, "2l8aZb5mhcmGZaUpjq1H3qt5EFg=");
 _c = CarMediaSection;
 var _c;
 __turbopack_context__.k.register(_c, "CarMediaSection");

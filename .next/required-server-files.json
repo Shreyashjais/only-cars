@@ -99,7 +99,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/Users/rajnish/onlycar/onlycars",
+    "outputFileTracingRoot": "/home/user/Personal/carsonlyy",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -289,11 +289,11 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
     "turbopack": {
-      "root": "/Users/rajnish/onlycar/onlycars"
+      "root": "/home/user/Personal/carsonlyy"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "/Users/rajnish/onlycar/onlycars",
+  "appDir": "/home/user/Personal/carsonlyy",
   "relativeAppDir": "",
   "files": [
     ".next/routes-manifest.json",

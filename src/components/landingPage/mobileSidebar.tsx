@@ -4,8 +4,7 @@ import Link from "next/link";
 import { Drawer } from "antd";
 import { FaCarSide } from "react-icons/fa";
 import { HiUserCircle } from "react-icons/hi2";
-import { IoCloseOutline } from "react-icons/io5";
-
+import { IoCloseOutline, IoHeartOutline } from "react-icons/io5";
 import LocationPill from "../location/locationButton";
 import { menuLinks } from "@/utils/constant";
 import GeneralButton from "../general/generalButton";
@@ -101,6 +100,17 @@ export default function MobileSidebar({
             </button>
           </Link>
         ))}
+        <Link href="/wishlist">
+          <button
+            onClick={onClose}
+            className={`${linkClassForMobile(
+              "/wishlist"
+            )} flex items-center gap-3`}
+          >
+            <IoHeartOutline size={22} />
+            <span>Wishlist</span>
+          </button>
+        </Link>
         {!user && (
           <div className="flex flex-col gap-4 text-center mb-4 absolute bottom-4 w-full">
             <div className="text-gray-700 text-sm">
@@ -108,14 +118,21 @@ export default function MobileSidebar({
               <span className="font-semibold text-gray-900">perfect car</span>
             </div>
 
-            <GeneralButton onClick={onClose}>Login</GeneralButton>
-
-            <button
-              onClick={onClose}
-              className="w-full px-8 py-3 cursor-pointer border border-[#0051AD] text-[#0051AD] rounded-lg font-semibold transition-all duration-200 hover:bg-blue-50 active:scale-95 tracking-wide"
-            >
-              Sign Up
-            </button>
+            <Link href="/login" className="w-full">
+              {" "}
+              <GeneralButton className="w-full" onClick={onClose}>
+                Login
+              </GeneralButton>
+            </Link>
+            <Link href="/signUp">
+              {" "}
+              <button
+                onClick={onClose}
+                className="w-full px-8 lg:h-12 h-10 cursor-pointer border border-[#0051AD] text-[#0051AD] rounded-lg font-semibold transition-all duration-200 active:scale-95 tracking-wide"
+              >
+                Sign Up
+              </button>
+            </Link>
           </div>
         )}
 
@@ -125,7 +142,7 @@ export default function MobileSidebar({
               logout();
               onClose();
             }}
-            className="px-8 py-3 border-2 absolute w-full bottom-4 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide"
+            className="px-8 lg:h-12 h-10 border-2 absolute w-full bottom-4 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide"
           >
             Logout
           </button>

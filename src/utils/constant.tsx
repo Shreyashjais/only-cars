@@ -1,8 +1,8 @@
 import { CiSearch } from "react-icons/ci";
 import { GoShieldCheck } from "react-icons/go";
 import { LuHandshake } from "react-icons/lu";
-import { FaArrowTrendUp, FaFacebookF, FaInstagram, FaLocationDot, FaTwitter, FaYoutube } from "react-icons/fa6";
-import { FaBolt, FaCamera, FaCertificate, FaCog, FaCogs, FaMapMarkerAlt, FaSmile, FaTags, FaUserCog, FaUserTie } from "react-icons/fa";
+import { FaArrowRotateLeft, FaArrowTrendUp, FaFacebookF, FaFaceLaugh, FaInstagram, FaLocationDot, FaTwitter, FaYoutube } from "react-icons/fa6";
+import { FaBolt, FaCamera, FaCog, FaCogs, FaMapMarkerAlt, FaTags, FaUserCog, FaUserTie } from "react-icons/fa";
 import { FaRupeeSign } from "react-icons/fa";
 import { FaCarSide } from "react-icons/fa";
 import { FaChair } from "react-icons/fa6";
@@ -10,11 +10,13 @@ import { FaTools } from "react-icons/fa";
 import { FaHome, FaStore } from "react-icons/fa";
 import { GiCarDoor, GiCarSeat, GiCarWheel, GiReceiveMoney } from "react-icons/gi";
 import { MdEmail, MdOutlineWorkOutline, MdPhone } from "react-icons/md";
-import { FilterSection } from "./interface";
+import { CarDetail, FilterSection } from "./interface";
 import { ReactNode } from "react";
-import { IoDocumentTextOutline, IoFlameOutline, IoPersonOutline, IoSettingsOutline, IoShieldCheckmarkOutline, IoSpeedometerOutline } from "react-icons/io5";
+import { IoCarSportOutline, IoDocumentTextOutline, IoFlameOutline, IoPersonOutline, IoSettingsOutline, IoShieldCheckmarkOutline, IoShieldHalfOutline, IoSpeedometerOutline } from "react-icons/io5";
+import { LiaCertificateSolid } from "react-icons/lia";
+import { PiCertificateFill } from "react-icons/pi";
 
-
+//How it works
 export const forBuyers = [
   {
     icon: <CiSearch size={22} />,
@@ -78,6 +80,8 @@ export const forSellers = [
   },
 ];
 
+
+// Featured Cars on landing page
 export const featuredTabs = [
   { key: "latest", label: "All Cars" },
   { key: "under5Lakh", label: "Under ₹5L" },
@@ -187,6 +191,7 @@ export const carData = [
   },
 ];
 
+//Feedback on landing page
 export const feedBackData= [
   {
     "name": "Aarav Mehta",
@@ -246,6 +251,7 @@ export const feedBackData= [
   }
 ]
 
+//Sell your car page
 export const progressBarData= [
   {
     "key": 1,
@@ -333,8 +339,8 @@ export const mechanicalSection = {
     {name:"engineStatus",
       label: "Engine Status",
       options: [
-        { label: "Normal", value: "normal" },
-        { label: "Check Engine On", value: "check-engine" },
+        { label: "Normal", value: "normal",  },
+        { label: "Check Engine On", value: "check-engine",  variant: "warning" },
       ],
     },
     {name:"serviceHistory",
@@ -373,6 +379,7 @@ export const inspectionPoints = [
   { icon: <FaBolt size={20} className="text-[#0051AD]" />, label: "Electronics" },
 ];
 
+//Used Cars data
 export const carCardData= [
   {
     "id": "1",
@@ -536,128 +543,7 @@ export const carCardData= [
   }
 ]
 
-
-export const carDetailData = {
-  id: "swift-2021-vxi",
-  slug: "hyundai-creta-2022-delhi",
-
-
-  title: "2021 Maruti Suzuki Swift VXI",
-  location: "Bengaluru, Karnataka",
-
-  price: {
-    amount: 650000,
-    display: "₹ 6.50 Lakh",
-    negotiable: true,
-    emiStartsAt: "₹12,500/month",
-    reserveAmount: 5000,
-  },
-
-  actions: {
-    reserve: true,
-    bookTestDrive: true,
-  },
-
-  highlights: [
-    "6 Months Warranty",
-    "7-Day Return",
-    "Assured Buyback",
-  ],
-
-  gallery: {
-   
-    images: [
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-      "/assets/car.jpeg",
-    ],
-   
-  },
-
-  overview: {
-    description:
-      "This 2021 Maruti Suzuki Swift VXI is a well-maintained, single-owner vehicle perfect for city driving and weekend getaways. It boasts excellent fuel efficiency, a peppy engine, and a surprisingly spacious interior. All services have been completed at authorized centers, and the car comes with a comprehensive inspection report for your peace of mind.",
-  },
-
-  specs: [
-    {
-      label: "1st Owner",
-      value: "Carefully driven",
-      icon: "owner",
-    },
-    {
-      
-      label: "24,150 kms",
-      icon: "kms",
-      value: "Genuine mileage",
-    },
-    {
-      
-      label: "Petrol",
-      value: "23.2 kmpl",
-      icon: "fuel",
-    },
-    {
-      
-      value: "KA-05 Registration",
-      label: "Reg. Year 2021",
-      icon: "registration",
-    },
-    {
-      label: " Comprehensive Insurance",
-      value: "Valid until Aug 2025",
-      icon: "insurance",
-    },
-    {
-      value: "Transmission",
-      label: "Manual",
-      icon: "gear",
-    },
-  ],
-
-  inspectionReport: {
-    score: 8.5,
-    grade: "Excellent",
-    summary:
-      "Inspected on 150+ checkpoints by our certified technicians.",
-
-    certifiedBy: "OnlyCars Certified",
-
-    sections: [
-      {
-        title: "Engine",
-        status: "No issues found",
-        statusType: "good",
-      },
-      {
-        title: "Tires",
-        status: "80% tread left",
-        statusType: "good",
-      },
-      {
-        title: "Transmission",
-        status: "Smooth shifting",
-        statusType: "good",
-      },
-      {
-        title: "Exterior",
-        status: "Minor scratches",
-        statusType: "warning",
-      },
-    ],
-
-    downloadableReport: true,
-  },
-};
-
-// Footer data
+//Footer data
 
 export const menuLinks = [
   {
@@ -784,12 +670,12 @@ export const BY_BODY = [
 
 export const statsData = [
   {
-    icon: <FaCarSide size={32} className="text-orange-500" />,
+    icon: <IoCarSportOutline  size={32} className="text-orange-500" />,
     count: "1724",
     label: "Projects Completed",
   },
   {
-    icon: <FaSmile size={32} className="text-orange-500" />,
+    icon: <FaFaceLaugh size={32} className="text-orange-500" />,
     count: "3685",
     label: "Satisfied Customers",
   },
@@ -799,7 +685,7 @@ export const statsData = [
     label: "Experts Reviews",
   },
   {
-    icon: <FaCertificate size={32} className="text-orange-500" />,
+    icon: <PiCertificateFill  size={32} className="text-orange-500" />,
     count: "7",
     label: "Certification Hold",
   },
@@ -816,11 +702,11 @@ export   const sortItems = [
 ];
 
 export const filterData: FilterSection[] = [
-  {
-    key: "brand",
-    title: "Brand",
-    options: ["Maruti Suzuki", "Hyundai", "Honda", "Tata", "Mahindra"],
-  },
+  // {
+  //   key: "brand",
+  //   title: "Brand",
+  //   options: ["Maruti Suzuki", "Hyundai", "Honda", "Tata", "Mahindra"],
+  // },
   {
     key: "fuelType",
     title: "Fuel Type",
@@ -840,7 +726,6 @@ export const filterData: FilterSection[] = [
 
 //Single car
 
-
 export const specIcons: Record<string, ReactNode> = {
   owner: <IoPersonOutline />,
   kms: <IoSpeedometerOutline />,
@@ -856,4 +741,196 @@ export const sectionIcons: Record<string, ReactNode> = {
   Transmission: <IoSettingsOutline />,
   Exterior: <FaCarSide />,
 };
+
+export const carDetailData:CarDetail = {
+  id: "swift-2021-vxi",
+  slug: "hyundai-creta-2022-delhi",
+
+
+  title: "2021 Maruti Suzuki Swift VXI",
+  location: "Bengaluru, Karnataka",
+
+  price: {
+    amount: 650000,
+    display: "₹ 6.50 Lakh",
+    negotiable: true,
+    emiStartsAt: "₹12,500/month",
+    reserveAmount: 5000,
+  },
+
+  actions: {
+    reserve: true,
+    bookTestDrive: true,
+  },
+
+  highlights: [
+    "6 Months Warranty",
+    "7-Day Return",
+    "Assured Buyback",
+  ],
+
+  gallery: {
+ 
+      media: [
+        {
+          type: "image",
+          src: "/assets/car.jpeg",
+        },
+        {
+          type: "image",
+          src: "/assets/car.jpeg",
+        },
+        {
+          type: "image",
+          src: "/assets/banner.jpg",
+        },
+        {
+          type: "image",
+          src: "/assets/car.jpeg",
+        },
+        {
+          type: "image",
+          src: "/assets/banner.jpg",
+        },
+        {
+          type: "image",
+          src: "/assets/banner.jpg",
+        },
+        {
+          type: "image",
+          src: "/assets/car.jpeg",
+        },
+        {
+          type: "image",
+          src: "/assets/banner.jpg",
+        },
+        {
+          type: "video",
+          src: "/assets/video1.mp4",
+          poster: "/assets/banner.jpg",
+        },
+        {
+          type: "video",
+          src: "/assets/video2.mp4",
+          poster: "/assets/banner.jpg",
+        },
+        {
+          type: "video",
+          src: "/assets/video1.mp4",
+          poster: "/assets/car.jpeg",
+        },
+        {
+          type: "video",
+          src: "/assets/video2.mp4",
+          poster: "/assets/car.jpeg",
+        },
+        {
+          type: "video",
+          src: "/assets/video1.mp4",
+          poster: "/assets/banner.jpg",
+        },
+        {
+          type: "video",
+          src: "/assets/video2.mp4",
+          poster: "/assets/car.jpeg",
+        },
+        {
+          type: "video",
+          src: "/assets/video1.mp4",
+          poster: "/assets/banner.jpg",
+        },
+        {
+          type: "video",
+          src: "/assets/video2.mp4",
+          poster: "/assets/car.jpeg",
+        },
+        {
+          type: "360",
+          src: "/assets/video2.mp4",
+          poster: "/assets/banner.jpg",
+        },
+      ],
+    },
+
+  overview: {
+    description:
+      "This 2021 Maruti Suzuki Swift VXI is a well-maintained, single-owner vehicle perfect for city driving and weekend getaways. It boasts excellent fuel efficiency, a peppy engine, and a surprisingly spacious interior. All services have been completed at authorized centers, and the car comes with a comprehensive inspection report for your peace of mind.",
+  },
+
+  specs: [
+    {
+      label: "1st Owner",
+      value: "Carefully driven",
+      icon: "owner",
+    },
+    {
+      
+      label: "24,150 kms",
+      icon: "kms",
+      value: "Genuine mileage",
+    },
+    {
+      
+      label: "Petrol",
+      value: "23.2 kmpl",
+      icon: "fuel",
+    },
+    {
+      
+      value: "KA-05 Registration",
+      label: "Reg. Year 2021",
+      icon: "registration",
+    },
+    {
+      label: " Comprehensive Insurance",
+      value: "Valid until Aug 2025",
+      icon: "insurance",
+    },
+    {
+      value: "Transmission",
+      label: "Manual",
+      icon: "gear",
+    },
+  ],
+
+  inspectionReport: {
+    score: 8.5,
+    grade: "Excellent",
+    summary:
+      "Inspected on 150+ checkpoints by our certified technicians.",
+
+    certifiedBy: "OnlyCars Certified",
+
+    sections: [
+      {
+        title: "Engine",
+        status: "No issues found",
+        statusType: "good",
+      },
+      {
+        title: "Tires",
+        status: "80% tread left",
+        statusType: "good",
+      },
+      {
+        title: "Transmission",
+        status: "Smooth shifting",
+        statusType: "good",
+      },
+      {
+        title: "Exterior",
+        status: "Minor scratches",
+        statusType: "warning",
+      },
+    ],
+
+    downloadableReport: true,
+  },
+};
+
+export const highlightsConfig = [
+  { icon: IoShieldHalfOutline },
+  { icon: FaArrowRotateLeft },
+  { icon: LiaCertificateSolid },
+];
 

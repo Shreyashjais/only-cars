@@ -1,54 +1,80 @@
 "use client";
 
-import { Dropdown, Space } from "antd";
-import { DownOutlined } from "@ant-design/icons";
-import type { MenuProps, DropdownProps } from "antd";
-import React from "react";
+import { useEffect, useRef, useState } from "react";
+import { FaChevronDown } from "react-icons/fa";
 
-interface CustomDropdownProps {
-  items: MenuProps["items"];
-  label: string | React.ReactNode;
-  placement?: DropdownProps["placement"];
-  trigger?: DropdownProps["trigger"];
-  overlayClassName?: string;
-  onSelect?: MenuProps["onClick"]; 
-}
-
-const CustomDropdown: React.FC<CustomDropdownProps> = ({
-  items,
-  label,
-  placement = "bottomLeft",
-  trigger = ["click"],
-  overlayClassName,
-  onSelect,
-}) => {
-  return (
-    <Dropdown
-      menu={{
-        items,
-        onClick: onSelect, 
-      }}
-      placement={placement}
-      trigger={trigger}
-      overlayClassName={overlayClassName}
-      className="w-full"
-    >
-      <button
-        type="button"
-        className="w-full rounded-xl border-2 border-gray-300 px-3 py-2 h-12 text-left
-        outline-none transition-all duration-200 bg-white cursor-pointer
-        text-sm md:text-base
-        focus:border-[#0051AD] hover:border-[#0051AD]"
-      >
-        <Space className="flex justify-between w-full">
-          <span className="text-sm md:text-base text-gray-700">
-            {label}
-          </span>
-          <DownOutlined className="text-xs md:text-sm" />
-        </Space>
-      </button>
-    </Dropdown>
-  );
+type Item = {
+  key: string;
+  label: string;
 };
 
-export default CustomDropdown;
+interface CustomDropdownProps {
+  items: Item[];
+  label: string | number;
+  onSelect?: (key: string) => void;
+}
+
+export default function CustomDropdown({
+  items,
+  label,
+  onSelect,
+}: CustomDropdownProps) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  return (
+    <div ref={ref} className="relative w-full">
+
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        className="w-full h-10 lg:h-12 px-3 rounded-xl border border-gray-300
+        bg-white text-left flex items-center justify-between
+        hover:border-[#0051AD] focus:border-[#0051AD]
+        transition outline-none"
+      >
+        <span className="text-sm md:text-base text-gray-700 truncate">
+          {label}
+        </span>
+        <FaChevronDown
+          className={`text-xs md:text-sm text-gray-400 transition-transform ${
+            open ? "rotate-180" : ""
+          }`}
+        />
+      </button>
+      {open && (
+        <div
+          className="absolute z-50 mt-2 w-full max-h-64 overflow-auto
+          rounded-xl border border-gray-200 bg-white shadow-lg"
+        >
+          {items.map((item) => (
+            <button
+              key={item.key}
+              type="button"
+              onClick={() => {
+                onSelect?.(item.key);
+                setOpen(false);
+              }}
+              className="w-full px-4 py-2 text-left text-sm
+              hover:bg-[#F5F9FF] transition"
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

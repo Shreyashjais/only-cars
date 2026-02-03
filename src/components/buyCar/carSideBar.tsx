@@ -1,8 +1,8 @@
-import { CarPrice } from "@/utils/interface";
+import { CarPriceInfo } from "@/utils/interface";
 import CarPriceCard from "./carPriceCard";
 
 type Props = {
-  car: CarPrice;
+  car: CarPriceInfo;
 };
 
 export default function CarSidebar({ car }: Props) {

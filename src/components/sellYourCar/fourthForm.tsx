@@ -1,11 +1,16 @@
 import { inspectionModes, inspectionPoints } from "@/utils/constant";
-import { useState } from "react";
 import { FaLock } from "react-icons/fa";
 import { IoMdCheckmarkCircleOutline } from "react-icons/io";
+import { useCarInspectionStore } from "@/store/carInspectionStore";
 
 
 function FourthForm() {
-  const [selected, setSelected] = useState("home");
+  const inspectionMethod = useCarInspectionStore(
+    (state) => state.inspectionMethod
+  );
+
+  const setField = useCarInspectionStore((state) => state.setField);
+ 
   return (
     <div className="">
       <div className="flex items-center gap-4">
@@ -21,26 +26,26 @@ function FourthForm() {
           </div>
         </div>
       </div>
-      <div className="grid md:grid-cols-2 gap-10">
+      <div className="grid lg:grid-cols-2 gap-10">
         <div className="flex flex-col gap-3">
           <div className="my-4 mt-10 text-[#1F2937] text-lg">Car Documents</div>
           <div className="bg-[#FFFFFF] py-10 flex flex-col justify-center items-center border-2 border-gray-300 border-dashed rounded-2xl">
            
-            <div className="font-semibold my-2">Upload Registration Certificate (RC)</div>
-            <div className="text-sm text-gray-400 mb-2">
+            <div className="font-semibold my-4 text-center">Upload Registration Certificate (RC)</div>
+            <div className="text-sm text-gray-400 mb-4 mx-2 text-center">
             Drag & drop or click to upload. Supports JPG, PNG, PDF
             </div>
-            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg border cursor-pointer  border-gray-200 active:scale-90 transition-all duration-200">
+            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg  cursor-pointer   active:scale-90 transition-all duration-200">
               Choose File
             </button>
           </div>
           <div className="bg-[#FFFFFF] py-10 mt-4 flex flex-col justify-center items-center border-2 border-gray-300 border-dashed rounded-2xl">
            
-            <div className="font-semibold my-2">Upload Car Insurance Policy</div>
-            <div className="text-sm text-gray-400 mb-2">
+            <div className="font-semibold my-4 text-center">Upload Car Insurance Policy</div>
+            <div className="text-sm text-gray-400 mb-4 mx-2 text-center">
             Drag & drop or click to upload. Supports JPG, PNG, PDF.
             </div>
-            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg border cursor-pointer  border-gray-200 active:scale-90 transition-all duration-200">
+            <button className="bg-[#F3F4F6] py-2 px-4 rounded-lg  cursor-pointer   active:scale-90 transition-all duration-200">
               Choose Files
             </button>
           </div>
@@ -50,12 +55,12 @@ function FourthForm() {
         <div className="flex flex-col gap-3">
         <div className="my-4 mt-10 text-[#1F2937] text-lg">Choose Your Free Inspection Method</div>
         {inspectionModes.map((item) => {
-        const isActive = selected === item.id;
+        const isActive = inspectionMethod === item.id;
 
         return (
           <div
             key={item.id}
-            onClick={() => setSelected(item.id)}
+            onClick={() => setField("inspectionMethod", item.id)}
             className={`flex cursor-pointer mb-2 justify-between items-center p-4 border-2 rounded-xl transition 
               ${isActive ? "border-[#0051AD] bg-[#F5F9FF]" : "border-gray-200 bg-white"}
             `}
@@ -67,15 +72,13 @@ function FourthForm() {
                 <div className="text-sm text-gray-500">{item.subtitle}</div>
               </div>
             </div>
-
-         
             <div
-              className={`w-5 h-5 rounded-full border flex items-center justify-center 
+              className={` rounded-full border flex items-center justify-center 
                 ${isActive ? "border-[#0051AD]" : "border-gray-300"}
               `}
             >
               {isActive && (
-                <div className="w-3 h-3 rounded-full bg-[#0051AD]" />
+                <div className="w-3 h-3 m-1 rounded-full bg-[#0051AD]" />
               )}
             </div>
           </div>

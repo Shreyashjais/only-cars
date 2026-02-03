@@ -37,6 +37,8 @@ __turbopack_context__.s([
     ()=>forBuyers,
     "forSellers",
     ()=>forSellers,
+    "highlightsConfig",
+    ()=>highlightsConfig,
     "inspectionModes",
     ()=>inspectionModes,
     "inspectionPoints",
@@ -75,6 +77,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$ico
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/gi/index.mjs [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/md/index.mjs [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/io5/index.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$lia$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/lia/index.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/pi/index.mjs [app-ssr] (ecmascript)");
+;
+;
 ;
 ;
 ;
@@ -95,7 +101,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 20,
+            lineNumber: 22,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -107,7 +113,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 27,
+            lineNumber: 29,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -119,7 +125,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 34,
+            lineNumber: 36,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -131,7 +137,7 @@ const forBuyers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 41,
+            lineNumber: 43,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#105F7A",
@@ -145,7 +151,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 52,
+            lineNumber: 54,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -157,7 +163,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 59,
+            lineNumber: 61,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -169,7 +175,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 66,
+            lineNumber: 68,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -181,7 +187,7 @@ const forSellers = [
             size: 22
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 73,
+            lineNumber: 75,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         color: "#FF6333",
@@ -405,7 +411,7 @@ const exteriorSection = {
         className: "text-[#1E40AF] "
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 283,
+        lineNumber: 289,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Exterior",
@@ -455,7 +461,7 @@ const interiorSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 307,
+        lineNumber: 313,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Interior",
@@ -501,7 +507,7 @@ const mechanicalSection = {
         className: "text-[#1E40AF]"
     }, void 0, false, {
         fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 330,
+        lineNumber: 336,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0)),
     title: "Mechanical",
@@ -516,7 +522,8 @@ const mechanicalSection = {
                 },
                 {
                     label: "Check Engine On",
-                    value: "check-engine"
+                    value: "check-engine",
+                    variant: "warning"
                 }
             ]
         },
@@ -546,7 +553,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 357,
+            lineNumber: 363,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     },
@@ -559,7 +566,7 @@ const inspectionModes = [
             size: 24
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 363,
+            lineNumber: 369,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0))
     }
@@ -571,7 +578,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 368,
+            lineNumber: 374,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Engine"
@@ -582,7 +589,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 369,
+            lineNumber: 375,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Transmission"
@@ -593,7 +600,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 370,
+            lineNumber: 376,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Exterior Body"
@@ -604,7 +611,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 371,
+            lineNumber: 377,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Interior"
@@ -615,7 +622,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 372,
+            lineNumber: 378,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Tires & Brakes"
@@ -626,7 +633,7 @@ const inspectionPoints = [
             className: "text-[#0051AD]"
         }, void 0, false, {
             fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 373,
+            lineNumber: 379,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
         label: "Electronics"
@@ -794,6 +801,339 @@ const carCardData = [
         "slug": "hyundai-creta-2022-delhi"
     }
 ];
+const menuLinks = [
+    {
+        label: "Buy Car",
+        href: "/buyCars",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"]
+    },
+    {
+        label: "Sell Car",
+        href: "/sellYourCar",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GiReceiveMoney"]
+    },
+    {
+        label: "How It Works",
+        href: "/howItWorks",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MdOutlineWorkOutline"]
+    }
+];
+const footerLinks = [
+    {
+        title: "Quick Links",
+        links: [
+            "Buy Cars",
+            "Sell Car",
+            "Inspection",
+            "Finance",
+            "About Us"
+        ]
+    },
+    {
+        title: "Support",
+        links: [
+            "Help Center",
+            "Contact Us",
+            "FAQs",
+            "Track Order",
+            "Returns Policy"
+        ]
+    },
+    {
+        title: "Legal",
+        links: [
+            "Privacy Policy",
+            "Terms of Service",
+            "Refund Policy",
+            "Cookie Policy",
+            "Disclaimer"
+        ]
+    }
+];
+const socialIcons = [
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaFacebookF"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 594,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        url: "#"
+    },
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaTwitter"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 595,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        url: "#"
+    },
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaInstagram"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 596,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        url: "#"
+    },
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaYoutube"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 597,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        url: "#"
+    }
+];
+const contactInfo = [
+    {
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MdPhone"],
+        text: "1800-XXX-XXXX (Toll Free)"
+    },
+    {
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MdEmail"],
+        text: "support@onlycars.com"
+    },
+    {
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaLocationDot"],
+        text: "15+ Cities across India"
+    }
+];
+const quickFilters = [
+    "SUVs",
+    "Under ₹5L",
+    "Automatic"
+];
+const tabs = [
+    {
+        name: "VIEW ALL"
+    },
+    {
+        name: "BY CITY",
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaMapMarkerAlt"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 628,
+            columnNumber: 28
+        }, ("TURBOPACK compile-time value", void 0))
+    },
+    {
+        name: "BY BRAND",
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaTags"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 629,
+            columnNumber: 29
+        }, ("TURBOPACK compile-time value", void 0))
+    },
+    {
+        name: "BY PRICE",
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 630,
+            columnNumber: 29
+        }, ("TURBOPACK compile-time value", void 0))
+    },
+    {
+        name: "BY BODY",
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GiCarDoor"], {}, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 631,
+            columnNumber: 28
+        }, ("TURBOPACK compile-time value", void 0))
+    }
+];
+const VIEW_ALL = [
+    "UNDER 1 LAKH",
+    "₹1 TO ₹2 LAKHS",
+    "₹3 TO ₹4 LAKHS",
+    "₹4 TO ₹5 LAKHS",
+    "₹6 TO ₹8 LAKHS",
+    "₹8 TO ₹12 LAKHS",
+    "₹12 TO ₹20 LAKHS",
+    "20 LAKHS AND ABOVE"
+];
+const BY_PRICE = [
+    "UNDER 1 LAKH",
+    "₹1 TO ₹2 LAKHS",
+    "₹3 TO ₹4 LAKHS",
+    "₹4 TO ₹5 LAKHS",
+    "₹6 TO ₹8 LAKHS",
+    "₹8 TO ₹12 LAKHS",
+    "₹12 TO ₹20 LAKHS",
+    "20 LAKHS AND ABOVE"
+];
+const BY_BODY = [
+    "Hatchback",
+    "Sedan",
+    "SUV",
+    "MUV",
+    "Luxury",
+    "Convertible",
+    "Coupe",
+    "Pickup"
+];
+const statsData = [
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoCarSportOutline"], {
+            size: 32,
+            className: "text-orange-500"
+        }, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 673,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        count: "1724",
+        label: "Projects Completed"
+    },
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaFaceLaugh"], {
+            size: 32,
+            className: "text-orange-500"
+        }, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 678,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        count: "3685",
+        label: "Satisfied Customers"
+    },
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaUserTie"], {
+            size: 32,
+            className: "text-orange-500"
+        }, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 683,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        count: "295+",
+        label: "Experts Reviews"
+    },
+    {
+        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$pi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PiCertificateFill"], {
+            size: 32,
+            className: "text-orange-500"
+        }, void 0, false, {
+            fileName: "[project]/src/utils/constant.tsx",
+            lineNumber: 688,
+            columnNumber: 11
+        }, ("TURBOPACK compile-time value", void 0)),
+        count: "7",
+        label: "Certification Hold"
+    }
+];
+const sortItems = [
+    {
+        key: "recommended",
+        label: "Recommended"
+    },
+    {
+        key: "latest",
+        label: "Latest Listings"
+    },
+    {
+        key: "price_low_high",
+        label: "Price: Low to High"
+    },
+    {
+        key: "price_high_low",
+        label: "Price: High to Low"
+    },
+    {
+        key: "year_new_old",
+        label: "Year: New to Old"
+    },
+    {
+        key: "mileage_low_high",
+        label: "Mileage: Low to High"
+    }
+];
+const filterData = [
+    // {
+    //   key: "brand",
+    //   title: "Brand",
+    //   options: ["Maruti Suzuki", "Hyundai", "Honda", "Tata", "Mahindra"],
+    // },
+    {
+        key: "fuelType",
+        title: "Fuel Type",
+        options: [
+            "Petrol",
+            "Diesel",
+            "CNG",
+            "Electric"
+        ]
+    },
+    {
+        key: "transmission",
+        title: "Transmission",
+        options: [
+            "Manual",
+            "Automatic"
+        ]
+    },
+    {
+        key: "owner",
+        title: "Owner",
+        options: [
+            "1st Owner",
+            "2nd Owner",
+            "3+ Owners"
+        ]
+    }
+];
+const specIcons = {
+    owner: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoPersonOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 732,
+        columnNumber: 10
+    }, ("TURBOPACK compile-time value", void 0)),
+    kms: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 733,
+        columnNumber: 8
+    }, ("TURBOPACK compile-time value", void 0)),
+    fuel: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoFlameOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 734,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0)),
+    registration: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoDocumentTextOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 735,
+        columnNumber: 17
+    }, ("TURBOPACK compile-time value", void 0)),
+    insurance: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoShieldCheckmarkOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 736,
+        columnNumber: 14
+    }, ("TURBOPACK compile-time value", void 0)),
+    gear: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 737,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0))
+};
+const sectionIcons = {
+    Engine: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCog"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 741,
+        columnNumber: 11
+    }, ("TURBOPACK compile-time value", void 0)),
+    Tires: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 742,
+        columnNumber: 10
+    }, ("TURBOPACK compile-time value", void 0)),
+    Transmission: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 743,
+        columnNumber: 17
+    }, ("TURBOPACK compile-time value", void 0)),
+    Exterior: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
+        fileName: "[project]/src/utils/constant.tsx",
+        lineNumber: 744,
+        columnNumber: 13
+    }, ("TURBOPACK compile-time value", void 0))
+};
 const carDetailData = {
     id: "swift-2021-vxi",
     slug: "hyundai-creta-2022-delhi",
@@ -816,17 +1156,84 @@ const carDetailData = {
         "Assured Buyback"
     ],
     gallery: {
-        images: [
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg",
-            "/assets/car.jpeg"
+        media: [
+            {
+                type: "image",
+                src: "/assets/car.jpeg"
+            },
+            {
+                type: "image",
+                src: "/assets/car.jpeg"
+            },
+            {
+                type: "image",
+                src: "/assets/banner.jpg"
+            },
+            {
+                type: "image",
+                src: "/assets/car.jpeg"
+            },
+            {
+                type: "image",
+                src: "/assets/banner.jpg"
+            },
+            {
+                type: "image",
+                src: "/assets/banner.jpg"
+            },
+            {
+                type: "image",
+                src: "/assets/car.jpeg"
+            },
+            {
+                type: "image",
+                src: "/assets/banner.jpg"
+            },
+            {
+                type: "video",
+                src: "/assets/video1.mp4",
+                poster: "/assets/banner.jpg"
+            },
+            {
+                type: "video",
+                src: "/assets/video2.mp4",
+                poster: "/assets/banner.jpg"
+            },
+            {
+                type: "video",
+                src: "/assets/video1.mp4",
+                poster: "/assets/car.jpeg"
+            },
+            {
+                type: "video",
+                src: "/assets/video2.mp4",
+                poster: "/assets/car.jpeg"
+            },
+            {
+                type: "video",
+                src: "/assets/video1.mp4",
+                poster: "/assets/banner.jpg"
+            },
+            {
+                type: "video",
+                src: "/assets/video2.mp4",
+                poster: "/assets/car.jpeg"
+            },
+            {
+                type: "video",
+                src: "/assets/video1.mp4",
+                poster: "/assets/banner.jpg"
+            },
+            {
+                type: "video",
+                src: "/assets/video2.mp4",
+                poster: "/assets/car.jpeg"
+            },
+            {
+                type: "360",
+                src: "/assets/video2.mp4",
+                poster: "/assets/banner.jpg"
+            }
         ]
     },
     overview: {
@@ -894,345 +1301,17 @@ const carDetailData = {
         downloadableReport: true
     }
 };
-const menuLinks = [
+const highlightsConfig = [
     {
-        label: "Buy Car",
-        href: "/buyCars",
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"]
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoShieldHalfOutline"]
     },
     {
-        label: "Sell Car",
-        href: "/sellYourCar",
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GiReceiveMoney"]
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaArrowRotateLeft"]
     },
     {
-        label: "How It Works",
-        href: "/howItWorks",
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MdOutlineWorkOutline"]
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$lia$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["LiaCertificateSolid"]
     }
 ];
-const footerLinks = [
-    {
-        title: "Quick Links",
-        links: [
-            "Buy Cars",
-            "Sell Car",
-            "Inspection",
-            "Finance",
-            "About Us"
-        ]
-    },
-    {
-        title: "Support",
-        links: [
-            "Help Center",
-            "Contact Us",
-            "FAQs",
-            "Track Order",
-            "Returns Policy"
-        ]
-    },
-    {
-        title: "Legal",
-        links: [
-            "Privacy Policy",
-            "Terms of Service",
-            "Refund Policy",
-            "Cookie Policy",
-            "Disclaimer"
-        ]
-    }
-];
-const socialIcons = [
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaFacebookF"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 708,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        url: "#"
-    },
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaTwitter"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 709,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        url: "#"
-    },
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaInstagram"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 710,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        url: "#"
-    },
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaYoutube"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 711,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        url: "#"
-    }
-];
-const contactInfo = [
-    {
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MdPhone"],
-        text: "1800-XXX-XXXX (Toll Free)"
-    },
-    {
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$md$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MdEmail"],
-        text: "support@onlycars.com"
-    },
-    {
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaLocationDot"],
-        text: "15+ Cities across India"
-    }
-];
-const quickFilters = [
-    "SUVs",
-    "Under ₹5L",
-    "Automatic"
-];
-const tabs = [
-    {
-        name: "VIEW ALL"
-    },
-    {
-        name: "BY CITY",
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaMapMarkerAlt"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 742,
-            columnNumber: 28
-        }, ("TURBOPACK compile-time value", void 0))
-    },
-    {
-        name: "BY BRAND",
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaTags"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 743,
-            columnNumber: 29
-        }, ("TURBOPACK compile-time value", void 0))
-    },
-    {
-        name: "BY PRICE",
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 744,
-            columnNumber: 29
-        }, ("TURBOPACK compile-time value", void 0))
-    },
-    {
-        name: "BY BODY",
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$gi$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GiCarDoor"], {}, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 745,
-            columnNumber: 28
-        }, ("TURBOPACK compile-time value", void 0))
-    }
-];
-const VIEW_ALL = [
-    "UNDER 1 LAKH",
-    "₹1 TO ₹2 LAKHS",
-    "₹3 TO ₹4 LAKHS",
-    "₹4 TO ₹5 LAKHS",
-    "₹6 TO ₹8 LAKHS",
-    "₹8 TO ₹12 LAKHS",
-    "₹12 TO ₹20 LAKHS",
-    "20 LAKHS AND ABOVE"
-];
-const BY_PRICE = [
-    "UNDER 1 LAKH",
-    "₹1 TO ₹2 LAKHS",
-    "₹3 TO ₹4 LAKHS",
-    "₹4 TO ₹5 LAKHS",
-    "₹6 TO ₹8 LAKHS",
-    "₹8 TO ₹12 LAKHS",
-    "₹12 TO ₹20 LAKHS",
-    "20 LAKHS AND ABOVE"
-];
-const BY_BODY = [
-    "Hatchback",
-    "Sedan",
-    "SUV",
-    "MUV",
-    "Luxury",
-    "Convertible",
-    "Coupe",
-    "Pickup"
-];
-const statsData = [
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"], {
-            size: 32,
-            className: "text-orange-500"
-        }, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 787,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        count: "1724",
-        label: "Projects Completed"
-    },
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaSmile"], {
-            size: 32,
-            className: "text-orange-500"
-        }, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 792,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        count: "3685",
-        label: "Satisfied Customers"
-    },
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaUserTie"], {
-            size: 32,
-            className: "text-orange-500"
-        }, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 797,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        count: "295+",
-        label: "Experts Reviews"
-    },
-    {
-        icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCertificate"], {
-            size: 32,
-            className: "text-orange-500"
-        }, void 0, false, {
-            fileName: "[project]/src/utils/constant.tsx",
-            lineNumber: 802,
-            columnNumber: 11
-        }, ("TURBOPACK compile-time value", void 0)),
-        count: "7",
-        label: "Certification Hold"
-    }
-];
-const sortItems = [
-    {
-        key: "recommended",
-        label: "Recommended"
-    },
-    {
-        key: "latest",
-        label: "Latest Listings"
-    },
-    {
-        key: "price_low_high",
-        label: "Price: Low to High"
-    },
-    {
-        key: "price_high_low",
-        label: "Price: High to Low"
-    },
-    {
-        key: "year_new_old",
-        label: "Year: New to Old"
-    },
-    {
-        key: "mileage_low_high",
-        label: "Mileage: Low to High"
-    }
-];
-const filterData = [
-    {
-        key: "brand",
-        title: "Brand",
-        options: [
-            "Maruti Suzuki",
-            "Hyundai",
-            "Honda",
-            "Tata",
-            "Mahindra"
-        ]
-    },
-    {
-        key: "fuelType",
-        title: "Fuel Type",
-        options: [
-            "Petrol",
-            "Diesel",
-            "CNG",
-            "Electric"
-        ]
-    },
-    {
-        key: "transmission",
-        title: "Transmission",
-        options: [
-            "Manual",
-            "Automatic"
-        ]
-    },
-    {
-        key: "owner",
-        title: "Owner",
-        options: [
-            "1st Owner",
-            "2nd Owner",
-            "3+ Owners"
-        ]
-    }
-];
-const specIcons = {
-    owner: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoPersonOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 845,
-        columnNumber: 10
-    }, ("TURBOPACK compile-time value", void 0)),
-    kms: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 846,
-        columnNumber: 8
-    }, ("TURBOPACK compile-time value", void 0)),
-    fuel: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoFlameOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 847,
-        columnNumber: 9
-    }, ("TURBOPACK compile-time value", void 0)),
-    registration: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoDocumentTextOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 848,
-        columnNumber: 17
-    }, ("TURBOPACK compile-time value", void 0)),
-    insurance: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoShieldCheckmarkOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 849,
-        columnNumber: 14
-    }, ("TURBOPACK compile-time value", void 0)),
-    gear: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 850,
-        columnNumber: 9
-    }, ("TURBOPACK compile-time value", void 0))
-};
-const sectionIcons = {
-    Engine: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCog"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 854,
-        columnNumber: 11
-    }, ("TURBOPACK compile-time value", void 0)),
-    Tires: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSpeedometerOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 855,
-        columnNumber: 10
-    }, ("TURBOPACK compile-time value", void 0)),
-    Transmission: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$io5$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["IoSettingsOutline"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 856,
-        columnNumber: 17
-    }, ("TURBOPACK compile-time value", void 0)),
-    Exterior: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaCarSide"], {}, void 0, false, {
-        fileName: "[project]/src/utils/constant.tsx",
-        lineNumber: 857,
-        columnNumber: 13
-    }, ("TURBOPACK compile-time value", void 0))
-};
 }),
 "[project]/src/components/landingPage/footer.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -1614,7 +1693,7 @@ function GeneralButton({ children, className = "", ...props }) {
         text-white 
         font-semibold 
         px-4 
-        h-11
+        h-10 lg:h-12
         rounded-lg 
         transition 
         active:scale-95
@@ -1725,12 +1804,12 @@ function MobileSidebar({ open, onClose, pathname }) {
                                     className: "text-white text-xl"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                    lineNumber: 53,
+                                    lineNumber: 52,
                                     columnNumber: 17
                                 }, void 0)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                lineNumber: 52,
+                                lineNumber: 51,
                                 columnNumber: 15
                             }, void 0),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1741,7 +1820,7 @@ function MobileSidebar({ open, onClose, pathname }) {
                                         children: "Only"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                        lineNumber: 56,
+                                        lineNumber: 55,
                                         columnNumber: 17
                                     }, void 0),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1749,24 +1828,24 @@ function MobileSidebar({ open, onClose, pathname }) {
                                         children: "Cars"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                        lineNumber: 57,
+                                        lineNumber: 56,
                                         columnNumber: 17
                                     }, void 0)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                lineNumber: 55,
+                                lineNumber: 54,
                                 columnNumber: 15
                             }, void 0)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                        lineNumber: 48,
+                        lineNumber: 47,
                         columnNumber: 13
                     }, void 0)
                 }, void 0, false, {
                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                    lineNumber: 47,
+                    lineNumber: 46,
                     columnNumber: 11
                 }, void 0),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1776,18 +1855,18 @@ function MobileSidebar({ open, onClose, pathname }) {
                         onClick: onClose
                     }, void 0, false, {
                         fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                        lineNumber: 63,
+                        lineNumber: 62,
                         columnNumber: 13
                     }, void 0)
                 }, void 0, false, {
                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                    lineNumber: 62,
+                    lineNumber: 61,
                     columnNumber: 11
                 }, void 0)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-            lineNumber: 46,
+            lineNumber: 45,
             columnNumber: 9
         }, void 0),
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1804,7 +1883,7 @@ function MobileSidebar({ open, onClose, pathname }) {
                                     size: 45
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                    lineNumber: 75,
+                                    lineNumber: 74,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1815,7 +1894,7 @@ function MobileSidebar({ open, onClose, pathname }) {
                                             children: user.name
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                            lineNumber: 78,
+                                            lineNumber: 77,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1823,37 +1902,37 @@ function MobileSidebar({ open, onClose, pathname }) {
                                             children: "View your profile"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                            lineNumber: 81,
+                                            lineNumber: 80,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                    lineNumber: 77,
+                                    lineNumber: 76,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                            lineNumber: 74,
+                            lineNumber: 73,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "w-fit ml-3",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$location$2f$locationButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                                 fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                lineNumber: 88,
+                                lineNumber: 87,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                            lineNumber: 87,
+                            lineNumber: 86,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                    lineNumber: 73,
+                    lineNumber: 72,
                     columnNumber: 11
                 }, this),
                 __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$constant$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["menuLinks"].map(({ label, href, icon: Icon })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -1866,25 +1945,25 @@ function MobileSidebar({ open, onClose, pathname }) {
                                     size: 22
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                    lineNumber: 99,
+                                    lineNumber: 98,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: label
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                    lineNumber: 100,
+                                    lineNumber: 99,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                            lineNumber: 95,
+                            lineNumber: 94,
                             columnNumber: 13
                         }, this)
                     }, href, false, {
                         fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                        lineNumber: 94,
+                        lineNumber: 93,
                         columnNumber: 11
                     }, this)),
                 !user && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1900,36 +1979,58 @@ function MobileSidebar({ open, onClose, pathname }) {
                                     children: "perfect car"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                                    lineNumber: 108,
+                                    lineNumber: 107,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                            lineNumber: 106,
+                            lineNumber: 105,
                             columnNumber: 13
                         }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$generalButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                            onClick: onClose,
-                            children: "Login"
-                        }, void 0, false, {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                            href: "/login",
+                            className: "w-full",
+                            children: [
+                                " ",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$generalButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                    className: "w-full",
+                                    onClick: onClose,
+                                    children: "Login"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
+                                    lineNumber: 112,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                            lineNumber: 111,
+                            lineNumber: 110,
                             columnNumber: 13
                         }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                            onClick: onClose,
-                            className: "w-full px-8 py-3 cursor-pointer border border-[#0051AD] text-[#0051AD] rounded-lg font-semibold transition-all duration-200 hover:bg-blue-50 active:scale-95 tracking-wide",
-                            children: "Sign Up"
-                        }, void 0, false, {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                            href: "/signUp",
+                            children: [
+                                " ",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                    onClick: onClose,
+                                    className: "w-full px-8 lg:h-12 h-10 cursor-pointer border border-[#0051AD] text-[#0051AD] rounded-lg font-semibold transition-all duration-200 active:scale-95 tracking-wide",
+                                    children: "Sign Up"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
+                                    lineNumber: 116,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
                             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                            lineNumber: 113,
+                            lineNumber: 114,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                    lineNumber: 105,
+                    lineNumber: 104,
                     columnNumber: 11
                 }, this),
                 user && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1937,22 +2038,22 @@ function MobileSidebar({ open, onClose, pathname }) {
                         logout();
                         onClose();
                     },
-                    className: "px-8 py-3 border-2 absolute w-full bottom-4 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide",
+                    className: "px-8 lg:h-12 h-10 border-2 absolute w-full bottom-4 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide",
                     children: "Logout"
                 }, void 0, false, {
                     fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-                    lineNumber: 123,
+                    lineNumber: 127,
                     columnNumber: 11
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-            lineNumber: 71,
+            lineNumber: 70,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/landingPage/mobileSidebar.tsx",
-        lineNumber: 40,
+        lineNumber: 39,
         columnNumber: 5
     }, this);
 }
@@ -2006,7 +2107,7 @@ function Navbar() {
         className: "sticky top-0 z-50 bg-white shadow-sm",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto px-4 xl:px-0 flex items-center justify-between h-20",
+                className: "max-w-7xl mx-auto px-4 xl:px-2 flex items-center justify-between h-20",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "flex items-center gap-6",
@@ -2102,7 +2203,8 @@ function Navbar() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "hidden xl:flex items-center gap-5 text-gray-700",
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                href: "/wishlist",
                                 className: "group cursor-pointer",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa6$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaRegHeart"], {
@@ -2134,19 +2236,33 @@ function Navbar() {
                             }, this),
                             !user && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                 children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$generalButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                        children: "Login"
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "/login",
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$general$2f$generalButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                            children: "Login"
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/landingPage/navbar.tsx",
+                                            lineNumber: 77,
+                                            columnNumber: 34
+                                        }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/navbar.tsx",
                                         lineNumber: 77,
-                                        columnNumber: 15
+                                        columnNumber: 14
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        className: "px-3 py-2  border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide",
-                                        children: "Sign Up"
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "/signUp",
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            className: "px-3 py-2  border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide",
+                                            children: "Sign Up"
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/landingPage/navbar.tsx",
+                                            lineNumber: 79,
+                                            columnNumber: 17
+                                        }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/navbar.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 78,
                                         columnNumber: 15
                                     }, this)
                                 ]
@@ -2157,7 +2273,7 @@ function Navbar() {
                                         className: "cursor-pointer text-xl hover:text-[#0284c7] transition"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/navbar.tsx",
-                                        lineNumber: 90,
+                                        lineNumber: 91,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2165,7 +2281,7 @@ function Navbar() {
                                         children: user.name
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/landingPage/navbar.tsx",
-                                        lineNumber: 91,
+                                        lineNumber: 92,
                                         columnNumber: 15
                                     }, this)
                                 ]
@@ -2181,12 +2297,12 @@ function Navbar() {
                         onClick: ()=>setMenuOpen(true),
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FaBars"], {}, void 0, false, {
                             fileName: "[project]/src/components/landingPage/navbar.tsx",
-                            lineNumber: 100,
+                            lineNumber: 101,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/landingPage/navbar.tsx",
-                        lineNumber: 96,
+                        lineNumber: 97,
                         columnNumber: 9
                     }, this)
                 ]
@@ -2201,7 +2317,7 @@ function Navbar() {
                 pathname: pathname
             }, void 0, false, {
                 fileName: "[project]/src/components/landingPage/navbar.tsx",
-                lineNumber: 104,
+                lineNumber: 105,
                 columnNumber: 7
             }, this)
         ]

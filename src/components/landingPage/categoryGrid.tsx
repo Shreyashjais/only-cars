@@ -20,7 +20,7 @@ export default function PopularUsedCars({ brands, cities }: Props) {
   };
 
   return (
-    <section className="w-full  mt-16 py-10 px-6 lg:px-14">
+    <section className="w-full mt-4 lg:mt-10 py-4 lg:py-10 px-6 lg:px-14 ">
       <h2 className="text-center text-3xl font-bold text-[#1A1A1A] tracking-wide">
         POPULAR USED CARS
       </h2>

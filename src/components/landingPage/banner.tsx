@@ -3,6 +3,7 @@
 import { FaShieldAlt, FaSearch, FaArrowRight } from "react-icons/fa";
 import { MdDirectionsCar } from "react-icons/md";
 import { quickFilters } from "@/utils/constant";
+import Image from "next/image";
 
 function BuyCarCard() {
   return (
@@ -20,7 +21,7 @@ function BuyCarCard() {
         <input
           type="text"
           placeholder="Search by brand or model..."
-          className="w-full border rounded-lg py-3 pl-12 pr-4 border-gray-300 bg-gray-50 outline-none"
+          className="w-full border rounded-lg py-2 lg:py-3 pl-10 lg:pl-12 pr-4 border-gray-300 bg-gray-50 outline-none text-sm lg:text-md"
         />
         <FaSearch className="absolute top-1/2 -translate-y-1/2 left-4 text-gray-500" />
       </div>
@@ -41,8 +42,8 @@ function BuyCarCard() {
 
 function SellCarCard() {
   return (
-    <div className="w-full lg:w-1/2 p-8 bg-[#0A1C3A] text-white relative rounded-xl">
-      <div className="absolute top-5 right-5 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md">
+    <div className="w-full lg:w-1/2 p-4 lg:p-8 bg-[#0A1C3A] text-white relative rounded-xl">
+      <div className="absolute top-4 right-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md">
         BEST PRICE
       </div>
 
@@ -77,22 +78,25 @@ function HeroCards() {
   );
 }
 
-
 export default function HeroBanner() {
   return (
     <>
-  
       <section
         className="relative w-full min-h-[40vh] lg:min-h-[80vh] bg-cover bg-center flex items-center"
-        style={{ backgroundImage: "url('/assets/banner.jpg')" }}
       >
-      
+        <Image
+          src="/assets/banner.jpg"
+          alt="Buy or sell cars banner"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
         <div className="absolute inset-0 bg-black/30" />
-
         <div className="relative w-full max-w-7xl mx-auto px-6 lg:px-10">
-          <h1 className="text-white text-4xl lg:text-6xl font-bold leading-tight max-w-3xl">
+          <h1 className="text-white text-2xl md:text-4xl lg:text-6xl font-bold leading-tight max-w-3xl">
             Buy or Sell your next <br />
-            car with <span className="text-[#0C67FF]">confidence.</span>
+            car with <span className="text-[#0051AD]">confidence.</span>
           </h1>
 
           <div className="flex items-center gap-5 mt-5 text-white font-medium text-sm">
@@ -105,13 +109,11 @@ export default function HeroBanner() {
             </span>
           </div>
 
-
           <div className="hidden lg:block mt-10">
             <HeroCards />
           </div>
         </div>
       </section>
-
 
       <div className="lg:hidden max-w-7xl mx-auto px-6 mt-8">
         <HeroCards />

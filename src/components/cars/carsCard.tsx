@@ -83,10 +83,8 @@ const CarCard: React.FC<CarCardProps> = ({
         {location}
       </div>
 
-     
       <div className="border-t border-gray-200 my-3 mx-3"></div>
 
-     
       <div className="px-4 pb-4 flex justify-between items-center">
         <p className="text-xl font-bold text-[#21282c]">{price}</p>
        <Link href={`/buyCars/${slug}`}>

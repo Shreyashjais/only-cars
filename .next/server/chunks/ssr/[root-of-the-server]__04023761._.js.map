@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../src/app/signUp/page.tsx"],"sourcesContent":["import React from 'react'\n\nfunction Page() {\n  return (\n    <div>SignUp page</div>\n  )\n}\n\nexport default Page"],"names":[],"mappings":"sWAEA,SAAS,EACP,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,UAAI,eAET"}

@@ -1,8 +1,13 @@
 {
   "/_global-error/page": "app/_global-error/page.js",
   "/_not-found/page": "app/_not-found/page.js",
+  "/buyCars/[slug]/page": "app/buyCars/[slug]/page.js",
   "/buyCars/page": "app/buyCars/page.js",
   "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/howItWorks/page": "app/howItWorks/page.js",
+  "/login/page": "app/login/page.js",
   "/page": "app/page.js",
-  "/sellYourCar/page": "app/sellYourCar/page.js"
+  "/sellYourCar/page": "app/sellYourCar/page.js",
+  "/signUp/page": "app/signUp/page.js",
+  "/wishlist/page": "app/wishlist/page.js"
 }

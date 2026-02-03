@@ -19,7 +19,16 @@
     "afterFiles": [],
     "fallback": []
   },
-  "dynamicRoutes": [],
+  "dynamicRoutes": [
+    {
+      "page": "/buyCars/[slug]",
+      "regex": "^/buyCars/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/buyCars/(?<nxtPslug>[^/]+?)(?:/)?$"
+    }
+  ],
   "staticRoutes": [
     {
       "page": "/",
@@ -52,10 +61,34 @@
       "namedRegex": "^/favicon\\.ico(?:/)?$"
     },
     {
+      "page": "/howItWorks",
+      "regex": "^/howItWorks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/howItWorks(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
       "page": "/sellYourCar",
       "regex": "^/sellYourCar(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/sellYourCar(?:/)?$"
+    },
+    {
+      "page": "/signUp",
+      "regex": "^/signUp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/signUp(?:/)?$"
+    },
+    {
+      "page": "/wishlist",
+      "regex": "^/wishlist(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/wishlist(?:/)?$"
     }
   ],
   "dataRoutes": [],

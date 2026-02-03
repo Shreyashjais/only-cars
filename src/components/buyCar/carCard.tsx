@@ -83,7 +83,7 @@ function CarCard({ car }: Props) {
         <div className="flex flex-col sm:flex-row gap-3 mt-auto pt-4">
           <Link href={`/buyCars/${car.slug}`} className="w-full sm:w-1/2">
             <button
-              className="w-full border-2 border-gray-200 rounded-lg py-2
+              className="w-full h-10 lg:h-12  border-2 border-gray-200 rounded-lg py-2
               text-gray-700 transition-all hover:bg-gray-100 duration-200 active:scale-95 cursor-pointer"
             >
               Enquire
@@ -91,7 +91,7 @@ function CarCard({ car }: Props) {
           </Link>
 
           <GeneralButton
-            className="w-full sm:w-1/2 h-10"
+            className="w-full sm:w-1/2 "
             onClick={handleReserve}
           >
             Reserve

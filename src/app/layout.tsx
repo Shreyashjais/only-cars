@@ -1,9 +1,10 @@
+export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/landingPage/footer";
-import TopLoader from "@/components/general/topLoader";
 import Navbar from "@/components/landingPage/navbar";
+import TopLoader from "@/components/general/topLoader";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -36,8 +37,8 @@ export default function RootLayout({
           flex flex-col
         `}
       >
-        <TopLoader/>
-        <Navbar/>
+        <TopLoader />
+        <Navbar />
         <main className="grow">{children}</main>
         <Footer />
       </body>

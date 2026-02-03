@@ -3,26 +3,32 @@
 import { Drawer } from "antd";
 import Filters from "./filterSection";
 import { IoCloseOutline } from "react-icons/io5";
+import { Brand } from "@/utils/interface";
 
 type FiltersDrawerProps = {
   open: boolean;
   onClose: () => void;
+  brands: Brand[];
 };
 
-export default function FiltersDrawer({ open, onClose }: FiltersDrawerProps) {
- 
+export default function FiltersDrawer({ open, onClose , brands}: FiltersDrawerProps) {
+
 
   return (
     <Drawer
       placement="left"
       open={open}
       onClose={onClose}
-      width={400}
       className="xl:hidden"
       closable={false}
-      bodyStyle={{
-        padding: 0,
-        overflow: "hidden",
+      styles={{
+        wrapper: {
+          width: 400,
+        },
+        body: {
+          padding: 0,
+          overflow: "hidden",
+        },
       }}
     >
         <div className="flex justify-end p-2">
@@ -36,7 +42,7 @@ export default function FiltersDrawer({ open, onClose }: FiltersDrawerProps) {
       
 
       <div className="h-[calc(100vh-48px)] scrollable-content overflow-y-auto px-4 py-2">
-        <Filters />
+        <Filters brands={brands} />
       </div>
     </Drawer>
   );

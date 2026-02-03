@@ -1,10 +1,14 @@
 import { Brand, City } from "@/utils/interface";
 import HeroBanner from "./banner";
-import PopularUsedCars from "./categoryGrid";
+import GeneralInfo from "./generalInfo";
+import dynamic from "next/dynamic";
 import FeaturedCars from "./featuredCars";
 import FeedbackSlider from "./feedbacks";
-import GeneralInfo from "./generalInfo";
-import StatsCard from "./statsCard";
+
+
+const PopularUsedCars = dynamic(() => import("./categoryGrid"));
+const StatsCard = dynamic(() => import("./statsCard"));
+
 
 type Props = {
     brands: Brand[];
@@ -20,6 +24,7 @@ function LandingPage({ brands, cities }: Props) {
       <PopularUsedCars brands={brands} cities={cities} />
       <StatsCard />
       <FeedbackSlider />
+      
     </div>
   );
 }

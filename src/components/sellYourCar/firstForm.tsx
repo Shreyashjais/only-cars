@@ -1,19 +1,10 @@
 "use client";
 
-import type { MenuProps } from "antd";
 import { FaCarSide } from "react-icons/fa";
 import CustomDropdown from "../general/customDropdown";
 import CustomInput from "../general/customInput";
 import { useCarInspectionStore } from "@/store/carInspectionStore";
-
-const menuBrand = [
-  { key: "maruti", label: "Maruti Suzuki" },
-  { key: "hyundai", label: "Hyundai" },
-  { key: "tata", label: "Tata" },
-  { key: "mahindra", label: "Mahindra" },
-  { key: "kia", label: "Kia" },
-  { key: "toyota", label: "Toyota" },
-];
+import { Brand, City } from "@/utils/interface";
 
 const menuYear = [
   { key: "2025", label: "2025" },
@@ -25,33 +16,40 @@ const menuYear = [
   { key: "2019", label: "2019" },
 ];
 
-const menuCity = [
-  { key: "delhi", label: "Delhi NCR" },
-  { key: "mumbai", label: "Mumbai" },
-  { key: "bengaluru", label: "Bengaluru" },
-  { key: "chennai", label: "Chennai" },
-  { key: "hyderabad", label: "Hyderabad" },
-  { key: "pune", label: "Pune" },
-  { key: "kolkata", label: "Kolkata" },
-];
 
-function FirstForm() {
+function FirstForm({
+  brands,
+  cities,
+}: {
+  brands: Brand[];
+  cities: City[];
+}) {
   const { brand, model, yearOfManufacture, variant, kmDriven, city, setField } =
     useCarInspectionStore();
 
-  const handleBrandSelect: MenuProps["onClick"] = ({ key }) => {
-    const selected = menuBrand.find((i) => i.key === key);
-    if (selected) setField("brand", selected.label);
-  };
+    const menuBrand = brands.map((b) => ({
+      key: b.slug,
+      label: b.name,
+    }));
+    
+    const menuCity = cities.map((c) => ({
+      key: c.slug,
+      label: c.name,
+    }));
 
-  const handleYearSelect: MenuProps["onClick"] = ({ key }) => {
-    setField("yearOfManufacture", Number(key));
-  };
 
-  const handleCitySelect: MenuProps["onClick"] = ({ key }) => {
-    const selected = menuCity.find((i) => i.key === key);
-    if (selected) setField("city", selected.label);
-  };
+    const handleBrandSelect = (key: string) => {
+      const selected = menuBrand.find((i) => i.key === key);
+      if (selected) setField("brand", selected.label);
+    };
+
+    const handleYearSelect = (key: string) => {
+      setField("yearOfManufacture", Number(key));
+    };
+    const handleCitySelect = (key: string) => {
+      const selected = menuCity.find((i) => i.key === key);
+      if (selected) setField("city", selected.label);
+    };
 
   return (
     <div className="flex flex-col gap-8 w-full">

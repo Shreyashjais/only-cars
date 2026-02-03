@@ -1,0 +1,17 @@
+{
+  "[project]/src/components/location/locationButton.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/location/locationButton.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/src_components_location_6caf26dd._.js",
+      "static/chunks/src_components_location_locationButton_tsx_b27a5fb9._.js"
+    ]
+  },
+  "[project]/src/components/landingPage/mobileSidebar.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/landingPage/mobileSidebar.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_bb97270d._.js",
+      "static/chunks/src_components_5ebc6cfb._.js",
+      "static/chunks/src_components_landingPage_mobileSidebar_tsx_b27a5fb9._.js"
+    ]
+  }
+}
