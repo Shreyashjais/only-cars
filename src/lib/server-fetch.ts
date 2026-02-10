@@ -7,7 +7,8 @@ import axios, {
 import { cookies, headers } from "next/headers";
 import API_BASE_URL from "@/contants/base-url";
 
-const FORWARD_HEADERS = ["x-forwarded-for", "cf-connecting-ip", "user-agent"];
+const FORWARD_HEADERS = ["user-agent"];
+
 
 const BASE_URL = API_BASE_URL;
 
@@ -15,34 +16,28 @@ if (!BASE_URL) {
   throw new Error("API base URL is not defined");
 }
 
-function handleError(error: AxiosError): never {
+function handleError(error: AxiosError): null {
   const status = error.response?.status;
   const data = error.response?.data;
 
-  console.error("[SSR GET ERROR]", {
+  console.error("[SSR GET WARNING]", {
     status,
     data,
     url: error.config?.url,
   });
 
-  if (status === 401) {
-    throw new Error("UNAUTHORIZED");
-  }
-
-  throw new Error(
-    `SSR GET failed (${status}): ${
-      typeof data === "string" ? data : JSON.stringify(data)
-    }`
-  );
+  return null;
 }
+
 
 const ssrAxios: AxiosInstance = axios.create({
   baseURL: BASE_URL,
   headers: {
     Accept: "application/json",
     "Content-Type": "application/json",
-    "x-sys": "next.js",
+    "User-Agent": "Next.js-SSR",
   },
+  
 });
 
 ssrAxios.interceptors.request.use(

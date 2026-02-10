@@ -33,9 +33,21 @@ export function useLocation() {
           const { latitude, longitude } = position.coords;
 
           const res = await fetch(
-            `${process.env.NEXT_PUBLIC_LOCATION_API}/reverse?format=json&lat=${latitude}&lon=${longitude}`
+            `${process.env.NEXT_PUBLIC_LOCATION_API}/reverse?format=json&lat=${latitude}&lon=${longitude}`,
+            {
+              headers: {
+                Accept: "application/json",
+                "User-Agent": "OnlyCar/1.0 (contact@onlycar.in)",
+              },
+            }
           );
+          
+          if (!res.ok) {
+            throw new Error("Location API failed");
+          }
+          
           const data = await res.json();
+          
 
           const city =
             data.address.city ||

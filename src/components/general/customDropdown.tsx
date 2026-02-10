@@ -42,7 +42,7 @@ export default function CustomDropdown({
         onClick={() => setOpen((v) => !v)}
         className="w-full h-10 lg:h-12 px-3 rounded-xl border border-gray-300
         bg-white text-left flex items-center justify-between
-        hover:border-[#0051AD] focus:border-[#0051AD]
+        hover:border-[#0051AD] focus:border-[#0051AD] cursor-pointer
         transition outline-none"
       >
         <span className="text-sm md:text-base text-gray-700 truncate">
@@ -68,7 +68,7 @@ export default function CustomDropdown({
                 setOpen(false);
               }}
               className="w-full px-4 py-2 text-left text-sm
-              hover:bg-[#F5F9FF] transition"
+              hover:bg-[#F5F9FF] transition cursor-pointer"
             >
               {item.label}
             </button>
