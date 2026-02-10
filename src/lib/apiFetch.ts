@@ -1,3 +1,4 @@
+import API_BASE_URL from "@/contants/base-url";
 import useAuthStore from "@/store/authStore";
 import axios, { AxiosInstance, AxiosError } from "axios";
 
@@ -6,7 +7,7 @@ interface ApiInstance extends AxiosInstance {
 }
 
 const api = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL,
+  baseURL: API_BASE_URL,
   timeout: 50000,
   withCredentials: true,
   headers: {

@@ -5,10 +5,11 @@ import axios, {
   InternalAxiosRequestConfig,
 } from "axios";
 import { cookies, headers } from "next/headers";
+import API_BASE_URL from "@/contants/base-url";
 
 const FORWARD_HEADERS = ["x-forwarded-for", "cf-connecting-ip", "user-agent"];
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL!;
+const BASE_URL = API_BASE_URL;
 
 if (!BASE_URL) {
   throw new Error("API base URL is not defined");
