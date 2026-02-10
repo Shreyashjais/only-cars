@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/app/sellYourCar/page.tsx"],"sourcesContent":["// page.tsx (SERVER)\n\n\nexport default async function Page() {\n  const brandRes = await serverFetch<ApiResponse<Brand[]>>(\"/brands\");\n  const cityRes = await serverFetch<ApiResponse<City[]>>(\"/cities\");\n\n  return (\n    <SellCarClient\n      brands={brandRes.data}\n      cities={cityRes.data}\n    />\n  );\n}\n"],"names":[],"mappings":"AAAA,oBAAoB;;;;;;;AAGL,eAAe;IAC5B,MAAM,WAAW,MAAM,YAAkC;IACzD,MAAM,UAAU,MAAM,YAAiC;IAEvD,qBACE,8OAAC;QACC,QAAQ,SAAS,IAAI;QACrB,QAAQ,QAAQ,IAAI;;;;;;AAG1B"}}]
-}

@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/user/Personal/carsonlyy/src/app/buyCars/page.tsx"],"sourcesContent":["import React from 'react'\n\nfunction Page() {\n  return (\n    <div>\n        \n    </div>\n  )\n}\n\nexport default Page"],"names":[],"mappings":";;;;;;AAEA,SAAS;IACP,qBACE,8OAAC;;;;;AAIL;uCAEe"}}]
-}
