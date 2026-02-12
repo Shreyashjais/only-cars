@@ -16,40 +16,35 @@ const menuYear = [
   { key: "2019", label: "2019" },
 ];
 
-
-function FirstForm({
-  brands,
-  cities,
-}: {
-  brands: Brand[];
-  cities: City[];
-}) {
+function FirstForm({ brands, cities }: { brands: Brand[]; cities: City[] }) {
   const { brand, model, yearOfManufacture, variant, kmDriven, city, setField } =
     useCarInspectionStore();
 
-    const menuBrand = brands.map((b) => ({
-      key: b.slug,
-      label: b.name,
-    }));
-    
-    const menuCity = cities.map((c) => ({
-      key: c.slug,
-      label: c.name,
-    }));
+  const menuBrand = brands.map((b) => ({
+    key: b.slug,
+    label: b.name,
+  }));
 
+  const menuCity = cities.map((c) => ({
+    key: c.slug,
+    label: c.name,
+  }));
 
-    const handleBrandSelect = (key: string) => {
-      const selected = menuBrand.find((i) => i.key === key);
-      if (selected) setField("brand", selected.label);
-    };
+  const handleBrandSelect = (key: string) => {
+    const selected = menuBrand.find((i) => i.key === key);
+    if (selected) setField("brand", selected.label);
+  };
 
-    const handleYearSelect = (key: string) => {
-      setField("yearOfManufacture", Number(key));
-    };
-    const handleCitySelect = (key: string) => {
-      const selected = menuCity.find((i) => i.key === key);
-      if (selected) setField("city", selected.label);
-    };
+  const handleYearSelect = (key: string) => {
+    setField("yearOfManufacture", Number(key));
+  };
+  const handleCitySelect = (key: string) => {
+    const selected = menuCity.find((i) => i.key === key);
+    if (selected) setField("city", selected.label);
+  };
+
+  const selectedBrandKey =
+    brands.find((b) => b.name === brand)?.slug ?? undefined;
 
   return (
     <div className="flex flex-col gap-8 w-full">
@@ -76,6 +71,7 @@ function FirstForm({
             items={menuBrand}
             label={brand || "Select Brand"}
             onSelect={handleBrandSelect}
+            selectedKey={selectedBrandKey}
           />
         </div>
 
@@ -98,8 +94,13 @@ function FirstForm({
           </span>
           <CustomDropdown
             items={menuYear}
-            label={yearOfManufacture || "Select year"}
+            label={
+              yearOfManufacture ? yearOfManufacture.toString() : "Select year"
+            }
             onSelect={handleYearSelect}
+            selectedKey={
+              yearOfManufacture ? yearOfManufacture.toString() : undefined
+            }
           />
         </div>
 

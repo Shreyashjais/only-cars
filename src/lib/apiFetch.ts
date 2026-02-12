@@ -1,4 +1,4 @@
-import API_BASE_URL from "@/contants/base-url";
+import API_BASE_URL from "@/constants/base-url";
 import useAuthStore from "@/store/authStore";
 import axios, { AxiosInstance, AxiosError } from "axios";
 
@@ -9,11 +9,10 @@ interface ApiInstance extends AxiosInstance {
 const api = axios.create({
   baseURL: API_BASE_URL,
   timeout: 50000,
-  withCredentials: true,
+  // withCredentials: true,
   headers: {
     Accept: "application/json",
-    // "Content-Type": "application/json" ,
-    "ngrok-skip-browser-warning": "true",
+    "Content-Type": "application/json" ,
   },
 }) as ApiInstance;
 

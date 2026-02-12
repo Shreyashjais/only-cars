@@ -5,6 +5,7 @@ import "./globals.css";
 import Footer from "@/components/landingPage/footer";
 import Navbar from "@/components/landingPage/navbar";
 import TopLoader from "@/components/general/topLoader";
+import ReactQueryProvider from "@/providers/reactQueryProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -37,10 +38,12 @@ export default function RootLayout({
           flex flex-col
         `}
       >
-        <TopLoader />
-        <Navbar />
-        <main className="grow">{children}</main>
-        <Footer />
+        <ReactQueryProvider>
+          <TopLoader />
+          <Navbar />
+          <main className="grow">{children}</main>
+          <Footer />
+        </ReactQueryProvider>
       </body>
     </html>
   );

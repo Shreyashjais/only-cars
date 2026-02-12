@@ -5,7 +5,6 @@ import dynamic from "next/dynamic";
 import FeaturedCars from "./featuredCars";
 import FeedbackSlider from "./feedbacks";
 
-
 const PopularUsedCars = dynamic(() => import("./categoryGrid"));
 const StatsCard = dynamic(() => import("./statsCard"));
 

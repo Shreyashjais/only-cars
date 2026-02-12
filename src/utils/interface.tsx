@@ -28,6 +28,69 @@
     updated_at: string | null;
   }
   
+//Used Car API
+  export interface PaginationLink {
+    url: string | null;
+    label: string;
+    active: boolean;
+  }
+
+  export interface CarModel {
+    id: number;
+    car_brand_id: number;
+    body_type_id: number;
+    name: string;
+    slug: string;
+    is_active: number;
+    created_at: string;
+    updated_at: string;
+  }
+
+  export interface UsedCar {
+    id: number;
+    car_brand_id: number;
+    car_model_id: number;
+    car_variant_id: number | null;
+    city_id: number;
+    dealer_id: number | null;
+    registration_year: string;
+    km_driven: number;
+    owners: number;
+    fuel_type: string;
+    transmission: string;
+    price: number;
+    color: string;
+    description: string | null;
+    images: string; 
+    is_verified: boolean;
+    is_active: boolean;
+    created_at: string;
+    updated_at: string;
+    resource_url: string;
+    brand: Brand;
+    model: CarModel;
+    city: City;
+  }
+
+  export interface UsedCarsPaginated {
+    current_page: number;
+    data: UsedCar[];
+    first_page_url: string;
+    from: number;
+    last_page: number;
+    last_page_url: string;
+    links: PaginationLink[];
+    next_page_url: string | null;
+    path: string;
+    per_page: number;
+    prev_page_url: string | null;
+    to: number;
+    total: number;
+  }
+  
+  
+  
+  
   export type FilterKey = "brand" | "fuelType" | "transmission" | "owner";
   export interface FilterSection {
     key: FilterKey;

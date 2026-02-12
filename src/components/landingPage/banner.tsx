@@ -4,6 +4,8 @@ import { FaShieldAlt, FaSearch, FaArrowRight } from "react-icons/fa";
 import { MdDirectionsCar } from "react-icons/md";
 import { quickFilters } from "@/utils/constant";
 import Image from "next/image";
+import { useState } from "react";
+import AddLeadModal from "../leads/addLeadModal";
 
 function BuyCarCard() {
   return (
@@ -41,6 +43,7 @@ function BuyCarCard() {
 }
 
 function SellCarCard() {
+  const [showAddLeadModal, setShowAddLeadMoal] = useState(false);
   return (
     <div className="w-full lg:w-1/2 p-4 lg:p-8 bg-[#0A1C3A] text-white relative rounded-xl">
       <div className="absolute top-4 right-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-md">
@@ -62,9 +65,13 @@ function SellCarCard() {
         </p>
       </div>
 
-      <button className="mt-6 w-full bg-white text-[#0A1C3A] py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all active:scale-95">
+      <button onClick={()=>{setShowAddLeadMoal(true)}} className="mt-6 h-10 lg:h-12 w-full bg-white text-[#0A1C3A] cursor-pointer  rounded-xl font-semibold hover:bg-gray-100 transition-all active:scale-95">
         Get Car Valuation
       </button>
+      <AddLeadModal
+        open={showAddLeadModal}
+        onClose={() => setShowAddLeadMoal(false)}
+      />
     </div>
   );
 }

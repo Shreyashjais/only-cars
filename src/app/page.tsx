@@ -6,5 +6,8 @@ export default async function Home() {
   const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
   const cityRes = await ssrGet<ApiResponse<City[]>>("/cities");
 
-  return <LandingPage brands={brandRes.data} cities={cityRes.data} />;
+  const brands = brandRes?.data ?? [];
+  const cities = cityRes?.data ?? [];
+
+  return <LandingPage brands={brands} cities={cities} />;
 }
