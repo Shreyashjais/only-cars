@@ -2,7 +2,7 @@ import "server-only";
 import axios, {
   AxiosError,
 } from "axios";
-import { cookies} from "next/headers";
+// import { cookies} from "next/headers";
 import API_BASE_URL from "@/constants/base-url";
 
 
@@ -35,12 +35,12 @@ const ssrAxios = axios.create({
 });
 
 ssrAxios.interceptors.request.use(async (config) => {
-  const cookieStore = await cookies();
-  const token = cookieStore.get("token")?.value;
+  // const cookieStore = await cookies();
+  // const token = cookieStore.get("token")?.value;
 
-  if (token) {
-    config.headers.Authorization = `Bearer ${token}`;
-  }
+  // if (token) {
+  //   config.headers.Authorization = `Bearer ${token}`;
+  // }
 
   return config;
 });
