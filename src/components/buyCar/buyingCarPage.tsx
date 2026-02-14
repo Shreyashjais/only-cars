@@ -20,7 +20,14 @@ const handleSearch = () => {
 
 function BuyingCarPage({ brands }: { brands: Brand[] }) {
   const [searchTerm, setSearchTerm] = useState("");
-  const [sortBy, setSortBy] = useState("Recommended");
+  const [selectedSortKey, setSelectedSortKey] = useState<string>(
+    sortItems[0]?.key ?? ""
+  );
+  
+  const selectedSortLabel =
+    sortItems.find((item) => item.key === selectedSortKey)?.label ??
+    "Recommended";
+  
   //Will change this later while api integration
   const currentPage = 1;
   const totalStories = 200;
@@ -30,11 +37,9 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
   };
 
   const handleSortChange = (key: string) => {
-    const selected = sortItems.find((i) => i?.key === key);
-    if (selected && "label" in selected) {
-      setSortBy(selected.label as string);
-    }
+    setSelectedSortKey(key);
   };
+  
 
   const [showDrawer, setShowDrawer] = useState(false);
 
@@ -71,9 +76,10 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
             </button>
             <div className="w-56 ml-auto">
               <CustomDropdown
-                label={sortBy}
+                label={selectedSortLabel}
                 items={sortItems}
                 onSelect={handleSortChange}
+                selectedKey={selectedSortKey}
               />
             </div>
           </div>

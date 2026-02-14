@@ -7,13 +7,19 @@ const SellCarClient = dynamicImport(
 );
 
 export default async function Page() {
-  const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
-  const cityRes = await ssrGet<ApiResponse<City[]>>("/cities");
+  const [brandRes, cityRes] = await Promise.all([
+    ssrGet<ApiResponse<Brand[]>>("/brands"),
+    ssrGet<ApiResponse<City[]>>("/cities"),
+  ]);
+
+  const brands = brandRes?.data ?? [];
+  const cities = cityRes?.data ?? [];
 
   return (
     <SellCarClient
-      brands={brandRes.data}
-      cities={cityRes.data}
+      brands={brands}
+      cities={cities}
     />
   );
 }
+

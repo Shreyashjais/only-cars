@@ -34,7 +34,7 @@ export default function SingleCarPage({ car }: Props) {
           />
         </div>
 
-      
+
         <div className="col-span-3 lg:col-span-1">
           <CarPriceCard car={car} />
         </div>

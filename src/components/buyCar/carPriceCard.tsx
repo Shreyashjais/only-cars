@@ -5,15 +5,15 @@ import { highlightsConfig } from "@/utils/constant";
 export default function CarPriceCard({ car }: CarPriceCardProps) {
   return (
     <div className=" flex flex-col gap-3">
-      <div className="text-3xl font-semibold text-gray-900">{car.title}</div>
+      <div className="text-xl lg:text-3xl font-semibold text-gray-900">{car.title}</div>
 
-      <div className="flex gap-1 items-center text-lg text-gray-500">
+      <div className="flex gap-1 items-center text-sm lg:text-lg text-gray-500">
         <IoLocationOutline className="text-base" />
         {car.location}
       </div>
 
       <div className="flex gap-3 items-center">
-        <span className="text-3xl font-bold text-[#0051AD]">
+        <span className="text-xl lg:text-3xl font-bold text-[#0051AD]">
           {car.price.display}
         </span>
 

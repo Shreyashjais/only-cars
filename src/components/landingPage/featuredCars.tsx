@@ -17,7 +17,7 @@ function FeaturedCars() {
     <div>
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 ">
         <div className="flex flex-col">
-          <div className="flex flex-row  justify-between gap-4 ">
+          <div className="flex flex-row items-center justify-between gap-4 ">
             <SectionHeader title="Featured Cars" alignLeft subtitle="" />
 
             <Link href="/buyCars" className="shrink-0">

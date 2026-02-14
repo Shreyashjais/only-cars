@@ -8,9 +8,9 @@ interface Props {
 export default function CarOverview({ car }: Props) {
   return (
     <section>
-      <h2 className="text-2xl font-semibold mb-4">Overview</h2>
+      <h2 className="text-xl md:text-2xl font-semibold mb-4">Overview</h2>
 
-      <p className="text-gray-600 text-md leading-relaxed max-w-4xl mb-10">
+      <p className="text-gray-600 text-sm lg:text-lg leading-relaxed max-w-4xl mb-10">
         {car.overview.description}
       </p>
 

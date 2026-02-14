@@ -9,5 +9,7 @@ const BuyingCarPage = dynamicImport(
 export default async function Page() {
   const brandRes = await ssrGet<ApiResponse<Brand[]>>("/brands");
 
-  return <BuyingCarPage brands={brandRes.data} />;
+  const brands = brandRes?.data ?? [];
+
+  return <BuyingCarPage brands={brands} />;
 }

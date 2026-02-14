@@ -84,7 +84,7 @@ function SellCarClient({ brands, cities }: Props) {
           </h1>
         </div>
 
-        <div className="flex gap-1  md:gap-2 text-sm md:text-lg my-4  text-[#626C84] items-center justify-between">
+        <div className="flex gap-1  md:gap-2 text-sm md:text-lg my-4 text-[#626C84] items-center justify-between">
           <div className="text-center">Get instant valuation</div>
           <div>
             <GoDotFill />
