@@ -166,7 +166,7 @@ function AddLeadModal({ open, onClose }: AddLeadModalProps) {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <span className="text-sm md:text-base text-[#1F232E]">
+          <span className="text-sm md:text-base font-medium text-[#1F232E]">
             Select Car
           </span>
           <CustomDropdown

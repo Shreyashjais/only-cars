@@ -3,6 +3,8 @@
 import Image from "next/image";
 import { useMemo, useState } from "react";
 import clsx from "clsx";
+import { FaRegCirclePlay } from "react-icons/fa6";
+import { TbView360Number } from "react-icons/tb";
 
 type MediaType = "image" | "video" | "360";
 type TabType = "photos" | "video" | "view360";
@@ -92,7 +94,7 @@ export default function CarMediaSection({ media, onSelect }: Props) {
                   className="object-cover"
                 />
                 <span className="absolute text-white text-lg font-bold">
-                  ▶
+                <FaRegCirclePlay size={20} />
                 </span>
               </>
             )}
@@ -106,7 +108,7 @@ export default function CarMediaSection({ media, onSelect }: Props) {
                   className="object-cover"
                 />
                 <span className="absolute text-white text-xs font-semibold">
-                  360°
+                <TbView360Number size={25} />
                 </span>
               </>
             )}

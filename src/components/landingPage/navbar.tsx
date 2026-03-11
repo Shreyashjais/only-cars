@@ -5,7 +5,6 @@ import { FaCarSide, FaHeart, FaBars } from "react-icons/fa";
 import { HiUser } from "react-icons/hi2";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import GeneralButton from "../general/generalButton";
 import useAuthStore from "@/store/authStore";
 import { FaRegHeart } from "react-icons/fa6";
 import { menuLinks } from "@/utils/constant";
@@ -77,12 +76,16 @@ export default function Navbar() {
           {!user && (
             <>
               <Link href="/login">
-                <GeneralButton>Login</GeneralButton>
+                <button className="px-4 py-2 text-sm active:scale-95 duration-200 transition-all
+                 bg-[#0051AD] text-white rounded-lg border-2 border-[#0051AD]  cursor-pointer font-medium hover:shadow-md">
+                  Login
+                </button>
               </Link>
+
               <Link href="/signUp">
                 <button
-                  className="px-3 py-2 
-             border-2 border-[#0051AD] text-[#0051AD] cursor-pointer rounded-lg font-semibold hover:shadow-md transition-all duration-200 active:scale-95 tracking-wide"
+                  className="px-4 py-2 text-sm active:scale-95 duration-200 transition-all
+                 text-[#0051AD] bg-white border-2 border-[#0051AD] rounded-lg cursor-pointer font-medium hover:shadow-md"
                 >
                   Sign Up
                 </button>

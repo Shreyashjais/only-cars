@@ -88,7 +88,8 @@ const CarCard: React.FC<CarCardProps> = ({
       <div className="px-4 pb-4 flex justify-between items-center">
         <p className="text-xl font-bold text-[#21282c]">{price}</p>
        <Link href={`/buyCars/${slug}`}>
-       <button className="px-4 py-2 text-sm active:scale-95 duration-200 transition-all bg-[#0051AD] text-white rounded-lg cursor-pointer font-medium hover:shadow-md ">
+       <button className="px-4 py-2 text-sm active:scale-95 duration-200 transition-all bg-[#0051AD] text-white rounded-lg 
+       cursor-pointer font-medium hover:shadow-md ">
           View Details
         </button></Link> 
       </div>
