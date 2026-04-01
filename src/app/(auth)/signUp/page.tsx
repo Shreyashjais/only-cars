@@ -15,7 +15,7 @@ interface RegisterForm {
   password: string;
   confirmPassword: string;
 }
-
+ 
 export default function Page() {
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
