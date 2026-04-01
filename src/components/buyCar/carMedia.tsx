@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import clsx from "clsx";
 import { FaRegCirclePlay } from "react-icons/fa6";
 import { TbView360Number } from "react-icons/tb";
+import { motion, AnimatePresence } from "framer-motion";
 
 type MediaType = "image" | "video" | "360";
 type TabType = "photos" | "video" | "view360";
@@ -27,18 +28,12 @@ export default function CarMediaSection({ media, onSelect }: Props) {
   const [showAll, setShowAll] = useState(false);
 
   const tabMedia = useMemo(() => {
-    if (activeTab === "photos")
-      return media.filter((m) => m.type === "image");
-
-    if (activeTab === "video")
-      return media.filter((m) => m.type === "video");
-
+    if (activeTab === "photos") return media.filter((m) => m.type === "image");
+    if (activeTab === "video") return media.filter((m) => m.type === "video");
     return media.filter((m) => m.type === "360");
   }, [activeTab, media]);
 
-  const visibleMedia = showAll
-    ? tabMedia
-    : tabMedia.slice(0, TAB_LIMIT);
+  const visibleMedia = showAll ? tabMedia : tabMedia.slice(0, TAB_LIMIT);
 
   const extraCount = tabMedia.length - TAB_LIMIT;
 
@@ -54,7 +49,7 @@ export default function CarMediaSection({ media, onSelect }: Props) {
             key={tab.key}
             onClick={() => {
               setActiveTab(tab.key as TabType);
-              setShowAll(false); 
+              setShowAll(false);
             }}
             className={clsx(
               "pb-3 text-sm font-medium cursor-pointer",
@@ -68,71 +63,90 @@ export default function CarMediaSection({ media, onSelect }: Props) {
         ))}
       </div>
 
+      <motion.div layout className="overflow-hidden">
+        <motion.div layout className="flex gap-3 flex-wrap">
+          <AnimatePresence>
+            {visibleMedia.map((item, index) => (
+              <motion.div
+                key={index}
+                layout="position"
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.25 }}
+                onClick={() => onSelect?.(item)}
+                className="relative w-[90px] h-[72px] rounded-lg overflow-hidden cursor-pointer bg-gray-100 flex items-center justify-center"
+              >
+                {item.type === "image" && (
+                  <Image
+                    src={item.src}
+                    alt={`media-${index}`}
+                    fill
+                    className="object-cover"
+                  />
+                )}
 
-      <div className="flex gap-3 flex-wrap">
-        {visibleMedia.map((item, index) => (
-          <div
-            key={index}
-            onClick={() => onSelect?.(item)}
-            className="relative w-[90px] h-[72px] rounded-lg overflow-hidden cursor-pointer bg-gray-100 flex items-center justify-center"
-          >
-            {item.type === "image" && (
-              <Image
-                src={item.src}
-                alt={`media-${index}`}
-                fill
-                className="object-cover"
-              />
+                {item.type === "video" && (
+                  <>
+                    <Image
+                      src={item.poster || "/assets/video-thumb.jpg"}
+                      alt="video"
+                      fill
+                      className="object-cover"
+                    />
+                    <span className="absolute text-white text-lg font-bold">
+                      <FaRegCirclePlay size={20} />
+                    </span>
+                  </>
+                )}
+
+                {item.type === "360" && (
+                  <>
+                    <Image
+                      src={item.poster || "/assets/360-thumb.jpg"}
+                      alt="360"
+                      fill
+                      className="object-cover"
+                    />
+                    <span className="absolute text-white text-xs font-semibold">
+                      <TbView360Number size={25} />
+                    </span>
+                  </>
+                )}
+              </motion.div>
+            ))}
+            {!showAll && extraCount > 0 && (
+              <motion.div
+                key="extra"
+                layout="position"
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.25 }}
+                onClick={() => setShowAll(true)}
+                className="h-[72px] w-[90px] rounded-lg bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-200"
+              >
+                +{extraCount}
+              </motion.div>
             )}
 
-            {item.type === "video" && (
-              <>
-                <Image
-                  src={item.poster || "/assets/video-thumb.jpg"}
-                  alt="video"
-                  fill
-                  className="object-cover"
-                />
-                <span className="absolute text-white text-lg font-bold">
-                <FaRegCirclePlay size={20} />
-                </span>
-              </>
+            {showAll && tabMedia.length > TAB_LIMIT && (
+              <motion.div
+                key="less"
+                layout="position"
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.25 }}
+                onClick={() => setShowAll(false)}
+                className="h-[72px] w-[90px] rounded-lg bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-200"
+              >
+                Show less
+              </motion.div>
             )}
-
-            {item.type === "360" && (
-              <>
-                <Image
-                  src={item.poster || "/assets/360-thumb.jpg"}
-                  alt="360"
-                  fill
-                  className="object-cover"
-                />
-                <span className="absolute text-white text-xs font-semibold">
-                <TbView360Number size={25} />
-                </span>
-              </>
-            )}
-          </div>
-        ))}
-
-        {!showAll && extraCount > 0 && (
-          <div
-            onClick={() => setShowAll(true)}
-            className="h-[72px] w-[90px] rounded-lg bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-200"
-          >
-            +{extraCount}
-          </div>
-        )}
-
-        {showAll && tabMedia.length > TAB_LIMIT && (
-          <div
-            onClick={() => setShowAll(false)}
-            className="h-[72px] w-[90px] rounded-lg bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-700 cursor-pointer hover:bg-gray-200"
-          >
-            Show less
-          </div>
-        )}
-      </div>
+          </AnimatePresence>
+        </motion.div>
+      </motion.div>
     </div>
   );
 }

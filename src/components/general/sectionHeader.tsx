@@ -18,7 +18,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
         alignLeft ? "items-start text-left" : "items-center text-center"
       }`}
     >
-      <div className="relative w-full max-w-lg">
+      <div className="relative w-full max-w-3xl">
         <div className="text-2xl sm:text-3xl md:text-5xl font-semibold text-[#21282C]">
           {title}
         </div>

@@ -5,7 +5,7 @@ import {
   interiorSection,
   mechanicalSection,
 } from "@/utils/constant";
-import { useCarInspectionStore } from "@/store/carInspectionStore";
+import { useSellCarStore } from "@/store/sellCarStore";
 import { useShallow } from "zustand/shallow";
 
 function ThirdForm() {
@@ -16,7 +16,7 @@ function ThirdForm() {
     updateExteriorCondition,
     updateInteriorCondition,
     updateMechanicalCondition,
-  } = useCarInspectionStore(
+  } = useSellCarStore(
     useShallow((state) => ({
       exteriorCondition: state.exteriorCondition,
       interiorCondition: state.interiorCondition,

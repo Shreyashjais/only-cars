@@ -31,10 +31,10 @@ export default function CarHeroMedia({ media, slug }: Props) {
       )}
 
       {media.type === "360" && (
-        <iframe
+        <video
           src={media.src}
-          className="w-full h-full"
-          allowFullScreen
+          controls
+          className="w-full h-full object-cover"
         />
       )}
     </div>

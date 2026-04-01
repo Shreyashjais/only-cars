@@ -4,24 +4,18 @@ import React from "react";
 import { FiSearch } from "react-icons/fi";
 
 interface CustomInputProps
-  extends Omit<
-    React.InputHTMLAttributes<HTMLInputElement>,
-    "value"
-  > {
+  extends React.InputHTMLAttributes<HTMLInputElement> {
   label?: string;
-  value: string | number | null;
-  placeholder?: string;
+  error?: string;
   showSearchIcon?: boolean;
-  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }
-
 
 const CustomInput: React.FC<CustomInputProps> = ({
   label,
-  value,
   placeholder,
+  error,
   showSearchIcon = false,
-  onChange,
+  className,
   ...props
 }) => {
   return (
@@ -38,19 +32,25 @@ const CustomInput: React.FC<CustomInputProps> = ({
         )}
 
         <input
-          value={value ?? ""}
           placeholder={placeholder}
-          onChange={onChange}
           {...props}
           className={`
             w-full rounded-xl border border-gray-300 px-3 py-2 h-10 lg:h-12 outline-none
             transition-all duration-200 text-sm md:text-base
             placeholder:text-xs md:placeholder:text-sm
-            focus:border-[#0051AD] focus:border
+            focus:border-[#0051AD]
             ${showSearchIcon ? "pl-9 lg:pl-10" : ""}
+            ${error ? "border-red-500 focus:border-red-500" : ""}
+            ${className ?? ""}
           `}
         />
       </div>
+
+      {error && (
+        <p className="text-red-500 text-xs mt-1">
+          {error}
+        </p>
+      )}
     </div>
   );
 };

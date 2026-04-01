@@ -6,9 +6,10 @@ import GeneralButton from "../general/generalButton";
 import CustomDropdown from "../general/customDropdown";
 import { CiFilter } from "react-icons/ci";
 import Paginate from "../general/pagination";
-import { sortItems } from "@/utils/constant";
+import { newsData, sortItems } from "@/utils/constant";
 import { Brand } from "@/utils/interface";
 import dynamic from "next/dynamic";
+import NewsSection from "../landingPage/newsSection";
 
 const FiltersDrawer = dynamic(() => import("./filterDrawer"));
 const Filters = dynamic(() => import("./filterSection"));
@@ -23,11 +24,11 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
   const [selectedSortKey, setSelectedSortKey] = useState<string>(
     sortItems[0]?.key ?? ""
   );
-  
+
   const selectedSortLabel =
     sortItems.find((item) => item.key === selectedSortKey)?.label ??
     "Recommended";
-  
+
   //Will change this later while api integration
   const currentPage = 1;
   const totalStories = 200;
@@ -39,7 +40,6 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
   const handleSortChange = (key: string) => {
     setSelectedSortKey(key);
   };
-  
 
   const [showDrawer, setShowDrawer] = useState(false);
 
@@ -53,12 +53,10 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
           placeholder="Search by model, city, or registration year..."
           className=""
         />
-
         <GeneralButton className="px-6 " onClick={handleSearch}>
           Search
         </GeneralButton>
       </div>
-
       <div className="grid grid-cols-1 md:grid-cols-5 w-full max-w-8xl mx-auto px-5">
         {!showDrawer && (
           <div className="hidden xl:flex justify-center lg:col-span-1 mb-4 lg:mr-4">
@@ -83,9 +81,7 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
               />
             </div>
           </div>
-
           <BuyCarCardsContainer />
-
           <div>
             <Paginate
               current={currentPage}
@@ -100,6 +96,11 @@ function BuyingCarPage({ brands }: { brands: Brand[] }) {
         brands={brands}
         open={showDrawer}
         onClose={() => setShowDrawer(false)}
+      />
+      <NewsSection
+        title="Car News"
+        news={newsData}
+        subtitle="Stay updated with the latest news from the automotive world."
       />
     </div>
   );

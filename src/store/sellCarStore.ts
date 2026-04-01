@@ -1,3 +1,5 @@
+"use client";
+
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 
@@ -18,25 +20,28 @@ type MechanicalCondition = {
   serviceHistory: string;
 };
 
-type CarInspectionState = {
+type SellCarState = {
   brand: string;
   model: string;
   yearOfManufacture: number | null;
   variant: string;
   kmDriven: number | null;
   city: string;
-  carImages: string[];
+
+  vehicleImages: string[];
+
   exteriorCondition: ExteriorCondition;
   interiorCondition: InteriorCondition;
   mechanicalCondition: MechanicalCondition;
-  rcDocumentLink: string;
-  insurancePolicyLink: string;
-  inspectionMethod: string;
 
+  registrationDocument: string;
+  insuranceDocument: string;
 
-  setField: <T extends keyof CarInspectionState>(
+  inspectionType: string;
+
+  setField: <T extends keyof SellCarState>(
     field: T,
-    value: CarInspectionState[T]
+    value: SellCarState[T]
   ) => void;
 
   updateExteriorCondition: (
@@ -54,7 +59,14 @@ type CarInspectionState = {
   resetStore: () => void;
 };
 
-const initialState = {
+const initialState: Omit<
+  SellCarState,
+  | "setField"
+  | "updateExteriorCondition"
+  | "updateInteriorCondition"
+  | "updateMechanicalCondition"
+  | "resetStore"
+> = {
   brand: "",
   model: "",
   yearOfManufacture: null,
@@ -62,7 +74,7 @@ const initialState = {
   kmDriven: null,
   city: "",
 
-  carImages: [],
+  vehicleImages: [],
 
   exteriorCondition: {
     paintCondition: "",
@@ -81,13 +93,13 @@ const initialState = {
     serviceHistory: "",
   },
 
-  rcDocumentLink: "",
-  insurancePolicyLink: "",
+  registrationDocument: "",
+  insuranceDocument: "",
 
-  inspectionMethod: "home",
+  inspectionType: "home",
 };
 
-export const useCarInspectionStore = create<CarInspectionState>()(
+export const useSellCarStore = create<SellCarState>()(
   persist(
     (set) => ({
       ...initialState,
@@ -124,8 +136,10 @@ export const useCarInspectionStore = create<CarInspectionState>()(
       resetStore: () => set(initialState),
     }),
     {
-      name: "car-inspection-store",
+      name: "sell-car-storage",
       storage: createJSONStorage(() => localStorage),
+
+    
       partialize: (state) => ({
         ...state,
       }),

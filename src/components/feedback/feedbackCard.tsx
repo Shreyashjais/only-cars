@@ -6,7 +6,7 @@ interface FeedbackType {
   name: string;
   pic: string;
   feedback: string;
-  city: string;
+  city?: string;
   rating: number;
 }
 
@@ -17,16 +17,16 @@ export default function TestimonialCard({ data }: { data: FeedbackType }) {
 
   return (
     <div className="relative bg-white shadow-md rounded-lg p-6 mx-5  border border-gray-200   h-[260px] flex flex-col justify-between">
-    <div className="absolute -top-4 -left-6 w-16 h-16">
-  <Image
-    src={data.pic}
-    alt={data.name}
-    fill
-    sizes="64px"
-    priority
-    className="rounded-md object-cover shadow-lg border-2 border-white"
-  />
-</div>
+      <div className="absolute -top-4 -left-6 w-16 h-16">
+        <Image
+          src={data.pic}
+          alt={data.name}
+          fill
+          sizes="64px"
+          priority
+          className="rounded-md object-cover shadow-lg border-2 border-white"
+        />
+      </div>
 
       <div className="absolute -top-4 left-16 bg-[#FFFFFF] border p-2 border-gray-200 rounded-full text-gray-200 text-3xl font-bold select-none">
         <FaQuoteRight size={22} />

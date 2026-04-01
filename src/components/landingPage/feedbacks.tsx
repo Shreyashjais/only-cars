@@ -15,7 +15,7 @@ export default function FeedbackSlider() {
       </div>
       <div className="min-h-[360px]">
         {!jsEnabled ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 mt-14 ">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 mt-14">
             {feedBackData.map((item, index) => (
               <TestimonialCard key={index} data={item} />
             ))}

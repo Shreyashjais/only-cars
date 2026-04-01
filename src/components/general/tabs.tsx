@@ -8,7 +8,7 @@ interface Tab {
 
 interface CustomTabsProps {
   tabs: Tab[];
-  activeTab: string;
+  activeTab: string |undefined;
   onTabChange: (key: string) => void;
 }
 
@@ -26,7 +26,7 @@ const CustomTabs: React.FC<CustomTabsProps> = ({
           <button
             key={tab.key}
             onClick={() => onTabChange(tab.key)}
-            className="px-4 py-2 rounded-lg text-sm lg:text-md cursor-pointer"
+            className="lg:px-4 px-2 lg:py-2 py-1.5 rounded-lg text-sm lg:text-md cursor-pointer"
             style={{
               backgroundColor: isActive ? "#f2f0ed" : "transparent",
               color: "#21282c",

@@ -1,47 +1,134 @@
 "use client";
 
-import { FaShieldAlt, FaSearch, FaArrowRight } from "react-icons/fa";
+import { FaShieldAlt } from "react-icons/fa";
 import { MdDirectionsCar } from "react-icons/md";
-import { quickFilters } from "@/utils/constant";
 import Image from "next/image";
 import { useState } from "react";
 import AddLeadModal from "../leads/addLeadModal";
+import CustomDropdown from "../general/customDropdown";
+import CustomInput from "../general/customInput";
+import { carFilters } from "@/utils/constant";
+import { PriceValue, SearchPayload } from "@/utils/interface";
 
 function BuyCarCard() {
-  return (
-    <div className="w-full lg:w-1/2 p-8 bg-[#F8FAFC] rounded-xl relative">
-      <button className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:shadow-lg transition">
-        <FaArrowRight className="text-[#0C67FF] text-lg" />
-      </button>
+  const [make, setMake] = useState<string | null>(null);
+  const [model, setModel] = useState<string | null>(null);
+  const [bodyType, setBodyType] = useState<string | null>(null);
+  const [minPrice, setMinPrice] = useState<PriceValue | null>(null);
+  const [maxPrice, setMaxPrice] = useState<PriceValue | null>(null);
+  const [postcode, setPostcode] = useState<string>("");
+  const [radius, setRadius] = useState<number | null>(null);
 
-      <h3 className="text-xl font-bold text-[#0F172A]">Buy a Car</h3>
-      <p className="text-sm text-gray-500 mt-1">
+  const models: string[] = make
+    ? carFilters.model[make as keyof typeof carFilters.model] ?? []
+    : [];
+
+  const handleSubmit = (): void => {
+    const payload: SearchPayload = {
+      make,
+      model,
+      bodyType,
+      minPrice,
+      maxPrice,
+      postcode,
+      radius,
+    };
+
+    console.log("Search Filters:", payload);
+  };
+
+  return (
+    <div className="bg-white rounded-2xl shadow-md p-5 md:p-6 w-full max-w-5xl mx-auto space-y-4">
+      <h3 className="text-xl font-bold text-[#0F172A]">
+        Drive Home Your Dream Car
+      </h3>
+      <p className="text-sm text-gray-500 mt-1 mb-7">
         Explore 5000+ certified cars with 7–day return policy.
       </p>
-
-      <div className="mt-5 relative">
-        <input
-          type="text"
-          placeholder="Search by brand or model..."
-          className="w-full border rounded-lg py-2 lg:py-3 pl-10 lg:pl-12 pr-4 border-gray-300 bg-gray-50 outline-none text-sm lg:text-md"
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <CustomDropdown
+          items={carFilters.make.map((m) => ({
+            key: m,
+            label: m,
+          }))}
+          label={make ?? "Make"}
+          selectedKey={make ?? undefined}
+          onSelect={(key) => {
+            setMake(key);
+            setModel(null);
+          }}
         />
-        <FaSearch className="absolute top-1/2 -translate-y-1/2 left-4 text-gray-500" />
-      </div>
 
-      <div className="flex gap-3 mt-5 flex-wrap">
-        {quickFilters.map((item) => (
-          <button
-            key={item}
-            className="px-4 py-2 text-xs border border-gray-300 rounded-lg hover:bg-gray-100 transition"
-          >
-            {item}
-          </button>
-        ))}
+        <CustomDropdown
+          items={models.map((m) => ({
+            key: m,
+            label: m,
+          }))}
+          label={model ?? "Model"}
+          selectedKey={model ?? undefined}
+          onSelect={(key) => setModel(key)}
+          disabled={!make}
+        />
+        <div className="col-span-2 md:col-span-1">
+          <CustomDropdown
+            items={carFilters.bodyType.map((b) => ({
+              key: b,
+              label: b,
+            }))}
+            label={bodyType ?? "Body Type"}
+            selectedKey={bodyType ?? undefined}
+            onSelect={(key) => setBodyType(key)}
+          />
+        </div>
+      </div>
+      <div className="grid grid-cols-2 md:grid-cols-2 gap-3">
+        <CustomDropdown
+          items={carFilters.priceRange.min.map((p) => ({
+            key: String(p),
+            label: `£${p.toLocaleString()}`,
+          }))}
+          label={minPrice ? `£${minPrice.toLocaleString()}` : "Min Price"}
+          selectedKey={minPrice ? String(minPrice) : undefined}
+          onSelect={(key) => setMinPrice(Number(key))}
+        />
+
+        <CustomDropdown
+          items={carFilters.priceRange.max.map((p) => ({
+            key: String(p),
+            label: `£${p.toLocaleString()}`,
+          }))}
+          label={maxPrice ? `£${maxPrice.toLocaleString()}` : "Max Price"}
+          selectedKey={maxPrice ? String(maxPrice) : undefined}
+          onSelect={(key) => setMaxPrice(Number(key))}
+        />
+      </div>
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <CustomInput
+          value={postcode}
+          placeholder="Postcode"
+          onChange={(e) => setPostcode(e.target.value)}
+        />
+
+        <CustomDropdown
+          items={carFilters.radius.map((r) => ({
+            key: String(r.value),
+            label: r.label,
+          }))}
+          label={radius ? `${radius} km` : "Radius"}
+          selectedKey={radius ? String(radius) : undefined}
+          onSelect={(key) => setRadius(Number(key))}
+        />
+
+        <button
+          onClick={handleSubmit}
+          className="bg-[#0051AD] col-span-2 md:col-span-1 w-full h-10 lg:h-12 cursor-pointer text-white font-semibold px-4  rounded-lg transition active:scale-95"
+        >
+          Search Cars
+        </button>
       </div>
     </div>
   );
 }
-
 function SellCarCard() {
   const [showAddLeadModal, setShowAddLeadMoal] = useState(false);
   return (
@@ -65,7 +152,12 @@ function SellCarCard() {
         </p>
       </div>
 
-      <button onClick={()=>{setShowAddLeadMoal(true)}} className="mt-6 h-10 lg:h-12 w-full bg-white text-[#0A1C3A] cursor-pointer  rounded-xl font-semibold hover:bg-gray-100 transition-all active:scale-95">
+      <button
+        onClick={() => {
+          setShowAddLeadMoal(true);
+        }}
+        className="mt-6 h-10 lg:h-12 w-full bg-white text-[#0A1C3A] cursor-pointer  rounded-xl font-semibold hover:bg-gray-100 transition-all active:scale-95"
+      >
         Get Car Valuation
       </button>
       <AddLeadModal
@@ -88,9 +180,7 @@ function HeroCards() {
 export default function HeroBanner() {
   return (
     <>
-      <section
-        className="relative w-full min-h-[40vh] lg:min-h-[80vh] bg-cover bg-center flex items-center"
-      >
+      <section className="relative w-full min-h-[40vh] lg:min-h-[80vh] bg-cover bg-center flex items-center">
         <Image
           src="/assets/banner.jpg"
           alt="Buy or sell cars banner"
@@ -122,7 +212,7 @@ export default function HeroBanner() {
         </div>
       </section>
 
-      <div className="lg:hidden max-w-7xl mx-auto px-6 mt-8">
+      <div className="lg:hidden max-w-2xl mx-auto px-6 mt-8">
         <HeroCards />
       </div>
     </>

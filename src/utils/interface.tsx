@@ -101,6 +101,7 @@
   export interface Car {
     id: string;
     title: string;
+    wishlisted:boolean;
     slug: string;
     year: number;
     price: string;
@@ -224,3 +225,79 @@ export interface CarPriceInfo {
   highlights: string[];
 }
 
+
+export type NewsCategory = "All" | "Reviews" | "Industry" | "tips";
+
+export interface NewsItem {
+  id: number;
+  title: string;
+  slug:string;
+  category: Exclude<NewsCategory, "All">;
+  image: string;
+  description: string;
+  date: string;
+  readTime: string;
+}
+
+export interface Category {
+  key: NewsCategory;
+  label: string;
+}
+
+export type PriceValue = number;
+
+export interface SearchPayload {
+  make: string | null;
+  model: string | null;
+  bodyType: string | null;
+  minPrice: PriceValue | null;
+  maxPrice: PriceValue | null;
+  postcode: string;
+  radius: number | null;
+}
+
+export interface YoutubeReview {
+  id: number;
+  title: string;
+  channel: string;
+  views: string;
+  uploaded: string;
+  duration: string;
+  thumbnail: string;
+  youtubeUrl: string;
+}
+
+export interface BuyingTool {
+  id: number;
+  title: string;
+  description: string;
+  buttonText: string;
+  href: string;
+  icon: "finance" | "sell" | "search" | "research";
+}
+
+//Car listing
+
+export interface CarListing {
+  image: string;
+  title: string;
+  owner: string;
+  year: string | number;
+  kms: string;
+  fuel: string;
+  location: string;
+  price: string;
+  certified?: boolean;
+  slug?: string;
+}
+
+
+//Inspection Page
+export interface InspectionPlan {
+  id: number;
+  title: string;
+  price: number;
+  features: string[];
+  popular?: boolean;
+  buttonText: string;
+}

@@ -4,13 +4,15 @@ import { filterData } from "@/utils/constant";
 import { Brand, FilterKey } from "@/utils/interface";
 import React, { useState } from "react";
 import { TiTick } from "react-icons/ti";
+import PriceRangeSelector from "./priceRangeSelector";
 
 const Filters = ({ brands }: { brands: Brand[] }) => {
   const [brand, setBrand] = useState("");
   const [fuelType, setFuelType] = useState("");
   const [transmission, setTransmission] = useState("");
   const [owner, setOwner] = useState("");
-  const [price, setPrice] = useState(0);
+  const [minPrice, setMinPrice] = useState(0);
+  const [maxPrice, setMaxPrice] = useState(3000000);
   const [certified, setCertified] = useState(false);
 
   const stateMap: Record<
@@ -43,20 +45,12 @@ const Filters = ({ brands }: { brands: Brand[] }) => {
 
         <div>
           <p className="font-medium">Price Range</p>
-
-          <input
-            type="range"
-            min={0}
-            max={3000000}
-            value={price}
-            onChange={(e) => setPrice(Number(e.target.value))}
-            className="w-full range-blue"
+          <PriceRangeSelector
+            minPrice={minPrice}
+            maxPrice={maxPrice}
+            setMinPrice={setMinPrice}
+            setMaxPrice={setMaxPrice}
           />
-
-          <div className="flex justify-between text-sm text-gray-500">
-            <span>₹0.0L</span>
-            <span>₹30.0L</span>
-          </div>
         </div>
 
         <div className="mt-4">
@@ -73,7 +67,6 @@ const Filters = ({ brands }: { brands: Brand[] }) => {
                   onChange={() => setBrand(b.name)}
                   className="w-3 h-3 cursor-pointer accent-[#0051AD]"
                 />
-
                 <label
                   htmlFor={`brand-${b.id}`}
                   className="font-medium cursor-pointer text-[#495560]
@@ -99,14 +92,14 @@ const Filters = ({ brands }: { brands: Brand[] }) => {
                     name={section.key}
                     checked={selectedMap[section.key] === option}
                     onChange={() => stateMap[section.key](option)}
-                    className="w-3 h-3 cursor-pointer bg-gray-100 border-gray-300 
-                       rounded-full accent-[#0051AD] peer focus:outline-hidden"
+                    className="w-3 h-3 cursor-pointer bg-gray-100 border-gray-300
+                    rounded-full accent-[#0051AD] peer focus:outline-hidden"
                   />
 
                   <label
                     htmlFor={`${section.key}-${option}`}
                     className="font-medium cursor-pointer text-[#495560]
-                       group-hover:text-[#0051AD] peer-checked:text-[#0051AD]"
+                  group-hover:text-[#0051AD] peer-checked:text-[#0051AD]"
                   >
                     {option}
                   </label>
@@ -145,10 +138,12 @@ const Filters = ({ brands }: { brands: Brand[] }) => {
             setFuelType("");
             setTransmission("");
             setOwner("");
-            setPrice(0);
             setCertified(false);
+            setMinPrice(0);
+            setMaxPrice(3000000);
           }}
-          className=" w-full max-w-3xl border cursor-pointer transition-all duration-200 active:scale-95 border-gray-300 py-2 rounded-md font-medium text-gray-700"
+          className=" w-full max-w-3xl border cursor-pointer transition-all duration-200 active:scale-95
+        border-gray-300 py-2 rounded-md font-medium text-gray-700"
         >
           Reset Filters
         </button>

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Drawer } from "antd";
 import { FaCarSide } from "react-icons/fa";
 import { HiUserCircle } from "react-icons/hi2";
-import { IoCloseOutline, IoHeartOutline } from "react-icons/io5";
+import { IoCloseOutline } from "react-icons/io5";
 import LocationPill from "../location/locationButton";
 import { menuLinks } from "@/utils/constant";
 import GeneralButton from "../general/generalButton";
@@ -29,8 +29,8 @@ export default function MobileSidebar({
     `w-full text-left px-4 py-2 rounded-lg text-sm transition cursor-pointer
      ${
        isActive(path)
-         ? "text-[#0284c7] font-semibold"
-         : "text-gray-500 hover:text-[#0284c7] hover:bg-blue-50"
+         ? "text-[#0051ad] font-semibold"
+         : "text-gray-500 hover:text-[#0051ad] hover:bg-blue-50"
      }`;
 
   if (!hasHydrated) return null;
@@ -48,12 +48,12 @@ export default function MobileSidebar({
               className="flex items-center gap-2 cursor-pointer"
               onClick={onClose}
             >
-              <div className="bg-[#0284c7] p-2 rounded-lg">
+              <div className="bg-[#0051ad] p-2 rounded-lg">
                 <FaCarSide className="text-white text-xl" />
               </div>
               <h2 className="text-2xl font-bold">
                 <span className="text-black">Only</span>
-                <span className="text-[#0284c7]">Cars</span>
+                <span className="text-[#0051ad]">Cars</span>
               </h2>
             </button>
           </Link>
@@ -77,7 +77,7 @@ export default function MobileSidebar({
                 <span className="font-medium text-gray-800 text-lg">
                   {user.name}
                 </span>
-                <button className="text-sm text-[#0284c7] cursor-pointer">
+                <button className="text-sm text-[#0051ad] cursor-pointer">
                   View your profile
                 </button>
               </div>
@@ -89,13 +89,13 @@ export default function MobileSidebar({
           </div>
         )}
 
-        {menuLinks.map(({ label, href, icon: Icon }) => (
+        {menuLinks.map(({ label, href }) => (
           <Link key={href} href={href}>
             <button
               onClick={onClose}
               className={`${linkClassForMobile(href)} flex items-center gap-3`}
             >
-              <Icon size={22} />
+              {/* <Icon size={22} /> */}
               <span>{label}</span>
             </button>
           </Link>
@@ -107,7 +107,7 @@ export default function MobileSidebar({
               "/wishlist"
             )} flex items-center gap-3`}
           >
-            <IoHeartOutline size={22} />
+            {/* <IoHeartOutline size={22} /> */}
             <span>Wishlist</span>
           </button>
         </Link>

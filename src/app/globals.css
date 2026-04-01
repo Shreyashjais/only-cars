@@ -51,5 +51,54 @@
   
   }
 
-
+  ::-webkit-scrollbar {
+    display: none;
+  }
   
+
+  html {
+    scrollbar-width: none;
+  }
+  
+
+  body {
+    -ms-overflow-style: none;
+  }
+  
+/*Quill styling for news and reviews*/
+
+  .news-content img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+  }
+
+  @media (max-width: 1024px) {
+    .news-content img {
+      height: 300px;
+    }
+  }
+  
+  .news-content p {
+    color: #6b7280;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    font-size: 16px;
+  }
+  
+  .news-content h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    color: #1f2937;
+  }
+
+  @media (max-width: 1024px) {
+    .news-content h2 {
+      font-size: 20px;
+    }
+  }

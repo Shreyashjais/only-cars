@@ -3,7 +3,7 @@
 import { FaCarSide } from "react-icons/fa";
 import CustomDropdown from "../general/customDropdown";
 import CustomInput from "../general/customInput";
-import { useCarInspectionStore } from "@/store/carInspectionStore";
+import { useSellCarStore } from "@/store/sellCarStore";
 import { Brand, City } from "@/utils/interface";
 
 const menuYear = [
@@ -18,7 +18,7 @@ const menuYear = [
 
 function FirstForm({ brands, cities }: { brands: Brand[]; cities: City[] }) {
   const { brand, model, yearOfManufacture, variant, kmDriven, city, setField } =
-    useCarInspectionStore();
+    useSellCarStore();
 
   const menuBrand = brands.map((b) => ({
     key: b.slug,
@@ -122,8 +122,13 @@ function FirstForm({ brands, cities }: { brands: Brand[]; cities: City[] }) {
             Kilometers Driven
           </span>
           <CustomInput
-            value={kmDriven}
-            onChange={(e) => setField("kmDriven", Number(e.target.value))}
+            value={kmDriven ?? ""}
+            onChange={(e) =>
+              setField(
+                "kmDriven",
+                e.target.value ? Number(e.target.value) : null
+              )
+            }
             placeholder="e.g., 35000"
           />
         </div>

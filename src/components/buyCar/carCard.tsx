@@ -7,6 +7,7 @@ import { PiSpeedometer } from "react-icons/pi";
 import GeneralButton from "../general/generalButton";
 import { memo } from "react";
 import { Car } from "@/utils/interface";
+import { FaHeart, FaRegHeart } from "react-icons/fa6";
 
 type Props = {
   car: Car;
@@ -21,18 +22,17 @@ const handleReserve = (e: React.MouseEvent<HTMLButtonElement>) => {
 function CarCard({ car }: Props) {
   return (
     <div
-      className="flex flex-col h-full rounded-xl shadow-sm bg-white overflow-hidden
+      className="flex group flex-col h-full rounded-xl shadow-sm bg-white overflow-hidden
       transition hover:shadow-md"
     >
-      <div className="relative">
+      <div className="relative overflow-hidden">
         <Image
           src={car.image}
           alt={car.title}
           width={500}
           height={300}
-          className="w-full h-48 object-cover"
+          className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-115"
         />
-
         <div className="absolute top-3 left-3 flex gap-2">
           {car.certified && (
             <span className="bg-[#3bba69] text-white text-xs px-2 py-1 rounded-md">
@@ -45,11 +45,21 @@ function CarCard({ car }: Props) {
         </div>
 
         <div
-          className="absolute top-3 right-3 bg-white px-2 py-1 rounded-md
-          text-sm font-semibold shadow"
+          className="absolute top-3 right-12 bg-white px-2 py-1 rounded-md
+    text-sm font-semibold shadow"
         >
           ⭐ {car.rating}
         </div>
+        <button
+          className="absolute top-2 right-2 bg-transparent p-2
+    hover:scale-110 transition cursor-pointer"
+        >
+          {car.wishlisted ? (
+            <FaHeart className="text-red-500 text-lg" />
+          ) : (
+            <FaRegHeart className="text-white text-lg" />
+          )}
+        </button>
       </div>
 
       <div className="p-4 flex flex-col flex-1">
@@ -90,10 +100,7 @@ function CarCard({ car }: Props) {
             </button>
           </Link>
 
-          <GeneralButton
-            className="w-full sm:w-1/2 "
-            onClick={handleReserve}
-          >
+          <GeneralButton className="w-full sm:w-1/2 " onClick={handleReserve}>
             Reserve
           </GeneralButton>
         </div>
